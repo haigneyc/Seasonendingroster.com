@@ -11,7 +11,7 @@
   <meta property="og:url" content="https://seasonendingroster.com/" />
   <meta property="og:title" content="Season Ending Roster" />
   <meta property="og:description" content="A Yahoo Fantasy Football league since 2004. View rosters, standings, playoffs, and 20+ years of league history." />
-  <meta property="og:image" content="https://seasonendingroster.com/images/franchise-field.jpg" />
+  <meta property="og:image" content="https://seasonendingroster.com/images/franchise-field.jpg?v=formation-1" />
   <meta property="og:image:width" content="1200" />
   <meta property="og:image:height" content="630" />
 
@@ -19,9 +19,9 @@
   <meta name="twitter:card" content="summary_large_image" />
   <meta name="twitter:title" content="Season Ending Roster" />
   <meta name="twitter:description" content="A Yahoo Fantasy Football league since 2004. View rosters, standings, playoffs, and 20+ years of league history." />
-  <meta name="twitter:image" content="https://seasonendingroster.com/images/franchise-field.jpg" />
+  <meta name="twitter:image" content="https://seasonendingroster.com/images/franchise-field.jpg?v=formation-1" />
 
-  <link rel="stylesheet" href="assets/styles.css?v=annual-2" />
+  <link rel="stylesheet" href="assets/styles.css?v=formation-1" />
   <script src="assets/franchise-names.js"></script>
 </head>
 <body>
@@ -66,20 +66,36 @@
   </div>
 
   <script>
-    const mascotTeams = {
-      haigney: "The Horsemasters", slater: "Don’t Rock The Goat", vern: "the_isotopes",
-      altman: "The Connivers", ott: "Ottoman Empire", matty: "Food Bag",
-      ian: "The Future Kings of Trash", johnny: "The Assbags", ml: "Banana Slamma!!",
-      sterbank: "The Mustard Museum", kratz: "HowTheWestWon", winter: "Rancid Dead Corpses",
-      trendo: "Professor Keystone", z: "Wizard of Odds"
-    };
-    for (const [owner, team] of Object.entries(mascotTeams)) {
-      const retired = owner === "trendo" || owner === "z";
+    // Percentages place each franchise on either side of the line of scrimmage.
+    const formation = [
+      ["haigney", "The Horsemasters", 43, 50, false],
+      ["slater", "Don’t Rock The Goat", 42, 28, false],
+      ["vern", "the_isotopes", 42, 72, false],
+      ["altman", "The Connivers", 27, 38, false],
+      ["ott", "Ottoman Empire", 27, 63, false],
+      ["matty", "Food Bag", 13, 50, false],
+      ["ian", "The Future Kings of Trash", 57, 50, true],
+      ["johnny", "The Assbags", 58, 28, true],
+      ["ml", "Banana Slamma!!", 58, 72, true],
+      ["sterbank", "The Mustard Museum", 73, 38, true],
+      ["kratz", "HowTheWestWon", 73, 63, true],
+      ["winter", "Rancid Dead Corpses", 87, 50, true],
+      ["trendo", "Professor Keystone", 25, 9, false],
+      ["z", "Wizard of Odds", 75, 91, true]
+    ];
+    for (const [owner, team, x, y, flip] of formation) {
+      const coach = owner === "trendo" || owner === "z";
       const link = document.createElement("a");
-      link.className = retired ? "field-mascot former" : "field-mascot";
+      link.className = coach ? "field-mascot coach" : "field-mascot";
       link.href = "rosters.html?owner=" + owner;
-      link.innerHTML = `<img src="assets/mascots/${owner}.webp" width="120" height="120" alt="">
-        <strong>${team}</strong><span>${franchiseName(owner)}${retired ? " · Retired" : ""}</span>`;
+      link.setAttribute("aria-label", team + " · " + franchiseName(owner) + (coach ? " · Ghost coach" : "") + " · Rosters");
+      link.style.left = x + "%";
+      link.style.top = y + "%";
+      const avatar = document.createElement("img");
+      avatar.src = "assets/mascots/" + owner + ".webp";
+      avatar.alt = "";
+      if (flip) avatar.style.transform = "scaleX(-1)";
+      link.append(avatar);
       document.getElementById("franchise-field").append(link);
     }
     // Franchise titles data (will be loaded from JSON)
