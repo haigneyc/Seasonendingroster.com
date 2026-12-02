@@ -1,6 +1,11 @@
 {
   "season": 2026,
   "league_id": "421785",
+  "franchise_ids": {
+    "1": "haigney", "2": "altman", "3": "ml", "4": "slater",
+    "5": "kratz", "6": "ott", "7": "johnny", "8": "ian",
+    "9": "sterbank", "10": "winter", "11": "matty", "12": "vern"
+  },
   "teams": {
     "1": "The Horsemasters",
     "2": "Dick$hinersConnivers",

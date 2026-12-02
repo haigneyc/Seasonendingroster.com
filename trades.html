@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Trade history · Season Ending Roster</title>
+  <link rel="stylesheet" href="assets/styles.css?v=annual-2">
+  <script defer src="assets/franchise-names.js"></script>
+  <script defer src="assets/trades.js"></script>
+  <style>
+    .trade { margin: 0 0 16px; }
+    .trade h3 { padding: 8px 18px; background: var(--ink); color: var(--paper); font: 700 13px var(--mono); }
+    .trade-sides { display: grid; grid-template-columns: 1fr 1fr; }
+    .trade-side { padding: 18px 22px; min-width: 0; overflow-wrap: anywhere; }
+    .trade-side + .trade-side { border-left: 1px solid var(--line); }
+    .trade-side h4 { margin: 4px 0 8px; font: 800 28px/1.1 var(--display); }
+    .trade-side ul { margin: 0; padding-left: 18px; }
+    .trade-side li::marker { color: var(--accent); }
+    @media (max-width: 600px) {
+      .trade-sides { grid-template-columns: 1fr; }
+      .trade-side + .trade-side { border-left: 0; border-top: 1px solid var(--line); }
+    }
+  </style>
+</head>
+<body>
+  <div class="sitebar"><div class="bar-inner">
+    <a class="brand" href="index.html">Season Ending Roster</a>
+    <nav class="tabs" aria-label="Primary">
+      <a href="index.html">Home</a><a href="rosters.html">Rosters</a><a href="franchises.html">Franchises</a>
+      <a href="trades.html" aria-current="page">Trades</a><a href="playoffs.html">Playoffs</a>
+      <a href="seasons/index.html">Seasons</a><a href="h2h.html">Rivalries</a><a href="history.html">History</a>
+    </nav>
+  </div></div>
+  <main class="wrap">
+    <header class="page-header"><p class="mast-kicker">League archive</p><h1>Trade history</h1></header>
+    <div class="controls">
+      <label>Season <select id="season" disabled><option value="">All seasons</option></select></label>
+      <label>Franchise <select id="franchise" disabled><option value="">All franchises</option></select></label>
+      <span class="count" role="status" id="count">Loading trades…</span>
+    </div>
+    <div id="deals"></div>
+  </main>
+</body>
+</html>

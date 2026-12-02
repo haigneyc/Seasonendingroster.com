@@ -28,6 +28,7 @@
         <a href="index.html">Home</a>
         <a href="rosters.html">Rosters</a>
         <a href="franchises.html" aria-current="page">Franchises</a>
+        <a href="trades.html">Trades</a>
         <a href="playoffs.html">Playoffs</a>
         <a href="seasons/index.html">Seasons</a>
         <a href="h2h.html">Rivalries</a>
@@ -275,7 +276,7 @@
         });
         tbody.innerHTML = filtered.map(r => `
           <tr>
-            <td><a href="rosters.html?owner=${encodeURIComponent(r.franchise_owner)}">${fmt(franchiseName(r.franchise_owner))}</a></td>
+            <td><a href="rosters.html?owner=${encodeURIComponent(r.franchise_owner)}"><img src="assets/mascots/${encodeURIComponent(r.franchise_owner)}.webp" width="42" height="42" alt="" loading="lazy" style="vertical-align:middle;object-fit:contain"> ${fmt(franchiseName(r.franchise_owner))}</a></td>
             <td class="right">${fmt0(r.seasons)}</td>
             <td class="right">${fmt0(r.wins)}</td>
             <td class="right">${fmt0(r.losses)}</td>

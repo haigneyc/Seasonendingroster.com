@@ -31,9 +31,23 @@ def main():
     description = f"{data['season']} standings · {leaders} ({top} weekly {'win' if top == 1 else 'wins'})."
 
     image = Image.new("RGB", (1200, 630), "#f6f4ed")
-    with Image.open(ROOT / "assets/annual-cover.webp") as cover:
-        image.paste(ImageOps.fit(cover, (500, 630), centering=(0.53, 0.5)), (700, 0))
     draw = ImageDraw.Draw(image)
+    draw.rectangle((700, 0, 1200, 630), fill="#356448")
+    for y in range(30, 630, 90):
+        draw.line((700, y, 1200, y), fill="#99b49a", width=3)
+        for x in (805, 1095):
+            for offset in range(15, 90, 15):
+                draw.line((x, y + offset, x + 12, y + offset), fill="#bdcbb8", width=2)
+    owners = data["franchise_ids"]
+    columns = 1 if len(latest["winners"]) == 1 else 2
+    rows = (len(latest["winners"]) + columns - 1) // columns
+    for i, key in enumerate(latest["winners"]):
+        cell_w, cell_h = 500 // columns, 630 // rows
+        with Image.open(ROOT / "assets/mascots" / (owners[key] + ".webp")) as mascot:
+            sprite = ImageOps.contain(mascot.convert("RGBA"), (cell_w - 12, cell_h - 12))
+            x = 700 + (i % columns) * cell_w + (cell_w - sprite.width) // 2
+            y = (i // columns) * cell_h + (cell_h - sprite.height) // 2
+            image.paste(sprite, (x, y), sprite)
     ink, accent = "#1c2025", "#b83c24"
     draw.rectangle((0, 0, 699, 14), fill=ink)
     draw.rectangle((52, 52, 109, 99), fill=accent)

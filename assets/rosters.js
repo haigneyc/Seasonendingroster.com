@@ -64,6 +64,8 @@ async function openArchive() {
   element("seasonPage").href = "seasons/" + entry.season + ".html";
   element("edition").textContent = franchiseName(owner) + " / " + entry.season + " / Week " + entry.week;
   element("team").textContent = entry.team;
+  element("roster-avatar").src = "assets/mascots/" + encodeURIComponent(owner) + ".webp";
+  element("roster-avatar").hidden = false;
   const lineup = element("lineup");
   if (snapshots.includes(entry.season)) {
     const lastYear = entry.season - 1;

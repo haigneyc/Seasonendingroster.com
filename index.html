@@ -11,7 +11,7 @@
   <meta property="og:url" content="https://seasonendingroster.com/" />
   <meta property="og:title" content="Season Ending Roster" />
   <meta property="og:description" content="A Yahoo Fantasy Football league since 2004. View rosters, standings, playoffs, and 20+ years of league history." />
-  <meta property="og:image" content="https://seasonendingroster.com/images/og-image.png" />
+  <meta property="og:image" content="https://seasonendingroster.com/images/franchise-field.jpg" />
   <meta property="og:image:width" content="1200" />
   <meta property="og:image:height" content="630" />
 
@@ -19,7 +19,7 @@
   <meta name="twitter:card" content="summary_large_image" />
   <meta name="twitter:title" content="Season Ending Roster" />
   <meta name="twitter:description" content="A Yahoo Fantasy Football league since 2004. View rosters, standings, playoffs, and 20+ years of league history." />
-  <meta name="twitter:image" content="https://seasonendingroster.com/images/og-image.png" />
+  <meta name="twitter:image" content="https://seasonendingroster.com/images/franchise-field.jpg" />
 
   <link rel="stylesheet" href="assets/styles.css?v=annual-2" />
   <script src="assets/franchise-names.js"></script>
@@ -35,6 +35,7 @@
         <a href="index.html" aria-current="page">Home</a>
         <a href="rosters.html">Rosters</a>
         <a href="franchises.html">Franchises</a>
+        <a href="trades.html">Trades</a>
         <a href="playoffs.html">Playoffs</a>
         <a href="seasons/index.html">Seasons</a>
         <a href="h2h.html">Rivalries</a>
@@ -44,16 +45,19 @@
   </div>
 
   <div class="wrap">
-    <header class="feature-grid page-header">
+    <header class="page-header">
       <div>
         <p class="mast-kicker">Fantasy football annual &nbsp;/&nbsp; 2025</p>
-        <h1>Season Ending<br>Roster</h1>
+        <h1>Season Ending Roster</h1>
         <p class="lead">The final rosters, rivalries, and records of a keeper league founded in 2004.</p>
         <a class="btn btn-primary" href="seasons/index.html">Explore the seasons &rarr;</a>
         <a class="btn" href="weekly-high-scores.html">Weekly high scores &rarr;</a>
       </div>
-      <img class="feature-photo" src="assets/annual-cover.webp" alt="A weathered navy football helmet with a vermilion stripe resting on a play sheet" width="1536" height="1024">
     </header>
+    <section aria-labelledby="field-title" id="field">
+      <div class="section-heading"><h2 id="field-title">The franchise field</h2></div>
+      <div class="franchise-field" id="franchise-field"></div>
+    </section>
     <div class="section-heading"><h2>Final rosters</h2><span>2025 season</span></div>
     <div class="roster-grid" id="rosterGrid">
       <!-- Roster cards will be populated by JavaScript -->
@@ -62,6 +66,22 @@
   </div>
 
   <script>
+    const mascotTeams = {
+      haigney: "The Horsemasters", slater: "Don’t Rock The Goat", vern: "the_isotopes",
+      altman: "The Connivers", ott: "Ottoman Empire", matty: "Food Bag",
+      ian: "The Future Kings of Trash", johnny: "The Assbags", ml: "Banana Slamma!!",
+      sterbank: "The Mustard Museum", kratz: "HowTheWestWon", winter: "Rancid Dead Corpses",
+      trendo: "Professor Keystone", z: "Wizard of Odds"
+    };
+    for (const [owner, team] of Object.entries(mascotTeams)) {
+      const retired = owner === "trendo" || owner === "z";
+      const link = document.createElement("a");
+      link.className = retired ? "field-mascot former" : "field-mascot";
+      link.href = "rosters.html?owner=" + owner;
+      link.innerHTML = `<img src="assets/mascots/${owner}.webp" width="120" height="120" alt="">
+        <strong>${team}</strong><span>${franchiseName(owner)}${retired ? " · Retired" : ""}</span>`;
+      document.getElementById("franchise-field").append(link);
+    }
     // Franchise titles data (will be loaded from JSON)
     let titlesByOwner = {};
 
@@ -90,6 +110,7 @@
       return `
         <div class="roster-card">
           <div class="roster-header">
+            <img class="roster-mascot" src="assets/mascots/${encodeURIComponent(team.owner)}.webp" alt="" width="56" height="56" loading="lazy">
             <div>
               <h3><a href="rosters.html?owner=${encodeURIComponent(team.owner)}&amp;season=2025">${franchiseName(team.owner)}</a></h3>
               <div class="team-name">${team.team_name}</div>
