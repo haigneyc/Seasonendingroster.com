@@ -17,30 +17,42 @@
   <meta name="twitter:card" content="summary_large_image" />
   <meta name="twitter:image" content="https://seasonendingroster.com/images/og-image.png" />
 
-  <link rel="stylesheet" href="assets/styles.css" />
+  <link rel="stylesheet" href="assets/styles.css?v=annual-2" />
+  <script src="assets/franchise-names.js"></script>
 </head>
 <body>
   <div class="sitebar">
     <div class="bar-inner">
-      <div class="brand">Season Ending Roster</div>
+      <a class="brand" href="index.html">Season Ending Roster</a>
       <nav class="tabs" aria-label="Primary">
         <a href="index.html">Home</a>
+        <a href="rosters.html">Rosters</a>
         <a href="franchises.html" aria-current="page">Franchises</a>
         <a href="playoffs.html">Playoffs</a>
         <a href="seasons/index.html">Seasons</a>
-        <a href="h2h.html">H2H</a>
+        <a href="h2h.html">Rivalries</a>
         <a href="history.html">History</a>
       </nav>
     </div>
   </div>
 
   <div class="wrap">
-    <div class="page-header">
-      <h1>Franchise Career Stats</h1>
-    </div>
-
+    <header class="page-header feature-grid">
+      <div>
+        <p class="mast-kicker">League records &nbsp;/&nbsp; Regular season</p>
+        <h1>The franchise<br>ledger</h1>
+        <p class="lead">Every owner’s career record, across team names and seasons.</p>
+      </div>
+      <aside class="leader-panel" id="winLeader" hidden>
+        <p class="mast-kicker">Career wins leader</p>
+        <h2 id="leaderName"></h2>
+        <div class="leader-score" id="leaderWins"></div>
+        <p id="leaderRecord"></p>
+      </aside>
+    </header>
+    <div class="section-heading"><h2>Career standings</h2></div>
     <div class="controls">
-      <input id="q" type="search" placeholder="Filter by franchise owner or team name..." />
+      <input aria-label="Search franchise records" id="q" type="search" placeholder="Search owners or team names…" />
       <span class="count" id="counts"></span>
       <a class="btn" id="dlCsv" href="data/processed/franchise_career_stats.csv" download>Download CSV</a>
     </div>
@@ -48,29 +60,30 @@
     <div class="small muted mb-2" id="srcNote"></div>
 
     <div class="card">
-      <table id="tbl">
+      <div class="table-scroll"><table id="tbl">
         <thead>
           <tr>
-            <th data-k="franchise_owner">Franchise</th>
-            <th class="right" data-k="seasons">Seasons</th>
-            <th class="right" data-k="wins">W</th>
-            <th class="right" data-k="losses">L</th>
-            <th class="right" data-k="ties">T</th>
-            <th class="right" data-k="win_pct">Win %</th>
-            <th class="right" data-k="points_for">PF</th>
-            <th class="right" data-k="points_against">PA</th>
-            <th class="right small" data-k="avg_pf_per_season">Avg PF/Season</th>
-            <th data-k="team_names_seen">Team Names Seen</th>
+            <th data-k="franchise_owner"><button type="button" class="sort-control">Franchise</button></th>
+            <th class="right" data-k="seasons"><button type="button" class="sort-control">Seasons</button></th>
+            <th class="right" data-k="wins"><button type="button" class="sort-control">W</button></th>
+            <th class="right" data-k="losses"><button type="button" class="sort-control">L</button></th>
+            <th class="right" data-k="ties"><button type="button" class="sort-control">T</button></th>
+            <th class="right" data-k="win_pct"><button type="button" class="sort-control">Win %</button></th>
+            <th class="right" data-k="points_for"><button type="button" class="sort-control">PF</button></th>
+            <th class="right" data-k="points_against"><button type="button" class="sort-control">PA</button></th>
+            <th class="right small" data-k="avg_pf_per_season"><button type="button" class="sort-control">Avg PF/Season</button></th>
+            <th data-k="team_names_seen"><button type="button" class="sort-control">Team Names Seen</button></th>
           </tr>
         </thead>
         <tbody></tbody>
-      </table>
+      </table></div>
     </div>
   </div>
 
   <footer class="site-footer">
     <div>&copy; 2004&ndash;<span id="yr"></span> Season Ending Roster</div>
     <div class="foot-meta" id="footMeta"></div>
+  <a href="reports/index.html">League reports &nearr;</a>
   </footer>
 
   <script>
@@ -173,6 +186,19 @@
       return { franchise_owner: owner, seasons, wins, losses, ties, win_pct, points_for: pf, points_against: pa, avg_pf_per_season: avg, team_names_seen: names };
     }
 
+    function teamNames(value, timeline, owner) {
+      const names = timeline?.length ? [...new Set(timeline.map(row => row.team))] : value.split(';').map(name => name.trim()).filter(Boolean);
+      if (!names.length) return '&mdash;';
+      const items = names.map(name => {
+        const escaped = name.replaceAll('&', '&amp;').replaceAll('<', '&lt;').replaceAll('>', '&gt;');
+        const years = (timeline || []).filter(row => row.team === name).map(row => row.season);
+        if (!years.length) return `<li>${escaped}</li>`;
+        const href = 'rosters.html?' + new URLSearchParams({owner, season: years[0]});
+        return `<li><a href="${href}">${escaped}</a><small>${years.join(' · ')}</small></li>`;
+      });
+      return `<details class="name-history"><summary>${names.length} team ${names.length === 1 ? 'name' : 'names'}</summary><ul>${items.join('')}</ul></details>`;
+    }
+
     function fmt(x) { return x == null || x === '' ? '&mdash;' : String(x); }
     function fmt1(x) { return x == null ? '&mdash;' : Number(x).toFixed(1); }
     function fmtPct(x) { return x == null ? '&mdash;' : (Number(x) * 100).toFixed(1) + '%'; }
@@ -200,6 +226,7 @@
         let arr = [];
         if (Array.isArray(j.franchise_career_stats)) arr = j.franchise_career_stats;
         else if (j.leaderboards && Array.isArray(j.leaderboards.franchise_career_stats)) arr = j.leaderboards.franchise_career_stats;
+        else if (Array.isArray(j.leaderboards?.franchise_career)) arr = j.leaderboards.franchise_career;
         if (arr.length) {
           rows = arr.map(normalizeJsonRow);
           src = mj.url + ' (metrics.json)';
@@ -210,17 +237,35 @@
       const q = document.getElementById('q');
       const counts = document.getElementById('counts');
       const srcNoteEl = document.getElementById('srcNote');
-      if (srcNoteEl) srcNoteEl.textContent = src ? `Loaded from: ${src}` : 'No source found (expected franchise_career_stats.csv).';
+      if (srcNoteEl) srcNoteEl.textContent = src ? '' : 'No source found (expected franchise_career_stats.csv).';
+
+      const archive = await fetchFirst(['site_data/roster_archive.json'], false);
+      const timelines = archive?.json?.franchises || {};
+      for (const row of rows) {
+        if (timelines[row.franchise_owner]) {
+          row.team_names_seen = [...new Set(timelines[row.franchise_owner].map(entry => entry.team))].join('; ');
+        }
+      }
+      const leader = rows.reduce((best, row) => !best || row.wins > best.wins ? row : best, null);
+      if (leader) {
+        document.getElementById("leaderName").textContent = franchiseName(leader.franchise_owner);
+        document.getElementById("leaderWins").textContent = leader.wins.toLocaleString();
+        document.getElementById("leaderRecord").textContent = `regular-season wins across ${leader.seasons} seasons`;
+        document.getElementById("winLeader").hidden = false;
+      }
 
       let sortKey = 'win_pct', sortDir = -1, filter = '';
 
       function applyFilterSort() {
         const filtered = rows.filter(r => {
           if (!filter) return true;
-          const hay = (r.franchise_owner || '') + ' ' + (r.team_names_seen || '');
+          const hay = franchiseName(r.franchise_owner) + ' ' + (r.franchise_owner || '') + ' ' + (r.team_names_seen || '');
           return hay.toLowerCase().includes(filter.toLowerCase());
         });
         filtered.sort((a, b) => {
+          if (sortKey === 'franchise_owner') {
+            return franchiseName(a.franchise_owner).localeCompare(franchiseName(b.franchise_owner)) * sortDir;
+          }
           const av = a[sortKey], bv = b[sortKey];
           if (av == null && bv == null) return 0;
           if (av == null) return 1;
@@ -230,7 +275,7 @@
         });
         tbody.innerHTML = filtered.map(r => `
           <tr>
-            <td>${fmt(r.franchise_owner)}</td>
+            <td><a href="rosters.html?owner=${encodeURIComponent(r.franchise_owner)}">${fmt(franchiseName(r.franchise_owner))}</a></td>
             <td class="right">${fmt0(r.seasons)}</td>
             <td class="right">${fmt0(r.wins)}</td>
             <td class="right">${fmt0(r.losses)}</td>
@@ -239,9 +284,13 @@
             <td class="right">${fmt0(r.points_for)}</td>
             <td class="right">${fmt0(r.points_against)}</td>
             <td class="right small">${fmt1(r.avg_pf_per_season)}</td>
-            <td>${fmt(r.team_names_seen)}</td>
+            <td>${teamNames(r.team_names_seen, timelines[r.franchise_owner], r.franchise_owner)}</td>
           </tr>
         `).join('');
+        document.querySelectorAll('#tbl thead th[data-k]').forEach(th => {
+          if (th.dataset.k === sortKey) th.setAttribute('aria-sort', sortDir === 1 ? 'ascending' : 'descending');
+          else th.removeAttribute('aria-sort');
+        });
         counts.textContent = `${filtered.length} franchises`;
       }
 

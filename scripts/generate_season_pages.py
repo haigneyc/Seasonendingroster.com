@@ -5,9 +5,14 @@ Generate individual HTML pages for each season with playoff results and narrativ
 """
 
 import json
+import re
+import unicodedata
+from html import escape
 import pandas as pd
 from pathlib import Path
 from datetime import datetime
+
+from playoff_metrics import normalize_owner, get_playoff_weeks, get_championship_bracket_max_seed
 
 PROJ_ROOT = Path(__file__).resolve().parent.parent
 DATA_DIR = PROJ_ROOT / "data" / "processed"
@@ -476,6 +481,7 @@ LEAGUE_EVENTS = {
         "Won as the 2-seed, joining Slater as the only owners with 3+ consecutive titles.",
     ],
     2025: [
+        "Kratz left Corey at the altar.",
         "Matt Winter wins his third championship as a 5-seed.",
         "Ends Verone's three-peat bid.",
         "Current season completed.",
@@ -483,22 +489,9 @@ LEAGUE_EVENTS = {
 }
 
 
-def get_playoff_weeks(season: int, num_teams: int) -> tuple:
-    """Return (playoff_start_week, playoff_end_week) for a season."""
-    playoff_end = 17 if season >= 2021 else 16
-    if num_teams <= 10:
-        num_playoff_weeks = 2
-    elif season == 2008:
-        num_playoff_weeks = 2
-    else:
-        num_playoff_weeks = 3
-    playoff_start = playoff_end - num_playoff_weeks + 1
-    return playoff_start, playoff_end
-
-
-def get_championship_bracket_max_seed(num_teams: int) -> int:
-    """Return max seed for championship bracket."""
-    return 4 if num_teams <= 10 else 6
+def display_manager(row):
+    owner = normalize_owner(row["manager"], row["team_name"])
+    return OWNER_NAMES.get(owner, OWNER_NAMES.get(row["manager"], row["manager"]))
 
 
 def generate_playoff_bracket(season: int, matchups: pd.DataFrame, standings: pd.DataFrame) -> str:
@@ -506,7 +499,7 @@ def generate_playoff_bracket(season: int, matchups: pd.DataFrame, standings: pd.
     season_standings = standings[standings["season"] == season]
     season_matchups = matchups[matchups["season"] == season]
     num_teams = len(season_standings)
-    max_seed = get_championship_bracket_max_seed(num_teams)
+    max_seed = get_championship_bracket_max_seed(num_teams, season)
     playoff_start, playoff_end = get_playoff_weeks(season, num_teams)
 
     # Build seed lookup
@@ -515,7 +508,7 @@ def generate_playoff_bracket(season: int, matchups: pd.DataFrame, standings: pd.
     for _, r in season_standings.iterrows():
         if pd.notna(r["playoff_seed"]):
             seed_lookup[r["team_name"]] = int(r["playoff_seed"])
-            manager_lookup[r["team_name"]] = r["manager"]
+            manager_lookup[r["team_name"]] = display_manager(r)
 
     # Get playoff games
     playoff_games = season_matchups[
@@ -536,57 +529,53 @@ def generate_playoff_bracket(season: int, matchups: pd.DataFrame, standings: pd.
     if len(champ_games) == 0:
         return "<p>No playoff data available for this season.</p>"
 
-    # Group by week
-    html = '<div class="playoff-bracket">'
-    weeks = sorted(champ_games["week"].unique())
-
-    round_names = {
-        0: "Quarterfinals" if len(weeks) >= 3 else "Semifinals",
-        1: "Semifinals" if len(weeks) >= 3 else "Championship",
-        2: "Championship",
-    }
-
-    for i, week in enumerate(weeks):
-        week_games = champ_games[champ_games["week"] == week]
-        # Get unique matchups (each game appears twice)
-        seen = set()
-        unique_games = []
-        for _, g in week_games.iterrows():
-            key = tuple(sorted([g["team_name"], g["opp_name"]]))
-            if key not in seen:
-                seen.add(key)
-                unique_games.append(g)
-
-        round_name = round_names.get(i, f"Round {i+1}")
-        html += f'<h4>{round_name} (Week {week})</h4>'
-        html += '<div class="bracket-games">'
-
-        for g in unique_games:
-            winner = g["team_name"] if g["pts_for"] > g["pts_against"] else g["opp_name"]
-            loser = g["opp_name"] if g["pts_for"] > g["pts_against"] else g["team_name"]
-            w_score = g["pts_for"] if g["pts_for"] > g["pts_against"] else g["pts_against"]
-            l_score = g["pts_against"] if g["pts_for"] > g["pts_against"] else g["pts_for"]
-            w_seed = seed_lookup.get(winner, "?")
-            l_seed = seed_lookup.get(loser, "?")
-            w_mgr = OWNER_NAMES.get(manager_lookup.get(winner, ""), winner)
-            l_mgr = OWNER_NAMES.get(manager_lookup.get(loser, ""), loser)
-
-            html += f'''
-            <div class="bracket-game">
-                <div class="team winner">[{w_seed}] {w_mgr} <span class="score">{w_score:.1f}</span></div>
-                <div class="team">[{l_seed}] {l_mgr} <span class="score">{l_score:.1f}</span></div>
-            </div>'''
-
-        html += '</div>'
-
-    html += '</div>'
-    return html
+    finishes = season_standings.set_index("team_name")["rank"].to_dict()
+    rounds = []
+    placements = []
+    for week, games in champ_games.groupby("week", sort=True):
+        distance = playoff_end - week
+        label = {2: "Quarterfinals", 1: "Semifinals", 0: "Championship"}[distance]
+        cards = []
+        for game in games.itertuples():
+            if game.team_key >= game.opp_key:
+                continue
+            sides = [(game.team_name, game.pts_for), (game.opp_name, game.pts_against)]
+            sides.sort(key=lambda side: seed_lookup[side[0]])
+            ranks = sorted(finishes[name] for name, _ in sides)
+            placement = "Third place" if ranks == [3, 4] and distance == 0 else ""
+            if ranks == [5, 6] and distance <= 1:
+                placement = "Fifth place"
+            rows = []
+            tied = game.pts_for == game.pts_against
+            for name, points in sides:
+                winning = points > min(game.pts_for, game.pts_against)
+                style = " is-winner" if winning else ""
+                score = f"{points:.2f}".rstrip("0").rstrip(".")
+                rows.append(f'''<div class="bracket-side{style}">
+                    <span class="seed" aria-label="Seed {seed_lookup[name]}">{seed_lookup[name]}</span>
+                    <div><b>{escape(name)}</b><small>{escape(manager_lookup[name])}</small></div>
+                    <strong class="score">{score}</strong></div>''')
+            note = '<small class="tie-note">Tied score</small>' if tied else ""
+            card = '<div class="match-card">' + "".join(rows) + note + '</div>'
+            if placement:
+                placements.append(f'<div><h4>{placement} · Week {week}</h4>{card}</div>')
+            else:
+                cards.append(card)
+        if cards:
+            rounds.append(f'<section class="tourney-round"><h4><small>Week {week}</small>{label}</h4>'
+                          + "".join(cards) + '</section>')
+    bracket = '<div class="tourney">' + "".join(rounds) + '</div>'
+    if placements:
+        bracket += '<details class="placement"><summary>Placement games</summary><div>' + "".join(placements) + '</div></details>'
+    return bracket
 
 
 def generate_standings_table(season: int, standings: pd.DataFrame) -> str:
     """Generate HTML table for regular season standings."""
     season_standings = standings[standings["season"] == season].copy()
-    # Sort by playoff_seed (Final Standing), putting teams without seed at the end
+    if season_standings.empty:
+        return "<p>Team standings are unavailable for this season.</p>"
+    # Show the regular-season seed first.
     season_standings["sort_seed"] = season_standings["playoff_seed"].fillna(999)
     season_standings = season_standings.sort_values("sort_seed")
 
@@ -594,7 +583,7 @@ def generate_standings_table(season: int, standings: pd.DataFrame) -> str:
     <table class="standings-table">
         <thead>
             <tr>
-                <th>Final Standing</th>
+                <th>Playoff seed</th>
                 <th>Team</th>
                 <th>Manager</th>
                 <th>W</th>
@@ -602,14 +591,13 @@ def generate_standings_table(season: int, standings: pd.DataFrame) -> str:
                 <th>T</th>
                 <th>PF</th>
                 <th>PA</th>
-                <th>Playoff Rank</th>
+                <th>Final finish</th>
             </tr>
         </thead>
-        <tbody>
-    '''
+        <tbody>'''
 
     for _, r in season_standings.iterrows():
-        manager_name = OWNER_NAMES.get(r["manager"], r["manager"])
+        manager_name = display_manager(r)
         final_standing = int(r["playoff_seed"]) if pd.notna(r["playoff_seed"]) else "-"
         playoff_rank = int(r["rank"]) if pd.notna(r["rank"]) else "-"
         pf = f'{r["points_for"]:.1f}' if pd.notna(r["points_for"]) else "-"
@@ -621,7 +609,7 @@ def generate_standings_table(season: int, standings: pd.DataFrame) -> str:
         html += f'''
             <tr>
                 <td>{final_standing}</td>
-                <td>{r["team_name"]}</td>
+                <td><a href="../rosters.html?owner={normalize_owner(r["manager"], r["team_name"])}&amp;season={season}">{escape(r["team_name"])}</a></td>
                 <td>{manager_name}</td>
                 <td>{wins}</td>
                 <td>{losses}</td>
@@ -629,10 +617,9 @@ def generate_standings_table(season: int, standings: pd.DataFrame) -> str:
                 <td>{pf}</td>
                 <td>{pa}</td>
                 <td>{playoff_rank}</td>
-            </tr>
-        '''
+            </tr>'''
 
-    html += '</tbody></table>'
+    html += '\n        </tbody></table>'
     return html
 
 
@@ -695,15 +682,17 @@ def generate_season_page(season: int, matchups: pd.DataFrame, standings: pd.Data
     champ_name = OWNER_NAMES.get(champ_info.get("franchise_owner", ""), "Unknown")
     team_name = champ_info.get("team_name", "Unknown")
 
-    prev_season = season - 1 if season > 2004 else None
-    next_season = season + 1 if season < 2025 else None
+    years = sorted(map(int, champions))
+    index = years.index(season)
+    prev_season = years[index - 1] if index else None
+    next_season = years[index + 1] if index + 1 < len(years) else None
 
     nav_links = '<div class="season-nav">'
     if prev_season:
         nav_links += f'<a href="{prev_season}.html" class="btn">&larr; {prev_season}</a>'
     else:
         nav_links += '<span></span>'
-    nav_links += f'<a href="../history.html" class="btn">All Seasons</a>'
+    nav_links += f'<a href="index.html" class="btn">All Seasons</a>'
     if next_season:
         nav_links += f'<a href="{next_season}.html" class="btn">{next_season} &rarr;</a>'
     else:
@@ -734,144 +723,34 @@ def generate_season_page(season: int, matchups: pd.DataFrame, standings: pd.Data
     <meta name="twitter:card" content="summary_large_image" />
     <meta name="twitter:image" content="https://seasonendingroster.com/images/og-image.png" />
 
-    <link rel="stylesheet" href="../assets/styles.css" />
-    <style>
-        .season-wrap {{
-            max-width: var(--max-width);
-            margin: 0 auto;
-            padding: 24px 20px;
-        }}
-        .season-header {{
-            text-align: center;
-            margin-bottom: 32px;
-        }}
-        .season-header h1 {{
-            font-size: 2.5rem;
-            margin-bottom: 8px;
-        }}
-        .champion-banner {{
-            background: linear-gradient(135deg, #1a3a6e 0%, #2a5298 100%);
-            color: #ffffff;
-            padding: 20px 24px;
-            border-radius: 8px;
-            margin-bottom: 24px;
-            text-align: center;
-            box-shadow: 0 4px 12px rgba(26, 58, 110, 0.15);
-        }}
-        .champion-banner h2 {{
-            margin: 0 0 8px;
-            font-size: 1.5rem;
-            color: #fbbf24;
-        }}
-        .champion-banner .team-name {{
-            font-style: italic;
-            opacity: 0.85;
-        }}
-        .section {{
-            background: var(--card);
-            border-radius: 8px;
-            padding: 20px 24px;
-            margin-bottom: 24px;
-        }}
-        .section h3 {{
-            margin: 0 0 16px;
-            padding-bottom: 8px;
-            border-bottom: 1px solid var(--line);
-        }}
-        .season-nav {{
-            display: flex;
-            justify-content: space-between;
-            gap: 12px;
-            margin-bottom: 24px;
-        }}
-        .standings-table {{
-            width: 100%;
-            font-size: 0.9rem;
-        }}
-        .standings-table th {{
-            position: static;
-            background: var(--card);
-        }}
-        .playoff-bracket h4 {{
-            margin: 16px 0 12px;
-            color: var(--text-secondary);
-        }}
-        .bracket-games {{
-            display: flex;
-            flex-wrap: wrap;
-            gap: 16px;
-        }}
-        .bracket-game {{
-            background: var(--bg);
-            border: 1px solid var(--line);
-            border-radius: 6px;
-            padding: 12px 16px;
-            min-width: 280px;
-        }}
-        .bracket-game .team {{
-            display: flex;
-            justify-content: space-between;
-            padding: 4px 0;
-        }}
-        .bracket-game .team.winner {{
-            font-weight: 600;
-            color: var(--accent);
-        }}
-        .bracket-game .score {{
-            font-family: monospace;
-        }}
-        .season-narrative ul {{
-            padding-left: 20px;
-            line-height: 1.8;
-        }}
-        .season-narrative li {{
-            margin-bottom: 8px;
-        }}
-        .awards-section h4 {{
-            margin: 20px 0 12px;
-            color: var(--text-secondary);
-        }}
-        .awards-section h4:first-child {{
-            margin-top: 0;
-        }}
-        .awards-list, .records-list {{
-            padding-left: 20px;
-            line-height: 1.8;
-        }}
-        .awards-list li, .records-list li {{
-            margin-bottom: 6px;
-        }}
-        .awards-list em, .records-list em {{
-            color: var(--text-secondary);
-        }}
-    </style>
+    <link rel="stylesheet" href="../assets/styles.css?v=annual-2" />
 </head>
 <body>
     <div class="sitebar">
         <div class="bar-inner">
-            <div class="brand">Season Ending Roster</div>
+            <a class="brand" href="../index.html">Season Ending Roster</a>
             <nav class="tabs" aria-label="Primary">
                 <a href="../index.html">Home</a>
+                <a href="../rosters.html">Rosters</a>
                 <a href="../franchises.html">Franchises</a>
                 <a href="../playoffs.html">Playoffs</a>
-                <a href="index.html">Seasons</a>
-                <a href="../h2h.html">H2H</a>
+                <a href="index.html" aria-current="page">Seasons</a>
+                <a href="../h2h.html">Rivalries</a>
                 <a href="../history.html">History</a>
             </nav>
         </div>
     </div>
 
     <div class="season-wrap">
-        {nav_links}
-
         <div class="season-header">
-            <h1>{season} Season</h1>
-            <p class="hint">Complete results and standings</p>
+            <p class="mast-kicker"><a href="index.html">Season archive</a> &nbsp;/&nbsp; {season}</p>
+            <h1>Season {season}</h1>
         </div>
 
         <div class="champion-banner">
-            <h2>&#x1F451; Champion: {champ_name}</h2>
-            <div class="team-name">"{team_name}"</div>
+            <p class="mast-kicker">League champion</p>
+            <h2>{champ_name}</h2>
+            <div class="team-name">{team_name}</div>
         </div>
 
         <div class="section">
@@ -880,13 +759,13 @@ def generate_season_page(season: int, matchups: pd.DataFrame, standings: pd.Data
         </div>
 
         <div class="section">
-            <h3>Playoff Bracket</h3>
+            <h3 id="playoff-bracket">Playoff bracket</h3>
             {playoff_html}
         </div>
 
         <div class="section">
             <h3>Regular Season Standings</h3>
-            {standings_html}
+            <div class="table-scroll">{standings_html}</div>
         </div>
 
         {f'<div class="section"><h3>Awards & Records</h3>{awards_html}</div>' if awards_html else ''}
@@ -897,6 +776,7 @@ def generate_season_page(season: int, matchups: pd.DataFrame, standings: pd.Data
     <footer class="site-footer">
         <div>&copy; 2004&ndash;<span id="year"></span> Season Ending Roster</div>
         <div class="foot-meta">Season {season}</div>
+        <a href="../reports/index.html">League reports &nearr;</a>
     </footer>
 
     <script>
@@ -906,6 +786,46 @@ def generate_season_page(season: int, matchups: pd.DataFrame, standings: pd.Data
 </html>
 '''
     return html
+
+
+def roster_streak_leaders(directory, seasons):
+    """Rank uninterrupted owner/player runs, including ties at the cutoff."""
+    last_run = {}
+    runs = []
+    defenses = set()
+    for year in sorted(seasons):
+        teams = json.loads((directory / f"rosters_{year}.json").read_text(encoding="utf-8"))
+        for team in teams:
+            for player in team["players"]:
+                name = player["name"]
+                if player["position"] == "DEF":
+                    defenses.add(name)
+                # Match the roster viewer's playerKey, irrespective of lineup slot.
+                key = re.sub(r"[\u0300-\u036f.'’\s-]", "", unicodedata.normalize("NFKD", name).lower())
+                identity = (team["owner"], key)
+                run = last_run.get(identity)
+                if run is None or run["end"] < year - 1:
+                    run = {"player": name, "owner": team["owner"], "start": year, "teams": []}
+                    last_run[identity] = run
+                    runs.append(run)
+                run["end"] = year
+                if team["team_name"] not in run["teams"]:
+                    run["teams"].append(team["team_name"])
+
+    ranked = sorted((r for r in runs if r["end"] > r["start"] and r["player"] not in defenses),
+                    key=lambda r: (r["start"] - r["end"], r["player"], r["start"], r["owner"]))
+    by_owner = {}
+    for run in ranked:
+        by_owner.setdefault(run["owner"], []).append(run)
+    return top_ten(ranked), {owner: top_ten(rows) for owner, rows in by_owner.items()}
+
+
+def top_ten(ranked):
+    """Keep every streak tied with the tenth entry in a ranked list."""
+    if len(ranked) <= 10:
+        return ranked
+    cutoff = ranked[9]["end"] - ranked[9]["start"]
+    return [r for r in ranked if r["end"] - r["start"] >= cutoff]
 
 
 def main():
@@ -918,6 +838,23 @@ def main():
 
     champions = playoff_metrics["champions_by_season"]
 
+    # Team keys identify the same franchise's season-specific Yahoo team.
+    final_weeks = matchups.groupby("season")["week"].max()
+    archive = {}
+    for row in standings.itertuples():
+        owner = normalize_owner(row.manager, row.team_name)
+        archive.setdefault(owner, []).append({
+            "season": int(row.season), "team": row.team_name, "key": row.team_key,
+            "week": int(final_weeks.loc[row.season]),
+        })
+    for entries in archive.values():
+        entries.sort(key=lambda entry: entry["season"], reverse=True)
+    snapshots = sorted(int(p.stem.split("_")[1]) for p in (PROJ_ROOT / "site_data").glob("rosters_[0-9][0-9][0-9][0-9].json"))
+    all_time, by_owner = roster_streak_leaders(PROJ_ROOT / "site_data", snapshots)
+    manifest = {"franchises": archive, "snapshots": snapshots,
+                "streak_leaders": all_time, "franchise_streak_leaders": by_owner}
+    (PROJ_ROOT / "site_data" / "roster_archive.json").write_text(json.dumps(manifest, indent=2), encoding="utf-8")
+
     # Create output directory
     OUT_DIR.mkdir(exist_ok=True)
 
@@ -928,32 +865,28 @@ def main():
         print(f"Generating {season} season page...")
         html = generate_season_page(season, matchups, standings, champions)
         out_path = OUT_DIR / f"{season}.html"
-        out_path.write_text(html)
+        out_path.write_text(html, encoding="utf-8")
 
     print(f"\n✅ Generated {len(seasons)} season pages in {OUT_DIR}/")
 
     # Generate index page for seasons
     index_html = generate_seasons_index(seasons, champions)
-    (OUT_DIR / "index.html").write_text(index_html)
+    (OUT_DIR / "index.html").write_text(index_html, encoding="utf-8")
     print(f"✅ Generated seasons index page")
 
 
 def generate_seasons_index(seasons: list, champions: dict) -> str:
     """Generate index page listing all seasons."""
-    rows = ""
+    tiles = []
     for season in sorted(seasons, reverse=True):
         champ = champions.get(str(season), {})
         owner = OWNER_NAMES.get(champ.get("franchise_owner", ""), "Unknown")
         team = champ.get("team_name", "Unknown")
         seed = champ.get("seed", "?")
-        rows += f'''
-            <tr>
-                <td><a href="{season}.html">{season}</a></td>
-                <td>{owner}</td>
-                <td>{team}</td>
-                <td>{seed}</td>
-            </tr>
-        '''
+        tiles.append(f'''<a class="season-tile" href="{season}.html">
+            <strong>{season}</strong><span>{owner}</span>
+            <small>{team} &middot; Seed {seed}</small>
+        </a>''')
 
     return f'''<!DOCTYPE html>
 <html lang="en">
@@ -974,59 +907,36 @@ def generate_seasons_index(seasons: list, champions: dict) -> str:
     <meta name="twitter:card" content="summary_large_image" />
     <meta name="twitter:image" content="https://seasonendingroster.com/images/og-image.png" />
 
-    <link rel="stylesheet" href="../assets/styles.css" />
-    <style>
-        .seasons-wrap {{
-            max-width: var(--max-width);
-            margin: 0 auto;
-            padding: 24px 20px;
-        }}
-        .seasons-table a {{
-            color: var(--accent);
-            font-weight: 600;
-        }}
-    </style>
+    <link rel="stylesheet" href="../assets/styles.css?v=annual-2" />
 </head>
 <body>
     <div class="sitebar">
         <div class="bar-inner">
-            <div class="brand">Season Ending Roster</div>
+            <a class="brand" href="../index.html">Season Ending Roster</a>
             <nav class="tabs" aria-label="Primary">
                 <a href="../index.html">Home</a>
+                <a href="../rosters.html">Rosters</a>
                 <a href="../franchises.html">Franchises</a>
                 <a href="../playoffs.html">Playoffs</a>
-                <a href="index.html">Seasons</a>
-                <a href="../h2h.html">H2H</a>
-                <a href="../history.html" aria-current="page">History</a>
+                <a href="index.html" aria-current="page">Seasons</a>
+                <a href="../h2h.html">Rivalries</a>
+                <a href="../history.html">History</a>
             </nav>
         </div>
     </div>
 
     <div class="seasons-wrap">
         <div class="page-header">
-            <h1>All Seasons</h1>
-            <p class="hint">Click a season to view detailed results</p>
+            <p class="mast-kicker">{min(seasons)} &ndash; {max(seasons)} &nbsp;/&nbsp; {len(seasons)} seasons</p>
+            <h1>Season archive</h1>
+            <p class="lead">Choose a season for the final standings, playoff bracket, and league champion.</p>
         </div>
-
-        <div class="card">
-            <table class="seasons-table">
-                <thead>
-                    <tr>
-                        <th>Season</th>
-                        <th>Champion</th>
-                        <th>Team Name</th>
-                        <th>Seed</th>
-                    </tr>
-                </thead>
-                <tbody>
-                    {rows}
-                </tbody>
-            </table>
-        </div>
+        <div class="archive-grid">{"".join(tiles)}</div>
     </div>
 
     <footer class="site-footer">
         <div>&copy; 2004&ndash;<span id="year"></span> Season Ending Roster</div>
+        <a href="../reports/index.html">League reports &nearr;</a>
     </footer>
 
     <script>

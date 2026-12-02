@@ -21,33 +21,40 @@
   <meta name="twitter:description" content="A Yahoo Fantasy Football league since 2004. View rosters, standings, playoffs, and 20+ years of league history." />
   <meta name="twitter:image" content="https://seasonendingroster.com/images/og-image.png" />
 
-  <link rel="stylesheet" href="assets/styles.css" />
+  <link rel="stylesheet" href="assets/styles.css?v=annual-2" />
+  <script src="assets/franchise-names.js"></script>
 </head>
 <body>
   <!-- Sticky top bar with tabs -->
   <div class="sitebar">
     <div class="bar-inner">
       <div>
-        <div class="brand">Season Ending Roster</div>
-        <div class="brand-sub">2025 Season Final Rosters</div>
+        <a class="brand" href="index.html">Season Ending Roster</a>
       </div>
       <nav class="tabs" aria-label="Primary">
         <a href="index.html" aria-current="page">Home</a>
+        <a href="rosters.html">Rosters</a>
         <a href="franchises.html">Franchises</a>
         <a href="playoffs.html">Playoffs</a>
         <a href="seasons/index.html">Seasons</a>
-        <a href="h2h.html">H2H</a>
+        <a href="h2h.html">Rivalries</a>
         <a href="history.html">History</a>
       </nav>
     </div>
   </div>
 
   <div class="wrap">
-    <div class="page-header">
-      <h1>2025 Season Ending Rosters</h1>
-      <p class="hint">Final rosters for each franchise at the end of the 2025 season.</p>
-    </div>
-
+    <header class="feature-grid page-header">
+      <div>
+        <p class="mast-kicker">Fantasy football annual &nbsp;/&nbsp; 2025</p>
+        <h1>Season Ending<br>Roster</h1>
+        <p class="lead">The final rosters, rivalries, and records of a keeper league founded in 2004.</p>
+        <a class="btn btn-primary" href="seasons/index.html">Explore the seasons &rarr;</a>
+        <a class="btn" href="weekly-high-scores.html">Weekly high scores &rarr;</a>
+      </div>
+      <img class="feature-photo" src="assets/annual-cover.webp" alt="A weathered navy football helmet with a vermilion stripe resting on a play sheet" width="1536" height="1024">
+    </header>
+    <div class="section-heading"><h2>Final rosters</h2><span>2025 season</span></div>
     <div class="roster-grid" id="rosterGrid">
       <!-- Roster cards will be populated by JavaScript -->
       <div class="loading">Loading rosters...</div>
@@ -71,7 +78,7 @@
     // Create roster card HTML
     function createRosterCard(team) {
       const titles = titlesByOwner[team.owner] || 0;
-      const crownBadge = titles > 0 ? `<div class="crown-badge" title="${titles} Championship${titles > 1 ? 's' : ''}">&#x1F451; ${titles}</div>` : '';
+      const crownBadge = titles > 0 ? `<div class="crown-badge" title="${titles} Championship${titles > 1 ? 's' : ''}">${titles} ${titles === 1 ? "title" : "titles"}</div>` : '';
 
       const playersHtml = team.players.map(p => `
         <tr>
@@ -84,7 +91,7 @@
         <div class="roster-card">
           <div class="roster-header">
             <div>
-              <h3>${team.display_name}</h3>
+              <h3><a href="rosters.html?owner=${encodeURIComponent(team.owner)}&amp;season=2025">${franchiseName(team.owner)}</a></h3>
               <div class="team-name">${team.team_name}</div>
             </div>
             ${crownBadge}
@@ -158,12 +165,15 @@
 
     // Initialize
     loadRosters();
-    document.getElementById('footYear').textContent = new Date().getFullYear();
+    document.addEventListener('DOMContentLoaded', () => {
+      document.getElementById('footYear').textContent = new Date().getFullYear();
+    });
   </script>
 
   <footer class="site-footer" id="siteFoot">
     <div>&copy; 2004&ndash;<span id="footYear"></span> Season Ending Roster</div>
     <div class="foot-meta">Data from Yahoo Fantasy Football API</div>
+  <a href="reports/index.html">League reports &nearr;</a>
   </footer>
 </body>
 </html>

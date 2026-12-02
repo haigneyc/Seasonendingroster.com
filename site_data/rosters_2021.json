@@ -1,0 +1,914 @@
+[
+  {
+    "owner": "ian",
+    "team_name": "Stone Cold Steve Austin Ekeler",
+    "week": 17,
+    "players": [
+      {
+        "name": "Taysom Hill",
+        "position": "QB"
+      },
+      {
+        "name": "Michael Gallup",
+        "position": "WR"
+      },
+      {
+        "name": "A.J. Brown",
+        "position": "WR"
+      },
+      {
+        "name": "Austin Ekeler",
+        "position": "RB"
+      },
+      {
+        "name": "Gerald Everett",
+        "position": "TE"
+      },
+      {
+        "name": "Tyler Boyd",
+        "position": "W/R"
+      },
+      {
+        "name": "Chase Claypool",
+        "position": "W/R/T"
+      },
+      {
+        "name": "Cam Newton",
+        "position": "BN"
+      },
+      {
+        "name": "Miles Sanders",
+        "position": "BN"
+      },
+      {
+        "name": "Jamison Crowder",
+        "position": "BN"
+      },
+      {
+        "name": "M. Valdes-Scantling",
+        "position": "BN"
+      },
+      {
+        "name": "Rondale Moore",
+        "position": "BN"
+      },
+      {
+        "name": "Derrick Gore",
+        "position": "BN"
+      },
+      {
+        "name": "Elijah Moore",
+        "position": "IR"
+      },
+      {
+        "name": "Robert Woods",
+        "position": "IR"
+      },
+      {
+        "name": "Jason Myers",
+        "position": "K"
+      },
+      {
+        "name": "Saints",
+        "position": "DEF"
+      },
+      {
+        "name": "Vikings",
+        "position": "BN"
+      }
+    ]
+  },
+  {
+    "owner": "altman",
+    "team_name": "The Regressing IdiOTTs.",
+    "week": 17,
+    "players": [
+      {
+        "name": "Teddy Bridgewater",
+        "position": "QB"
+      },
+      {
+        "name": "Ja'Marr Chase",
+        "position": "WR"
+      },
+      {
+        "name": "Tee Higgins",
+        "position": "WR"
+      },
+      {
+        "name": "Joe Mixon",
+        "position": "RB"
+      },
+      {
+        "name": "Tyler Conklin",
+        "position": "TE"
+      },
+      {
+        "name": "David Montgomery",
+        "position": "W/R"
+      },
+      {
+        "name": "Odell Beckham Jr.",
+        "position": "W/R/T"
+      },
+      {
+        "name": "Zack Moss",
+        "position": "BN"
+      },
+      {
+        "name": "Hunter Renfrow",
+        "position": "BN"
+      },
+      {
+        "name": "Darrel Williams",
+        "position": "BN"
+      },
+      {
+        "name": "DeeJay Dallas",
+        "position": "BN"
+      },
+      {
+        "name": "Samaje Perine",
+        "position": "BN"
+      },
+      {
+        "name": "Kenny Gainwell",
+        "position": "BN"
+      },
+      {
+        "name": "Tevin Coleman",
+        "position": "IR"
+      },
+      {
+        "name": "Jamaal Williams",
+        "position": "IR"
+      },
+      {
+        "name": "Greg Joseph",
+        "position": "K"
+      },
+      {
+        "name": "Giants",
+        "position": "DEF"
+      },
+      {
+        "name": "Ravens",
+        "position": "BN"
+      }
+    ]
+  },
+  {
+    "owner": "ott",
+    "team_name": "Ottoman Empire",
+    "week": 17,
+    "players": [
+      {
+        "name": "Justin Herbert",
+        "position": "QB"
+      },
+      {
+        "name": "Amon-Ra St. Brown",
+        "position": "WR"
+      },
+      {
+        "name": "Allen Lazard",
+        "position": "WR"
+      },
+      {
+        "name": "Dontrell Hilliard",
+        "position": "RB"
+      },
+      {
+        "name": "Travis Kelce",
+        "position": "TE"
+      },
+      {
+        "name": "Dalvin Cook",
+        "position": "W/R"
+      },
+      {
+        "name": "Dalton Schultz",
+        "position": "W/R/T"
+      },
+      {
+        "name": "Marvin Jones Jr.",
+        "position": "BN"
+      },
+      {
+        "name": "Alexander Mattison",
+        "position": "BN"
+      },
+      {
+        "name": "Alex Collins",
+        "position": "BN"
+      },
+      {
+        "name": "Ryan Tannehill",
+        "position": "BN"
+      },
+      {
+        "name": "DeAndre Hopkins",
+        "position": "BN"
+      },
+      {
+        "name": "Travis Etienne Jr.",
+        "position": "IR"
+      },
+      {
+        "name": "Brandon McManus",
+        "position": "K"
+      },
+      {
+        "name": "Seahawks",
+        "position": "DEF"
+      }
+    ]
+  },
+  {
+    "owner": "vern",
+    "team_name": "the stunods",
+    "week": 17,
+    "players": [
+      {
+        "name": "Derek Carr",
+        "position": "QB"
+      },
+      {
+        "name": "Courtland Sutton",
+        "position": "WR"
+      },
+      {
+        "name": "DeVonta Smith",
+        "position": "WR"
+      },
+      {
+        "name": "Jeff Wilson Jr.",
+        "position": "RB"
+      },
+      {
+        "name": "George Kittle",
+        "position": "TE"
+      },
+      {
+        "name": "Allen Robinson",
+        "position": "W/R"
+      },
+      {
+        "name": "Nyheim Miller-Hines",
+        "position": "W/R/T"
+      },
+      {
+        "name": "Mike Davis",
+        "position": "BN"
+      },
+      {
+        "name": "Chris Godwin Jr.",
+        "position": "BN"
+      },
+      {
+        "name": "Jarvis Landry",
+        "position": "BN"
+      },
+      {
+        "name": "Bryan Edwards",
+        "position": "BN"
+      },
+      {
+        "name": "Hunter Henry",
+        "position": "BN"
+      },
+      {
+        "name": "Taylor Heinicke",
+        "position": "BN"
+      },
+      {
+        "name": "Justin Fields",
+        "position": "BN"
+      },
+      {
+        "name": "Derrick Henry",
+        "position": "IR"
+      },
+      {
+        "name": "Elliott Fry",
+        "position": "K"
+      },
+      {
+        "name": "Chargers",
+        "position": "DEF"
+      }
+    ]
+  },
+  {
+    "owner": "slater",
+    "team_name": "Don’t Rock The Goat",
+    "week": 17,
+    "players": [
+      {
+        "name": "Dak Prescott",
+        "position": "QB"
+      },
+      {
+        "name": "Amari Cooper",
+        "position": "WR"
+      },
+      {
+        "name": "Keenan Allen",
+        "position": "WR"
+      },
+      {
+        "name": "Antonio Gibson",
+        "position": "RB"
+      },
+      {
+        "name": "Pat Freiermuth",
+        "position": "TE"
+      },
+      {
+        "name": "Rashaad Penny",
+        "position": "W/R"
+      },
+      {
+        "name": "James Robinson",
+        "position": "W/R/T"
+      },
+      {
+        "name": "D'Onta Foreman",
+        "position": "BN"
+      },
+      {
+        "name": "Javonte Williams",
+        "position": "BN"
+      },
+      {
+        "name": "Hollywood Brown",
+        "position": "BN"
+      },
+      {
+        "name": "Darnell Mooney",
+        "position": "BN"
+      },
+      {
+        "name": "Damien Harris",
+        "position": "BN"
+      },
+      {
+        "name": "Darrell Henderson Jr.",
+        "position": "IR"
+      },
+      {
+        "name": "J.K. Dobbins",
+        "position": "IR"
+      },
+      {
+        "name": "Matt Prater",
+        "position": "K"
+      },
+      {
+        "name": "Matt Gay",
+        "position": "BN"
+      },
+      {
+        "name": "Dolphins",
+        "position": "DEF"
+      },
+      {
+        "name": "Broncos",
+        "position": "BN"
+      }
+    ]
+  },
+  {
+    "owner": "johnny",
+    "team_name": "The Assbags",
+    "week": 17,
+    "players": [
+      {
+        "name": "Matthew Stafford",
+        "position": "QB"
+      },
+      {
+        "name": "Stefon Diggs",
+        "position": "WR"
+      },
+      {
+        "name": "A.J. Green",
+        "position": "WR"
+      },
+      {
+        "name": "Nick Chubb",
+        "position": "RB"
+      },
+      {
+        "name": "Rob Gronkowski",
+        "position": "TE"
+      },
+      {
+        "name": "Ronald Jones",
+        "position": "W/R"
+      },
+      {
+        "name": "Brandon Aiyuk",
+        "position": "W/R/T"
+      },
+      {
+        "name": "Kareem Hunt",
+        "position": "BN"
+      },
+      {
+        "name": "Clyde Edwards-Helaire",
+        "position": "BN"
+      },
+      {
+        "name": "Mike Evans",
+        "position": "BN"
+      },
+      {
+        "name": "Lamar Jackson",
+        "position": "BN"
+      },
+      {
+        "name": "Cole Beasley",
+        "position": "BN"
+      },
+      {
+        "name": "Emmanuel Sanders",
+        "position": "BN"
+      },
+      {
+        "name": "Zach Ertz",
+        "position": "BN"
+      },
+      {
+        "name": "Leonard Fournette",
+        "position": "IR"
+      },
+      {
+        "name": "Greg Zuerlein",
+        "position": "K"
+      },
+      {
+        "name": "Bills",
+        "position": "DEF"
+      }
+    ]
+  },
+  {
+    "owner": "matty",
+    "team_name": "We Got Worms",
+    "week": 17,
+    "players": [
+      {
+        "name": "Russell Wilson",
+        "position": "QB"
+      },
+      {
+        "name": "Diontae Johnson",
+        "position": "WR"
+      },
+      {
+        "name": "Terry McLaurin",
+        "position": "WR"
+      },
+      {
+        "name": "Jonathan Taylor",
+        "position": "RB"
+      },
+      {
+        "name": "Dawson Knox",
+        "position": "TE"
+      },
+      {
+        "name": "Devin Singletary",
+        "position": "W/R"
+      },
+      {
+        "name": "Sony Michel",
+        "position": "W/R/T"
+      },
+      {
+        "name": "Myles Gaskin",
+        "position": "BN"
+      },
+      {
+        "name": "DJ Moore",
+        "position": "BN"
+      },
+      {
+        "name": "Tre'Quan Smith",
+        "position": "BN"
+      },
+      {
+        "name": "Joe Burrow",
+        "position": "BN"
+      },
+      {
+        "name": "Kenny Golladay",
+        "position": "BN"
+      },
+      {
+        "name": "Evan Engram",
+        "position": "BN"
+      },
+      {
+        "name": "Younghoe Koo",
+        "position": "K"
+      },
+      {
+        "name": "Eagles",
+        "position": "DEF"
+      },
+      {
+        "name": "Chiefs",
+        "position": "BN"
+      }
+    ]
+  },
+  {
+    "owner": "haigney",
+    "team_name": "The Horsemasters",
+    "week": 17,
+    "players": [
+      {
+        "name": "Jalen Hurts",
+        "position": "QB"
+      },
+      {
+        "name": "Michael Pittman Jr.",
+        "position": "WR"
+      },
+      {
+        "name": "CeeDee Lamb",
+        "position": "WR"
+      },
+      {
+        "name": "D'Andre Swift",
+        "position": "RB"
+      },
+      {
+        "name": "Kyle Pitts Sr.",
+        "position": "TE"
+      },
+      {
+        "name": "Elijah Mitchell",
+        "position": "W/R"
+      },
+      {
+        "name": "Davante Adams",
+        "position": "W/R/T"
+      },
+      {
+        "name": "Boston Scott",
+        "position": "BN"
+      },
+      {
+        "name": "Kyler Murray",
+        "position": "BN"
+      },
+      {
+        "name": "Tony Pollard",
+        "position": "BN"
+      },
+      {
+        "name": "AJ Dillon",
+        "position": "BN"
+      },
+      {
+        "name": "Rex Burkhead",
+        "position": "BN"
+      },
+      {
+        "name": "Dare Ogunbowale",
+        "position": "BN"
+      },
+      {
+        "name": "Darren Waller",
+        "position": "IR"
+      },
+      {
+        "name": "Adam Thielen",
+        "position": "IR"
+      },
+      {
+        "name": "Mason Crosby",
+        "position": "K"
+      },
+      {
+        "name": "Michael Badgley",
+        "position": "BN"
+      },
+      {
+        "name": "49ers",
+        "position": "DEF"
+      }
+    ]
+  },
+  {
+    "owner": "winter",
+    "team_name": "Rancid Dead Corpses",
+    "week": 17,
+    "players": [
+      {
+        "name": "Josh Allen",
+        "position": "QB"
+      },
+      {
+        "name": "Cordarrelle Patterson",
+        "position": "WR"
+      },
+      {
+        "name": "Jakobi Meyers",
+        "position": "WR"
+      },
+      {
+        "name": "Ezekiel Elliott",
+        "position": "RB"
+      },
+      {
+        "name": "Noah Fant",
+        "position": "TE"
+      },
+      {
+        "name": "Brandin Cooks",
+        "position": "W/R"
+      },
+      {
+        "name": "Tyler Lockett",
+        "position": "W/R/T"
+      },
+      {
+        "name": "Devonta Freeman",
+        "position": "BN"
+      },
+      {
+        "name": "Van Jefferson",
+        "position": "BN"
+      },
+      {
+        "name": "Chuba Hubbard",
+        "position": "BN"
+      },
+      {
+        "name": "Jerry Jeudy",
+        "position": "BN"
+      },
+      {
+        "name": "Chris Carson",
+        "position": "BN"
+      },
+      {
+        "name": "Cam Akers",
+        "position": "BN"
+      },
+      {
+        "name": "Christian McCaffrey",
+        "position": "IR"
+      },
+      {
+        "name": "Michael Thomas",
+        "position": "IR"
+      },
+      {
+        "name": "Tyler Bass",
+        "position": "K"
+      },
+      {
+        "name": "Packers",
+        "position": "DEF"
+      },
+      {
+        "name": "Cardinals",
+        "position": "BN"
+      }
+    ]
+  },
+  {
+    "owner": "ml",
+    "team_name": "Banana Slamma!!",
+    "week": 17,
+    "players": [
+      {
+        "name": "Aaron Rodgers",
+        "position": "QB"
+      },
+      {
+        "name": "DK Metcalf",
+        "position": "WR"
+      },
+      {
+        "name": "Mike Williams",
+        "position": "WR"
+      },
+      {
+        "name": "Najee Harris",
+        "position": "RB"
+      },
+      {
+        "name": "Mark Andrews",
+        "position": "TE"
+      },
+      {
+        "name": "Chase Edmonds",
+        "position": "W/R"
+      },
+      {
+        "name": "Jordan Howard",
+        "position": "W/R/T"
+      },
+      {
+        "name": "Saquon Barkley",
+        "position": "BN"
+      },
+      {
+        "name": "Christian Kirk",
+        "position": "BN"
+      },
+      {
+        "name": "Melvin Gordon III",
+        "position": "BN"
+      },
+      {
+        "name": "James Conner",
+        "position": "BN"
+      },
+      {
+        "name": "Marlon Mack",
+        "position": "BN"
+      },
+      {
+        "name": "Jaret Patterson",
+        "position": "BN"
+      },
+      {
+        "name": "D'Ernest Johnson",
+        "position": "BN"
+      },
+      {
+        "name": "Kadarius Toney",
+        "position": "IR"
+      },
+      {
+        "name": "Trey Sermon",
+        "position": "IR"
+      },
+      {
+        "name": "Nick Folk",
+        "position": "K"
+      },
+      {
+        "name": "Patriots",
+        "position": "DEF"
+      }
+    ]
+  },
+  {
+    "owner": "sterbank",
+    "team_name": "The Mustard Museum",
+    "week": 17,
+    "players": [
+      {
+        "name": "Patrick Mahomes",
+        "position": "QB"
+      },
+      {
+        "name": "Justin Jefferson",
+        "position": "WR"
+      },
+      {
+        "name": "Marquez Callaway",
+        "position": "WR"
+      },
+      {
+        "name": "Josh Jacobs",
+        "position": "RB"
+      },
+      {
+        "name": "Jared Cook",
+        "position": "TE"
+      },
+      {
+        "name": "Ty Johnson",
+        "position": "W/R"
+      },
+      {
+        "name": "Sterling Shepard",
+        "position": "W/R/T"
+      },
+      {
+        "name": "Mike Gesicki",
+        "position": "BN"
+      },
+      {
+        "name": "Logan Thomas",
+        "position": "BN"
+      },
+      {
+        "name": "Latavius Murray",
+        "position": "BN"
+      },
+      {
+        "name": "Antonio Brown",
+        "position": "BN"
+      },
+      {
+        "name": "Julio Jones",
+        "position": "BN"
+      },
+      {
+        "name": "Khalil Herbert",
+        "position": "BN"
+      },
+      {
+        "name": "Michael Carter",
+        "position": "IR"
+      },
+      {
+        "name": "Calvin Ridley",
+        "position": "IR"
+      },
+      {
+        "name": "Ryan Succop",
+        "position": "K"
+      },
+      {
+        "name": "Browns",
+        "position": "DEF"
+      },
+      {
+        "name": "Buccaneers",
+        "position": "BN"
+      }
+    ]
+  },
+  {
+    "owner": "kratz",
+    "team_name": "howthewesTWOn",
+    "week": 17,
+    "players": [
+      {
+        "name": "Tom Brady",
+        "position": "QB"
+      },
+      {
+        "name": "Deebo Samuel Sr.",
+        "position": "WR"
+      },
+      {
+        "name": "Cooper Kupp",
+        "position": "WR"
+      },
+      {
+        "name": "Alvin Kamara",
+        "position": "RB"
+      },
+      {
+        "name": "Dallas Goedert",
+        "position": "TE"
+      },
+      {
+        "name": "Tyreek Hill",
+        "position": "W/R"
+      },
+      {
+        "name": "Jaylen Waddle",
+        "position": "W/R/T"
+      },
+      {
+        "name": "Aaron Jones Sr.",
+        "position": "BN"
+      },
+      {
+        "name": "Russell Gage Jr.",
+        "position": "BN"
+      },
+      {
+        "name": "DeVante Parker",
+        "position": "BN"
+      },
+      {
+        "name": "Tyler Higbee",
+        "position": "BN"
+      },
+      {
+        "name": "Rhamondre Stevenson",
+        "position": "BN"
+      },
+      {
+        "name": "Trey Lance",
+        "position": "BN"
+      },
+      {
+        "name": "Daniel Carlson",
+        "position": "K"
+      },
+      {
+        "name": "Bears",
+        "position": "DEF"
+      },
+      {
+        "name": "Cowboys",
+        "position": "BN"
+      }
+    ]
+  }
+]

@@ -1,0 +1,32 @@
+{
+  "season": 2026,
+  "league_id": "421785",
+  "teams": {
+    "1": "The Horsemasters",
+    "2": "Dick$hinersConnivers",
+    "3": "Fucking idiot dont trade picks",
+    "4": "Don’t Rock The Goat",
+    "5": "howthewesTWOn",
+    "6": "Ottoman Empire",
+    "7": "The Assbags",
+    "8": "The Future Kings of Trash",
+    "9": "The Mustard Museum",
+    "10": "The RDCs",
+    "11": "Food Bag",
+    "12": "the stunods"
+  },
+  "weeks": [
+    {"week": 1, "score": 138.32, "winners": ["7"]},
+    {"week": 2, "score": 135.98, "winners": ["1"]},
+    {"week": 3, "score": 149.48, "winners": ["1"]},
+    {"week": 4, "score": 143.62, "winners": ["1"]},
+    {"week": 5, "score": 166.34, "winners": ["2"]},
+    {"week": 6, "score": 132.80, "winners": ["11"]},
+    {"week": 7, "score": 135.88, "winners": ["2"]},
+    {"week": 8, "score": 155.64, "winners": ["9"]},
+    {"week": 9, "score": 125.88, "winners": ["7"]},
+    {"week": 10, "score": 154.82, "winners": ["9"]},
+    {"week": 11, "score": 135.56, "winners": ["1"]},
+    {"week": 12, "score": 157.00, "winners": ["5"]}
+  ]
+}

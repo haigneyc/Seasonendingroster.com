@@ -1,0 +1,712 @@
+[
+  {
+    "owner": "ian",
+    "team_name": "BonerLoaf Cunt Pasta",
+    "week": 16,
+    "players": [
+      {
+        "name": "Peyton Manning",
+        "position": "QB"
+      },
+      {
+        "name": "Terrell Owens",
+        "position": "WR"
+      },
+      {
+        "name": "T.J. Houshmandzadeh",
+        "position": "WR"
+      },
+      {
+        "name": "Warrick Dunn",
+        "position": "RB"
+      },
+      {
+        "name": "Todd Heap",
+        "position": "TE"
+      },
+      {
+        "name": "Deuce McAllister",
+        "position": "W/R"
+      },
+      {
+        "name": "Randy Moss",
+        "position": "BN"
+      },
+      {
+        "name": "Amani Toomer",
+        "position": "BN"
+      },
+      {
+        "name": "Randy McMichael",
+        "position": "BN"
+      },
+      {
+        "name": "Jake Plummer",
+        "position": "BN"
+      },
+      {
+        "name": "Drew Bennett",
+        "position": "BN"
+      },
+      {
+        "name": "Joe Horn",
+        "position": "BN"
+      },
+      {
+        "name": "John Carney",
+        "position": "K"
+      },
+      {
+        "name": "Mike Vanderjagt",
+        "position": "BN"
+      },
+      {
+        "name": "Panthers",
+        "position": "DEF"
+      },
+      {
+        "name": "Saints",
+        "position": "BN"
+      }
+    ]
+  },
+  {
+    "owner": "altman",
+    "team_name": "The Connivers",
+    "week": 16,
+    "players": [
+      {
+        "name": "Tim Rattay",
+        "position": "QB"
+      },
+      {
+        "name": "Plaxico Burress",
+        "position": "WR"
+      },
+      {
+        "name": "Jerricho Cotchery",
+        "position": "WR"
+      },
+      {
+        "name": "Brian Westbrook",
+        "position": "RB"
+      },
+      {
+        "name": "Marques Colston",
+        "position": "TE"
+      },
+      {
+        "name": "Cedric Benson",
+        "position": "W/R"
+      },
+      {
+        "name": "Tom Brady",
+        "position": "BN"
+      },
+      {
+        "name": "Maurice Jones-Drew",
+        "position": "BN"
+      },
+      {
+        "name": "Willie Parker",
+        "position": "BN"
+      },
+      {
+        "name": "Darrell Jackson",
+        "position": "BN"
+      },
+      {
+        "name": "Trent Green",
+        "position": "BN"
+      },
+      {
+        "name": "Tarvaris Jackson",
+        "position": "BN"
+      },
+      {
+        "name": "Neil Rackers",
+        "position": "K"
+      },
+      {
+        "name": "Robbie Gould",
+        "position": "BN"
+      },
+      {
+        "name": "Chargers",
+        "position": "DEF"
+      },
+      {
+        "name": "Packers",
+        "position": "BN"
+      }
+    ]
+  },
+  {
+    "owner": "vern",
+    "team_name": "the_isotopes",
+    "week": 16,
+    "players": [
+      {
+        "name": "Drew Brees",
+        "position": "QB"
+      },
+      {
+        "name": "Hines Ward",
+        "position": "WR"
+      },
+      {
+        "name": "Andre Johnson",
+        "position": "WR"
+      },
+      {
+        "name": "Tiki Barber",
+        "position": "RB"
+      },
+      {
+        "name": "Tony Gonzalez",
+        "position": "TE"
+      },
+      {
+        "name": "Shaun Alexander",
+        "position": "W/R"
+      },
+      {
+        "name": "Jermaine Wiggins",
+        "position": "BN"
+      },
+      {
+        "name": "Derrick Mason",
+        "position": "BN"
+      },
+      {
+        "name": "Michael Vick",
+        "position": "BN"
+      },
+      {
+        "name": "Ben Roethlisberger",
+        "position": "BN"
+      },
+      {
+        "name": "Eric Moulds",
+        "position": "BN"
+      },
+      {
+        "name": "Brandon Lloyd",
+        "position": "BN"
+      },
+      {
+        "name": "Dave Rayner",
+        "position": "K"
+      },
+      {
+        "name": "David Akers",
+        "position": "BN"
+      },
+      {
+        "name": "Cardinals",
+        "position": "DEF"
+      },
+      {
+        "name": "Steelers",
+        "position": "BN"
+      }
+    ]
+  },
+  {
+    "owner": "slater",
+    "team_name": "Goat",
+    "week": 16,
+    "players": [
+      {
+        "name": "Vince Young",
+        "position": "QB"
+      },
+      {
+        "name": "Donald Driver",
+        "position": "WR"
+      },
+      {
+        "name": "Steve Smith",
+        "position": "WR"
+      },
+      {
+        "name": "Ron Dayne",
+        "position": "RB"
+      },
+      {
+        "name": "Desmond Clark",
+        "position": "TE"
+      },
+      {
+        "name": "Larry Johnson",
+        "position": "W/R"
+      },
+      {
+        "name": "Jeff Garcia",
+        "position": "BN"
+      },
+      {
+        "name": "Tatum Bell",
+        "position": "BN"
+      },
+      {
+        "name": "Ben Utecht",
+        "position": "BN"
+      },
+      {
+        "name": "Laveranues Coles",
+        "position": "BN"
+      },
+      {
+        "name": "Ben Watson",
+        "position": "BN"
+      },
+      {
+        "name": "DeAngelo Williams",
+        "position": "BN"
+      },
+      {
+        "name": "Fred Taylor",
+        "position": "BN"
+      },
+      {
+        "name": "Josh Scobee",
+        "position": "K"
+      },
+      {
+        "name": "Nate Kaeding",
+        "position": "BN"
+      },
+      {
+        "name": "Bears",
+        "position": "DEF"
+      }
+    ]
+  },
+  {
+    "owner": "ott",
+    "team_name": "#1Stunners",
+    "week": 16,
+    "players": [
+      {
+        "name": "J.P. Losman",
+        "position": "QB"
+      },
+      {
+        "name": "Anquan Boldin",
+        "position": "WR"
+      },
+      {
+        "name": "Lee Evans",
+        "position": "WR"
+      },
+      {
+        "name": "Rudi Johnson",
+        "position": "RB"
+      },
+      {
+        "name": "Jason Witten",
+        "position": "TE"
+      },
+      {
+        "name": "Reggie Brown",
+        "position": "W/R"
+      },
+      {
+        "name": "Jake Delhomme",
+        "position": "BN"
+      },
+      {
+        "name": "Chris Chambers",
+        "position": "BN"
+      },
+      {
+        "name": "Laurence Maroney",
+        "position": "BN"
+      },
+      {
+        "name": "Bernard Berrian",
+        "position": "BN"
+      },
+      {
+        "name": "Santana Moss",
+        "position": "BN"
+      },
+      {
+        "name": "Keyshawn Johnson",
+        "position": "BN"
+      },
+      {
+        "name": "Dominic Rhodes",
+        "position": "BN"
+      },
+      {
+        "name": "Mark Clayton",
+        "position": "BN"
+      },
+      {
+        "name": "Jay Feely",
+        "position": "K"
+      },
+      {
+        "name": "Jaguars",
+        "position": "DEF"
+      }
+    ]
+  },
+  {
+    "owner": "trendo",
+    "team_name": "The Dartmaster",
+    "week": 16,
+    "players": [
+      {
+        "name": "Matt Leinart",
+        "position": "QB"
+      },
+      {
+        "name": "Donte' Stallworth",
+        "position": "WR"
+      },
+      {
+        "name": "Chad Johnson",
+        "position": "WR"
+      },
+      {
+        "name": "Willis McGahee",
+        "position": "RB"
+      },
+      {
+        "name": "Antonio Gates",
+        "position": "TE"
+      },
+      {
+        "name": "Cadillac Williams",
+        "position": "W/R"
+      },
+      {
+        "name": "Alex Smith",
+        "position": "BN"
+      },
+      {
+        "name": "Julius Jones",
+        "position": "BN"
+      },
+      {
+        "name": "Matt Hasselbeck",
+        "position": "BN"
+      },
+      {
+        "name": "DeShaun Foster",
+        "position": "BN"
+      },
+      {
+        "name": "Antonio Bryant",
+        "position": "BN"
+      },
+      {
+        "name": "LaMont Jordan",
+        "position": "BN"
+      },
+      {
+        "name": "Donovan McNabb",
+        "position": "BN"
+      },
+      {
+        "name": "Ryan Longwell",
+        "position": "K"
+      },
+      {
+        "name": "Vikings",
+        "position": "DEF"
+      },
+      {
+        "name": "Seahawks",
+        "position": "BN"
+      }
+    ]
+  },
+  {
+    "owner": "johnny",
+    "team_name": "The Assbags",
+    "week": 16,
+    "players": [
+      {
+        "name": "Tony Romo",
+        "position": "QB"
+      },
+      {
+        "name": "Joey Galloway",
+        "position": "WR"
+      },
+      {
+        "name": "Larry Fitzgerald",
+        "position": "WR"
+      },
+      {
+        "name": "Steven Jackson",
+        "position": "RB"
+      },
+      {
+        "name": "Chris Cooley",
+        "position": "TE"
+      },
+      {
+        "name": "Jamal Lewis",
+        "position": "W/R"
+      },
+      {
+        "name": "Corey Dillon",
+        "position": "BN"
+      },
+      {
+        "name": "L.J. Smith",
+        "position": "BN"
+      },
+      {
+        "name": "Steve McNair",
+        "position": "BN"
+      },
+      {
+        "name": "Clinton Portis",
+        "position": "BN"
+      },
+      {
+        "name": "Jon Kitna",
+        "position": "BN"
+      },
+      {
+        "name": "Eddie Kennison",
+        "position": "BN"
+      },
+      {
+        "name": "Ladell Betts",
+        "position": "BN"
+      },
+      {
+        "name": "Mike Furrey",
+        "position": "BN"
+      },
+      {
+        "name": "Jeff Wilkins",
+        "position": "K"
+      },
+      {
+        "name": "Ravens",
+        "position": "DEF"
+      }
+    ]
+  },
+  {
+    "owner": "haigney",
+    "team_name": "Hags House of Whores",
+    "week": 16,
+    "players": [
+      {
+        "name": "Marc Bulger",
+        "position": "QB"
+      },
+      {
+        "name": "Torry Holt",
+        "position": "WR"
+      },
+      {
+        "name": "Marvin Harrison",
+        "position": "WR"
+      },
+      {
+        "name": "Edgerrin James",
+        "position": "RB"
+      },
+      {
+        "name": "Kellen Winslow",
+        "position": "TE"
+      },
+      {
+        "name": "Reggie Bush",
+        "position": "W/R"
+      },
+      {
+        "name": "Joseph Addai",
+        "position": "BN"
+      },
+      {
+        "name": "Ronnie Brown",
+        "position": "BN"
+      },
+      {
+        "name": "Brett Favre",
+        "position": "BN"
+      },
+      {
+        "name": "Javon Walker",
+        "position": "BN"
+      },
+      {
+        "name": "Kevin Jones",
+        "position": "BN"
+      },
+      {
+        "name": "Brandon Jacobs",
+        "position": "BN"
+      },
+      {
+        "name": "Devery Henderson",
+        "position": "BN"
+      },
+      {
+        "name": "Eli Manning",
+        "position": "BN"
+      },
+      {
+        "name": "Shayne Graham",
+        "position": "K"
+      },
+      {
+        "name": "Patriots",
+        "position": "DEF"
+      }
+    ]
+  },
+  {
+    "owner": "winter",
+    "team_name": "Rancid Douche Cunts",
+    "week": 16,
+    "players": [
+      {
+        "name": "Philip Rivers",
+        "position": "QB"
+      },
+      {
+        "name": "Reggie Wayne",
+        "position": "WR"
+      },
+      {
+        "name": "Roy Williams",
+        "position": "WR"
+      },
+      {
+        "name": "LaDainian Tomlinson",
+        "position": "RB"
+      },
+      {
+        "name": "Alge Crumpler",
+        "position": "TE"
+      },
+      {
+        "name": "Marion Barber",
+        "position": "W/R"
+      },
+      {
+        "name": "Ahman Green",
+        "position": "BN"
+      },
+      {
+        "name": "Thomas Jones",
+        "position": "BN"
+      },
+      {
+        "name": "Travis Henry",
+        "position": "BN"
+      },
+      {
+        "name": "Deion Branch",
+        "position": "BN"
+      },
+      {
+        "name": "Michael Turner",
+        "position": "BN"
+      },
+      {
+        "name": "Reche Caldwell",
+        "position": "BN"
+      },
+      {
+        "name": "Jay Cutler",
+        "position": "BN"
+      },
+      {
+        "name": "Jerious Norwood",
+        "position": "BN"
+      },
+      {
+        "name": "Adam Vinatieri",
+        "position": "K"
+      },
+      {
+        "name": "Chiefs",
+        "position": "DEF"
+      }
+    ]
+  },
+  {
+    "owner": "z",
+    "team_name": "Desparados",
+    "week": 16,
+    "players": [
+      {
+        "name": "Carson Palmer",
+        "position": "QB"
+      },
+      {
+        "name": "Terry Glenn",
+        "position": "WR"
+      },
+      {
+        "name": "Braylon Edwards",
+        "position": "WR"
+      },
+      {
+        "name": "Frank Gore",
+        "position": "RB"
+      },
+      {
+        "name": "Vernon Davis",
+        "position": "TE"
+      },
+      {
+        "name": "Chester Taylor",
+        "position": "W/R"
+      },
+      {
+        "name": "Muhsin Muhammad",
+        "position": "BN"
+      },
+      {
+        "name": "Rex Grossman",
+        "position": "BN"
+      },
+      {
+        "name": "Arnaz Battle",
+        "position": "BN"
+      },
+      {
+        "name": "Reuben Droughns",
+        "position": "BN"
+      },
+      {
+        "name": "Leon Washington",
+        "position": "BN"
+      },
+      {
+        "name": "Marty Booker",
+        "position": "BN"
+      },
+      {
+        "name": "Jeremy Shockey",
+        "position": "BN"
+      },
+      {
+        "name": "John Kasay",
+        "position": "K"
+      },
+      {
+        "name": "Colts",
+        "position": "DEF"
+      },
+      {
+        "name": "Eagles",
+        "position": "BN"
+      }
+    ]
+  }
+]

@@ -1,0 +1,50 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Franchise rosters · Season Ending Roster</title>
+<link rel="stylesheet" href="assets/styles.css?v=annual-4">
+<script src="assets/franchise-names.js"></script><script defer src="assets/rosters.js?v=archive-6"></script></head>
+<body>  <div class="sitebar">
+    <div class="bar-inner">
+      <div>
+        <a class="brand" href="index.html">Season Ending Roster</a>
+      </div>
+      <nav class="tabs" aria-label="Primary">
+        <a href="index.html">Home</a>
+        <a href="rosters.html" aria-current="page">Rosters</a>
+        <a href="franchises.html">Franchises</a>
+        <a href="playoffs.html">Playoffs</a>
+        <a href="seasons/index.html">Seasons</a>
+        <a href="h2h.html">Rivalries</a>
+        <a href="history.html">History</a>
+      </nav>
+    </div>
+  </div>
+
+
+<main class="wrap roster-archive">
+  <header class="page-header"><p class="mast-kicker"><a href="franchises.html">Franchise ledger</a> / Rosters</p><h1>Roster archive</h1></header>
+  <form class="controls" aria-label="Choose a franchise and season" onsubmit="return false">
+    <label>Franchise <select id="owner"></select></label><label>Season <select id="season"></select></label>
+    <a href="#streak-leaders">Longest roster streaks ↓</a>
+  </form>
+  <nav class="season-nav" aria-label="Team history"><a id="older" class="btn" hidden></a><a id="seasonPage" class="btn" hidden>Season results</a><a id="newer" class="btn" hidden></a></nav>
+  <section aria-live="polite"><p class="mast-kicker" id="edition"></p><h2 id="team">Loading rosters…</h2>
+    <div id="lineup"></div>
+  </section>
+  <section id="streak-leaders" class="section">
+    <h2 class="section-heading">Longest roster streaks</h2>
+    <p>Top 10 runs on the same franchise’s final roster, including ties. Select a year range to see the last roster in that run.</p>
+    <label>Compare franchise <select id="streak-owner"></select></label>
+    <div class="streak-boards"><section><h3 id="all-time-title">All-time top 10</h3>
+    <div class="table-scroll"><table aria-labelledby="all-time-title">
+      <thead><tr><th>Rank</th><th>Player / franchise</th><th>Seasons</th><th>Team names</th><th>Years</th></tr></thead>
+      <tbody id="streak-rows"></tbody>
+    </table></div></section>
+    <section><h3 id="franchise-title">Franchise top 10</h3>
+    <div class="table-scroll"><table aria-labelledby="franchise-title">
+      <thead><tr><th>Rank</th><th>Player / franchise</th><th>Seasons</th><th>Team names</th><th>Years</th></tr></thead>
+      <tbody id="franchise-streak-rows"></tbody>
+    </table></div></section></div>
+  </section>
+</main><footer class="site-footer"><a href="franchises.html">Franchise ledger</a><a href="seasons/index.html">Season archive</a></footer>
+</body></html>

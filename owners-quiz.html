@@ -4,51 +4,24 @@
 <meta charset="utf-8"/>
 <meta name="viewport" content="width=device-width,initial-scale=1"/>
 <title>Owner Guessing Game</title>
-<style>
-:root { --bg:#0f0f10; --card:#1b1b1d; --card2:#141416; --hover:#252528; --text:#fff; --line:#26262a; --muted:#9aa0a6; --accent:#a0c4ff; }
-*{box-sizing:border-box}
-body{margin:0;font-family:system-ui,-apple-system,Segoe UI,Roboto,Helvetica,Arial,sans-serif;background:var(--bg);color:var(--text)}
-/* minimal header – no tabs so page stays hidden */
-.sitebar{position:sticky;top:0;z-index:10;width:100%;backdrop-filter:blur(8px);background:rgba(15,15,16,.85);border-bottom:1px solid var(--line)}
-.bar-inner{margin:0 auto;max-width:900px;padding:12px 16px;display:flex;gap:12px;align-items:center;justify-content:space-between}
-.brand{font-weight:700}
-.back a{color:var(--accent);text-decoration:none;border:1px solid var(--line);padding:6px 10px;border-radius:10px}
-.back a:hover{background:var(--hover)}
-.wrap{max-width:900px;margin:24px auto;padding:0 16px}
-h1{margin:8px 0 12px}
-.controls{display:flex;gap:10px;flex-wrap:wrap;align-items:center;margin:8px 0 16px}
-select,input[type="number"],input[type="checkbox"]{background:#121214;color:var(--text);border:1px solid #2a2a2e;border-radius:10px;padding:8px 10px}
-.card{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:16px;box-shadow:0 8px 20px rgba(0,0,0,.2)}
-.big{font-size:28px;font-weight:700;margin:2px 0 10px;line-height:1.2}
-.sub{color:#cbd5e1;font-size:13px;margin-bottom:8px}
-.row{display:flex;gap:8px;flex-wrap:wrap;align-items:center}
-input[type="text"]{background:#121214;border:1px solid #2a2a2e;border-radius:10px;padding:10px 12px;color:var(--text);min-width:200px}
-.btn{color:var(--accent);text-decoration:none;border:1px solid var(--line);padding:8px 10px;border-radius:10px;cursor:pointer;background:transparent}
-.btn:hover{background:var(--hover)}
-.stats{display:flex;gap:12px;flex-wrap:wrap;color:#cbd5e1;font-size:13px;margin-top:8px}
-.good{color:#86efac} .bad{color:#fda4af} .muted{color:var(--muted)}
-hr{border:none;border-top:1px solid #202024;margin:16px 0}
-footer{margin:24px 0 36px;color:var(--muted);font-size:12px}
-kbd{padding:1px 6px;border:1px solid #2a2a2e;border-bottom-width:2px;border-radius:6px;background:#111}
-.tag{display:inline-block;border:1px solid #2a2a2e;border-radius:999px;padding:1px 8px;font-size:11px;margin-left:8px;opacity:.9}
-</style>
+<link rel="stylesheet" href="assets/styles.css?v=annual-2">
+  <script src="assets/franchise-names.js"></script>
 </head>
-<body>
+<body class="quiz-page">
 <div class="sitebar">
   <div class="bar-inner">
-    <div class="brand">Season Ending Roster</div>
+    <a class="brand" href="index.html">Season Ending Roster</a>
     <div class="back"><a href="index.html">← Back</a></div>
   </div>
 </div>
 
 <div class="wrap">
-  <h1>Guess the Owner</h1>
+  <header class="page-header"><p class="mast-kicker">League trivia</p><h1>Guess the owner</h1><p class="lead">Match each team name to its franchise owner.</p></header>
   <div class="controls">
     <label>Season from <input id="minSeason" type="number" style="width:90px"></label>
     <label>to <input id="maxSeason" type="number" style="width:90px"></label>
     <label><input id="uniqueTeams" type="checkbox" checked> Use unique team names</label>
     <button class="btn" id="rebuild">Rebuild deck</button>
-    <span class="muted" id="srcNote"></span>
   </div>
 
   <div class="card" id="game">
@@ -57,7 +30,7 @@ kbd{padding:1px 6px;border:1px solid #2a2a2e;border-bottom-width:2px;border-radi
     <div class="sub" id="meta">—</div>
 
     <div class="row">
-      <input id="guess" type="text" placeholder="Type the franchise owner and press Enter…"/>
+      <input aria-label="Franchise owner" id="guess" type="text" placeholder="Type the franchise owner and press Enter…"/>
       <button class="btn" id="check">Check</button>
       <button class="btn" id="hint">Hint</button>
       <button class="btn" id="reveal">Reveal</button>
@@ -77,6 +50,7 @@ kbd{padding:1px 6px;border:1px solid #2a2a2e;border-bottom-width:2px;border-radi
   <footer>
     • Answer with full owner name or a <em>unique</em> first name.  
     • Keyboard: <kbd>Enter</kbd> check, <kbd>Shift</kbd>+<kbd>Enter</kbd> next, <kbd>?</kbd> hint.
+  <a href="reports/index.html">League reports &nearr;</a>
   </footer>
 </div>
 
@@ -104,10 +78,17 @@ kbd{padding:1px 6px;border:1px solid #2a2a2e;border-bottom-width:2px;border-radi
 
   // --- load standings (team_name + owner + season)
   const s = await fetchText(CAND("standings_by_season.csv"));
-  const srcNote = document.getElementById('srcNote');
   if(!s.text){ document.getElementById('teamName').textContent="Could not load standings_by_season.csv"; return; }
-  srcNote.textContent = "Data: " + s.path.replace(location.origin,"");
-  const rows = parseCSV(s.text).filter(r => (r.team_name||"").trim() && (r.franchise_owner||r.owner||"").trim());
+  const careers = await fetchText(CAND("franchise_career_stats.csv"));
+  const ownerByTeam = new Map([["Reginald (vel) Johnson Harvey", "ml"]]);
+  for (const entry of parseCSV(careers.text || "")) {
+    for (const team of entry.team_names_seen.split("; ")) ownerByTeam.set(team, entry.franchise_owner);
+  }
+  ownerByTeam.set("This is fine", "ml"); // 2018 Yahoo manager michael
+  const rows = parseCSV(s.text).map(row => ({
+    ...row,
+    franchise_owner: franchiseName(row.franchise_owner || row.owner || ownerByTeam.get(row.team_name) || row.manager)
+  })).filter(row => row.team_name && row.franchise_owner);
 
   // seasons
   const seasons = [...new Set(rows.map(r => r.season))].map(n => +n).sort((a,b)=>a-b);
@@ -172,7 +153,7 @@ kbd{padding:1px 6px;border:1px solid #2a2a2e;border-bottom-width:2px;border-radi
   bestEl.textContent = best; deckSizeEl.textContent = deck.length;
 
   function pick(){
-    if(deck.length===0){ teamEl.textContent="No cards in deck."; metaEl.textContent="Adjust filters above."; return; }
+    if(deck.length===0){ idx = -1; teamEl.textContent="No cards in deck."; metaEl.textContent="Adjust filters above."; return; }
     idx = Math.floor(Math.random()*deck.length);
     const c = deck[idx];
     teamEl.textContent = c.team;
@@ -206,7 +187,7 @@ kbd{padding:1px 6px;border:1px solid #2a2a2e;border-bottom-width:2px;border-radi
       score++; streak++;
       resEl.innerHTML = `<span class="good">Correct!</span> It was <strong>${c.owner}</strong>.`;
       // remove this card from deck for variety
-      deck.splice(idx,1); deckSizeEl.textContent = deck.length;
+      deck.splice(idx,1); idx = -1; deckSizeEl.textContent = deck.length;
     } else {
       streak = 0;
       // show a gentle nudge (owners with same first name if ambiguous)

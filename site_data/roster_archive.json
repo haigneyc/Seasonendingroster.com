@@ -1,0 +1,4185 @@
+{
+  "franchises": {
+    "ian": [
+      {
+        "season": 2025,
+        "team": "The Future Kings of Trash",
+        "key": "461.l.206734.t.8",
+        "week": 17
+      },
+      {
+        "season": 2024,
+        "team": "The Future Kings of Trash",
+        "key": "449.l.47540.t.8",
+        "week": 17
+      },
+      {
+        "season": 2023,
+        "team": "The Future Kings of Trash",
+        "key": "423.l.34101.t.8",
+        "week": 17
+      },
+      {
+        "season": 2022,
+        "team": "The Future Kings of Trash",
+        "key": "414.l.4650.t.7",
+        "week": 17
+      },
+      {
+        "season": 2021,
+        "team": "Stone Cold Steve Austin Ekeler",
+        "key": "406.l.14960.t.2",
+        "week": 17
+      },
+      {
+        "season": 2020,
+        "team": "DancinOnTheThielen",
+        "key": "399.l.62861.t.11",
+        "week": 16
+      },
+      {
+        "season": 2019,
+        "team": "The Unclean Spleens",
+        "key": "390.l.41707.t.8",
+        "week": 16
+      },
+      {
+        "season": 2018,
+        "team": "TakeMeToTheHospital",
+        "key": "380.l.45399.t.2",
+        "week": 16
+      },
+      {
+        "season": 2017,
+        "team": "ButtLordsOfCamillus",
+        "key": "371.l.9091.t.7",
+        "week": 16
+      },
+      {
+        "season": 2016,
+        "team": "StankinAssButtLords",
+        "key": "359.l.4802.t.7",
+        "week": 16
+      },
+      {
+        "season": 2015,
+        "team": "StankinAssButtLords",
+        "key": "348.l.2217.t.9",
+        "week": 16
+      },
+      {
+        "season": 2014,
+        "team": "StankinAssButtLords",
+        "key": "331.l.9798.t.10",
+        "week": 16
+      },
+      {
+        "season": 2013,
+        "team": "StankinAssButtLords",
+        "key": "314.l.8347.t.10",
+        "week": 16
+      },
+      {
+        "season": 2012,
+        "team": "StankinAssButtLords",
+        "key": "273.l.60866.t.12",
+        "week": 16
+      },
+      {
+        "season": 2011,
+        "team": "BonerLoafCuntPasta",
+        "key": "257.l.44332.t.10",
+        "week": 16
+      },
+      {
+        "season": 2010,
+        "team": "BonerLoafCuntPasta",
+        "key": "242.l.71871.t.5",
+        "week": 16
+      },
+      {
+        "season": 2009,
+        "team": "BonerLoafCuntPasta",
+        "key": "222.l.47740.t.5",
+        "week": 16
+      },
+      {
+        "season": 2008,
+        "team": "BonerLoafCuntPasta",
+        "key": "200.l.2315.t.9",
+        "week": 16
+      },
+      {
+        "season": 2007,
+        "team": "LA BrucesOf Endicott",
+        "key": "176.l.20683.t.10",
+        "week": 16
+      },
+      {
+        "season": 2006,
+        "team": "BonerLoaf Cunt Pasta",
+        "key": "153.l.358894.t.9",
+        "week": 16
+      },
+      {
+        "season": 2005,
+        "team": "Grunting Grundles",
+        "key": "124.l.494589.t.2",
+        "week": 17
+      },
+      {
+        "season": 2004,
+        "team": "Grunting Grundles",
+        "key": "101.l.442122.t.7",
+        "week": 17
+      }
+    ],
+    "altman": [
+      {
+        "season": 2025,
+        "team": "Dick$hinersConnivers",
+        "key": "461.l.206734.t.2",
+        "week": 17
+      },
+      {
+        "season": 2024,
+        "team": "Dick$hinersConnivers",
+        "key": "449.l.47540.t.2",
+        "week": 17
+      },
+      {
+        "season": 2023,
+        "team": "Dick$hinersConnivers",
+        "key": "423.l.34101.t.2",
+        "week": 17
+      },
+      {
+        "season": 2022,
+        "team": "2CockConnivers",
+        "key": "414.l.4650.t.10",
+        "week": 17
+      },
+      {
+        "season": 2021,
+        "team": "The Regressing IdiOTTs.",
+        "key": "406.l.14960.t.8",
+        "week": 17
+      },
+      {
+        "season": 2020,
+        "team": "Ten and Under",
+        "key": "399.l.62861.t.4",
+        "week": 16
+      },
+      {
+        "season": 2019,
+        "team": "Khaleesi's Connivers",
+        "key": "390.l.41707.t.2",
+        "week": 16
+      },
+      {
+        "season": 2018,
+        "team": "DickShinersConnivers",
+        "key": "380.l.45399.t.3",
+        "week": 16
+      },
+      {
+        "season": 2017,
+        "team": "DickShinersConnivers",
+        "key": "371.l.9091.t.9",
+        "week": 16
+      },
+      {
+        "season": 2016,
+        "team": "The Connivers",
+        "key": "359.l.4802.t.2",
+        "week": 16
+      },
+      {
+        "season": 2015,
+        "team": "DickShinersConnivers",
+        "key": "348.l.2217.t.5",
+        "week": 16
+      },
+      {
+        "season": 2014,
+        "team": "DickShinersConnivers",
+        "key": "331.l.9798.t.2",
+        "week": 16
+      },
+      {
+        "season": 2013,
+        "team": "Conniving Crentists",
+        "key": "314.l.8347.t.2",
+        "week": 16
+      },
+      {
+        "season": 2012,
+        "team": "Connive Me Maybe",
+        "key": "273.l.60866.t.4",
+        "week": 16
+      },
+      {
+        "season": 2011,
+        "team": "ConnivingCamJammers",
+        "key": "257.l.44332.t.6",
+        "week": 16
+      },
+      {
+        "season": 2010,
+        "team": "DickShinersConnivers",
+        "key": "242.l.71871.t.11",
+        "week": 16
+      },
+      {
+        "season": 2009,
+        "team": "DickShinersConnivers",
+        "key": "222.l.47740.t.3",
+        "week": 16
+      },
+      {
+        "season": 2008,
+        "team": "DickShinersConnivers",
+        "key": "200.l.2315.t.5",
+        "week": 16
+      },
+      {
+        "season": 2007,
+        "team": "DickShinersConnivers",
+        "key": "176.l.20683.t.6",
+        "week": 16
+      },
+      {
+        "season": 2006,
+        "team": "The Connivers",
+        "key": "153.l.358894.t.3",
+        "week": 16
+      },
+      {
+        "season": 2005,
+        "team": "The Connivers",
+        "key": "124.l.494589.t.4",
+        "week": 17
+      },
+      {
+        "season": 2004,
+        "team": "The Connivers",
+        "key": "101.l.442122.t.3",
+        "week": 17
+      }
+    ],
+    "ott": [
+      {
+        "season": 2025,
+        "team": "Ottoman Empire",
+        "key": "461.l.206734.t.6",
+        "week": 17
+      },
+      {
+        "season": 2024,
+        "team": "Ottoman Empire",
+        "key": "449.l.47540.t.6",
+        "week": 17
+      },
+      {
+        "season": 2023,
+        "team": "Ottoman Empire",
+        "key": "423.l.34101.t.6",
+        "week": 17
+      },
+      {
+        "season": 2022,
+        "team": "Ottoman Empire",
+        "key": "414.l.4650.t.5",
+        "week": 17
+      },
+      {
+        "season": 2021,
+        "team": "Ottoman Empire",
+        "key": "406.l.14960.t.6",
+        "week": 17
+      },
+      {
+        "season": 2020,
+        "team": "Ottoman Empire",
+        "key": "399.l.62861.t.6",
+        "week": 16
+      },
+      {
+        "season": 2019,
+        "team": "Ottoman Empire",
+        "key": "390.l.41707.t.6",
+        "week": 16
+      },
+      {
+        "season": 2018,
+        "team": "Ottoman Empire",
+        "key": "380.l.45399.t.7",
+        "week": 16
+      },
+      {
+        "season": 2017,
+        "team": "Peter Gunz",
+        "key": "371.l.9091.t.3",
+        "week": 16
+      },
+      {
+        "season": 2016,
+        "team": "Kiss my cock",
+        "key": "359.l.4802.t.5",
+        "week": 16
+      },
+      {
+        "season": 2015,
+        "team": "Ottoman Empire",
+        "key": "348.l.2217.t.3",
+        "week": 16
+      },
+      {
+        "season": 2014,
+        "team": "Ottoman Empire",
+        "key": "331.l.9798.t.3",
+        "week": 16
+      },
+      {
+        "season": 2013,
+        "team": "Ottoman Empire",
+        "key": "314.l.8347.t.3",
+        "week": 16
+      },
+      {
+        "season": 2012,
+        "team": "Ottoman Empire",
+        "key": "273.l.60866.t.2",
+        "week": 16
+      },
+      {
+        "season": 2011,
+        "team": "Ottoman Empire",
+        "key": "257.l.44332.t.3",
+        "week": 16
+      },
+      {
+        "season": 2010,
+        "team": "Ottoman Empire",
+        "key": "242.l.71871.t.8",
+        "week": 16
+      },
+      {
+        "season": 2009,
+        "team": "Urban Ottfitters",
+        "key": "222.l.47740.t.9",
+        "week": 16
+      },
+      {
+        "season": 2008,
+        "team": "Cunning Stunts",
+        "key": "200.l.2315.t.7",
+        "week": 16
+      },
+      {
+        "season": 2007,
+        "team": "Yellow Fever",
+        "key": "176.l.20683.t.3",
+        "week": 16
+      },
+      {
+        "season": 2006,
+        "team": "#1Stunners",
+        "key": "153.l.358894.t.5",
+        "week": 16
+      },
+      {
+        "season": 2005,
+        "team": "99 Problems",
+        "key": "124.l.494589.t.9",
+        "week": 17
+      },
+      {
+        "season": 2004,
+        "team": "TKOSpikes",
+        "key": "101.l.442122.t.4",
+        "week": 17
+      }
+    ],
+    "slater": [
+      {
+        "season": 2025,
+        "team": "Don\u2019t Rock The Goat",
+        "key": "461.l.206734.t.4",
+        "week": 17
+      },
+      {
+        "season": 2024,
+        "team": "Don\u2019t Rock The Goat",
+        "key": "449.l.47540.t.4",
+        "week": 17
+      },
+      {
+        "season": 2023,
+        "team": "Don\u2019t Rock The Goat",
+        "key": "423.l.34101.t.4",
+        "week": 17
+      },
+      {
+        "season": 2022,
+        "team": "Don\u2019t Rock The Goat",
+        "key": "414.l.4650.t.3",
+        "week": 17
+      },
+      {
+        "season": 2021,
+        "team": "Don\u2019t Rock The Goat",
+        "key": "406.l.14960.t.3",
+        "week": 17
+      },
+      {
+        "season": 2020,
+        "team": "Don\u2019t Rock The Goat",
+        "key": "399.l.62861.t.2",
+        "week": 16
+      },
+      {
+        "season": 2019,
+        "team": "Don\u2019t Rock The Goat",
+        "key": "390.l.41707.t.3",
+        "week": 16
+      },
+      {
+        "season": 2018,
+        "team": "Goat",
+        "key": "380.l.45399.t.4",
+        "week": 16
+      },
+      {
+        "season": 2017,
+        "team": "Goat",
+        "key": "371.l.9091.t.2",
+        "week": 16
+      },
+      {
+        "season": 2016,
+        "team": "Goat",
+        "key": "359.l.4802.t.3",
+        "week": 16
+      },
+      {
+        "season": 2015,
+        "team": "Goat",
+        "key": "348.l.2217.t.8",
+        "week": 16
+      },
+      {
+        "season": 2014,
+        "team": "Goat",
+        "key": "331.l.9798.t.7",
+        "week": 16
+      },
+      {
+        "season": 2013,
+        "team": "Goat",
+        "key": "314.l.8347.t.4",
+        "week": 16
+      },
+      {
+        "season": 2012,
+        "team": "Goat",
+        "key": "273.l.60866.t.5",
+        "week": 16
+      },
+      {
+        "season": 2011,
+        "team": "Goat",
+        "key": "257.l.44332.t.5",
+        "week": 16
+      },
+      {
+        "season": 2010,
+        "team": "Goat",
+        "key": "242.l.71871.t.1",
+        "week": 16
+      },
+      {
+        "season": 2009,
+        "team": "Goat",
+        "key": "222.l.47740.t.10",
+        "week": 16
+      },
+      {
+        "season": 2008,
+        "team": "Goat",
+        "key": "200.l.2315.t.3",
+        "week": 16
+      },
+      {
+        "season": 2007,
+        "team": "Goat",
+        "key": "176.l.20683.t.2",
+        "week": 16
+      },
+      {
+        "season": 2006,
+        "team": "Goat",
+        "key": "153.l.358894.t.4",
+        "week": 16
+      },
+      {
+        "season": 2005,
+        "team": "Goat",
+        "key": "124.l.494589.t.3",
+        "week": 17
+      },
+      {
+        "season": 2004,
+        "team": "Goat",
+        "key": "101.l.442122.t.6",
+        "week": 17
+      }
+    ],
+    "vern": [
+      {
+        "season": 2025,
+        "team": "the stunods",
+        "key": "461.l.206734.t.12",
+        "week": 17
+      },
+      {
+        "season": 2024,
+        "team": "the stunods",
+        "key": "449.l.47540.t.12",
+        "week": 17
+      },
+      {
+        "season": 2023,
+        "team": "the stunods",
+        "key": "423.l.34101.t.12",
+        "week": 17
+      },
+      {
+        "season": 2022,
+        "team": "the stunods",
+        "key": "414.l.4650.t.11",
+        "week": 17
+      },
+      {
+        "season": 2021,
+        "team": "the stunods",
+        "key": "406.l.14960.t.12",
+        "week": 17
+      },
+      {
+        "season": 2020,
+        "team": "the stunods",
+        "key": "399.l.62861.t.10",
+        "week": 16
+      },
+      {
+        "season": 2019,
+        "team": "the stunods",
+        "key": "390.l.41707.t.11",
+        "week": 16
+      },
+      {
+        "season": 2018,
+        "team": "the stunods",
+        "key": "380.l.45399.t.12",
+        "week": 16
+      },
+      {
+        "season": 2017,
+        "team": "the stunods",
+        "key": "371.l.9091.t.11",
+        "week": 16
+      },
+      {
+        "season": 2016,
+        "team": "the stunods",
+        "key": "359.l.4802.t.12",
+        "week": 16
+      },
+      {
+        "season": 2015,
+        "team": "the stunods",
+        "key": "348.l.2217.t.11",
+        "week": 16
+      },
+      {
+        "season": 2014,
+        "team": "the stunods",
+        "key": "331.l.9798.t.11",
+        "week": 16
+      },
+      {
+        "season": 2013,
+        "team": "the stunods",
+        "key": "314.l.8347.t.8",
+        "week": 16
+      },
+      {
+        "season": 2012,
+        "team": "the stunods",
+        "key": "273.l.60866.t.11",
+        "week": 16
+      },
+      {
+        "season": 2011,
+        "team": "the stunods",
+        "key": "257.l.44332.t.11",
+        "week": 16
+      },
+      {
+        "season": 2010,
+        "team": "the stunods",
+        "key": "242.l.71871.t.10",
+        "week": 16
+      },
+      {
+        "season": 2009,
+        "team": "the stunods",
+        "key": "222.l.47740.t.8",
+        "week": 16
+      },
+      {
+        "season": 2008,
+        "team": "the stunods",
+        "key": "200.l.2315.t.11",
+        "week": 16
+      },
+      {
+        "season": 2007,
+        "team": "the stunods",
+        "key": "176.l.20683.t.9",
+        "week": 16
+      },
+      {
+        "season": 2006,
+        "team": "the_isotopes",
+        "key": "153.l.358894.t.10",
+        "week": 16
+      },
+      {
+        "season": 2005,
+        "team": "the stunods",
+        "key": "124.l.494589.t.10",
+        "week": 17
+      },
+      {
+        "season": 2004,
+        "team": "Los_ticos",
+        "key": "101.l.442122.t.9",
+        "week": 17
+      }
+    ],
+    "trendo": [
+      {
+        "season": 2014,
+        "team": "Professor Keystone",
+        "key": "331.l.9798.t.9",
+        "week": 16
+      },
+      {
+        "season": 2013,
+        "team": "Professor Keystone",
+        "key": "314.l.8347.t.9",
+        "week": 16
+      },
+      {
+        "season": 2012,
+        "team": "Professor Keystone",
+        "key": "273.l.60866.t.8",
+        "week": 16
+      },
+      {
+        "season": 2011,
+        "team": "Professor Keystone",
+        "key": "257.l.44332.t.7",
+        "week": 16
+      },
+      {
+        "season": 2010,
+        "team": "Professor Keystone",
+        "key": "242.l.71871.t.3",
+        "week": 16
+      },
+      {
+        "season": 2009,
+        "team": "Professor Keystone",
+        "key": "222.l.47740.t.1",
+        "week": 16
+      },
+      {
+        "season": 2008,
+        "team": "Professor Keystone",
+        "key": "200.l.2315.t.2",
+        "week": 16
+      },
+      {
+        "season": 2007,
+        "team": "Dr. Dartmaster",
+        "key": "176.l.20683.t.7",
+        "week": 16
+      },
+      {
+        "season": 2006,
+        "team": "The Dartmaster",
+        "key": "153.l.358894.t.2",
+        "week": 16
+      },
+      {
+        "season": 2005,
+        "team": "The Dartmaster",
+        "key": "124.l.494589.t.8",
+        "week": 17
+      },
+      {
+        "season": 2004,
+        "team": "Drinkin' in the Yard",
+        "key": "101.l.442122.t.8",
+        "week": 17
+      }
+    ],
+    "johnny": [
+      {
+        "season": 2025,
+        "team": "The Assbags",
+        "key": "461.l.206734.t.7",
+        "week": 17
+      },
+      {
+        "season": 2024,
+        "team": "The Assbags",
+        "key": "449.l.47540.t.7",
+        "week": 17
+      },
+      {
+        "season": 2023,
+        "team": "The Assbags",
+        "key": "423.l.34101.t.7",
+        "week": 17
+      },
+      {
+        "season": 2022,
+        "team": "The Assbags",
+        "key": "414.l.4650.t.8",
+        "week": 17
+      },
+      {
+        "season": 2021,
+        "team": "The Assbags",
+        "key": "406.l.14960.t.9",
+        "week": 17
+      },
+      {
+        "season": 2020,
+        "team": "The Assbags",
+        "key": "399.l.62861.t.8",
+        "week": 16
+      },
+      {
+        "season": 2019,
+        "team": "The Assbags",
+        "key": "390.l.41707.t.9",
+        "week": 16
+      },
+      {
+        "season": 2018,
+        "team": "The Assbags",
+        "key": "380.l.45399.t.10",
+        "week": 16
+      },
+      {
+        "season": 2017,
+        "team": "The Assbags",
+        "key": "371.l.9091.t.8",
+        "week": 16
+      },
+      {
+        "season": 2016,
+        "team": "The Assbags",
+        "key": "359.l.4802.t.9",
+        "week": 16
+      },
+      {
+        "season": 2015,
+        "team": "The Assbags",
+        "key": "348.l.2217.t.10",
+        "week": 16
+      },
+      {
+        "season": 2014,
+        "team": "The Assbags",
+        "key": "331.l.9798.t.12",
+        "week": 16
+      },
+      {
+        "season": 2013,
+        "team": "The Assbags",
+        "key": "314.l.8347.t.12",
+        "week": 16
+      },
+      {
+        "season": 2012,
+        "team": "The Assbags",
+        "key": "273.l.60866.t.9",
+        "week": 16
+      },
+      {
+        "season": 2011,
+        "team": "The Assbags",
+        "key": "257.l.44332.t.9",
+        "week": 16
+      },
+      {
+        "season": 2010,
+        "team": "The Assbags",
+        "key": "242.l.71871.t.9",
+        "week": 16
+      },
+      {
+        "season": 2009,
+        "team": "The Assbags",
+        "key": "222.l.47740.t.12",
+        "week": 16
+      },
+      {
+        "season": 2008,
+        "team": "Assbags",
+        "key": "200.l.2315.t.8",
+        "week": 16
+      },
+      {
+        "season": 2007,
+        "team": "Assbags",
+        "key": "176.l.20683.t.8",
+        "week": 16
+      },
+      {
+        "season": 2006,
+        "team": "The Assbags",
+        "key": "153.l.358894.t.8",
+        "week": 16
+      },
+      {
+        "season": 2005,
+        "team": "The Assbags",
+        "key": "124.l.494589.t.5",
+        "week": 17
+      },
+      {
+        "season": 2004,
+        "team": "Btch McFcky Pants",
+        "key": "101.l.442122.t.2",
+        "week": 17
+      }
+    ],
+    "haigney": [
+      {
+        "season": 2025,
+        "team": "The Horsemasters",
+        "key": "461.l.206734.t.1",
+        "week": 17
+      },
+      {
+        "season": 2024,
+        "team": "The Horsemasters",
+        "key": "449.l.47540.t.1",
+        "week": 17
+      },
+      {
+        "season": 2023,
+        "team": "The Horsemasters",
+        "key": "423.l.34101.t.1",
+        "week": 17
+      },
+      {
+        "season": 2022,
+        "team": "The Horsemasters",
+        "key": "414.l.4650.t.1",
+        "week": 17
+      },
+      {
+        "season": 2021,
+        "team": "The Horsemasters",
+        "key": "406.l.14960.t.1",
+        "week": 17
+      },
+      {
+        "season": 2020,
+        "team": "The Horsemasters",
+        "key": "399.l.62861.t.1",
+        "week": 16
+      },
+      {
+        "season": 2019,
+        "team": "The Horsemasters",
+        "key": "390.l.41707.t.1",
+        "week": 16
+      },
+      {
+        "season": 2018,
+        "team": "The Horsemasters",
+        "key": "380.l.45399.t.1",
+        "week": 16
+      },
+      {
+        "season": 2017,
+        "team": "The Horsemasters",
+        "key": "371.l.9091.t.1",
+        "week": 16
+      },
+      {
+        "season": 2016,
+        "team": "The Horsemasters",
+        "key": "359.l.4802.t.1",
+        "week": 16
+      },
+      {
+        "season": 2015,
+        "team": "The Horsemasters",
+        "key": "348.l.2217.t.1",
+        "week": 16
+      },
+      {
+        "season": 2014,
+        "team": "The Horsemasters",
+        "key": "331.l.9798.t.1",
+        "week": 16
+      },
+      {
+        "season": 2013,
+        "team": "The Horsemasters",
+        "key": "314.l.8347.t.1",
+        "week": 16
+      },
+      {
+        "season": 2012,
+        "team": "The Glue Factory",
+        "key": "273.l.60866.t.1",
+        "week": 16
+      },
+      {
+        "season": 2011,
+        "team": "The Horsemasters",
+        "key": "257.l.44332.t.1",
+        "week": 16
+      },
+      {
+        "season": 2010,
+        "team": "KAAAAEEEDDINNGGGGGGG",
+        "key": "242.l.71871.t.12",
+        "week": 16
+      },
+      {
+        "season": 2009,
+        "team": "Hags House of Whores",
+        "key": "222.l.47740.t.4",
+        "week": 16
+      },
+      {
+        "season": 2008,
+        "team": "Hags House of Whores",
+        "key": "200.l.2315.t.1",
+        "week": 16
+      },
+      {
+        "season": 2007,
+        "team": "Hags House of Whores",
+        "key": "176.l.20683.t.1",
+        "week": 16
+      },
+      {
+        "season": 2006,
+        "team": "Hags House of Whores",
+        "key": "153.l.358894.t.1",
+        "week": 16
+      },
+      {
+        "season": 2005,
+        "team": "Hags of Hagglestick",
+        "key": "124.l.494589.t.1",
+        "week": 17
+      },
+      {
+        "season": 2004,
+        "team": "Hags of Hagglestick",
+        "key": "101.l.442122.t.1",
+        "week": 17
+      }
+    ],
+    "winter": [
+      {
+        "season": 2025,
+        "team": "The RDCs",
+        "key": "461.l.206734.t.10",
+        "week": 17
+      },
+      {
+        "season": 2024,
+        "team": "The RDCs",
+        "key": "449.l.47540.t.10",
+        "week": 17
+      },
+      {
+        "season": 2023,
+        "team": "The RDCs",
+        "key": "423.l.34101.t.10",
+        "week": 17
+      },
+      {
+        "season": 2022,
+        "team": "The RDCs",
+        "key": "414.l.4650.t.6",
+        "week": 17
+      },
+      {
+        "season": 2021,
+        "team": "Rancid Dead Corpses",
+        "key": "406.l.14960.t.7",
+        "week": 17
+      },
+      {
+        "season": 2020,
+        "team": "Rancid Dead Corpses",
+        "key": "399.l.62861.t.9",
+        "week": 16
+      },
+      {
+        "season": 2019,
+        "team": "The RDCs",
+        "key": "390.l.41707.t.10",
+        "week": 16
+      },
+      {
+        "season": 2018,
+        "team": "The RDCs",
+        "key": "380.l.45399.t.11",
+        "week": 16
+      },
+      {
+        "season": 2017,
+        "team": "The RDCs",
+        "key": "371.l.9091.t.10",
+        "week": 16
+      },
+      {
+        "season": 2016,
+        "team": "The RDCs",
+        "key": "359.l.4802.t.11",
+        "week": 16
+      },
+      {
+        "season": 2015,
+        "team": "The RDCs",
+        "key": "348.l.2217.t.4",
+        "week": 16
+      },
+      {
+        "season": 2014,
+        "team": "Rancid Douche Cunts",
+        "key": "331.l.9798.t.4",
+        "week": 16
+      },
+      {
+        "season": 2013,
+        "team": "Rancid Douche Cunts",
+        "key": "314.l.8347.t.6",
+        "week": 16
+      },
+      {
+        "season": 2012,
+        "team": "Rancid Douche Cunts",
+        "key": "273.l.60866.t.3",
+        "week": 16
+      },
+      {
+        "season": 2011,
+        "team": "Rancid Douche Cunts",
+        "key": "257.l.44332.t.2",
+        "week": 16
+      },
+      {
+        "season": 2010,
+        "team": "Rancid Douche Cunts",
+        "key": "242.l.71871.t.7",
+        "week": 16
+      },
+      {
+        "season": 2009,
+        "team": "Rancid Douche Cunts",
+        "key": "222.l.47740.t.11",
+        "week": 16
+      },
+      {
+        "season": 2008,
+        "team": "Rancid Douche Cunts",
+        "key": "200.l.2315.t.6",
+        "week": 16
+      },
+      {
+        "season": 2007,
+        "team": "Rancid Douche Cunts",
+        "key": "176.l.20683.t.5",
+        "week": 16
+      },
+      {
+        "season": 2006,
+        "team": "Rancid Douche Cunts",
+        "key": "153.l.358894.t.6",
+        "week": 16
+      },
+      {
+        "season": 2005,
+        "team": "Rancid Douche Cunts",
+        "key": "124.l.494589.t.6",
+        "week": 17
+      },
+      {
+        "season": 2004,
+        "team": "Rancid Douche Cunts",
+        "key": "101.l.442122.t.5",
+        "week": 17
+      }
+    ],
+    "matty": [
+      {
+        "season": 2025,
+        "team": "Food Bag",
+        "key": "461.l.206734.t.11",
+        "week": 17
+      },
+      {
+        "season": 2024,
+        "team": "Food Bag",
+        "key": "449.l.47540.t.11",
+        "week": 17
+      },
+      {
+        "season": 2023,
+        "team": "The Sound Machines",
+        "key": "423.l.34101.t.11",
+        "week": 17
+      },
+      {
+        "season": 2022,
+        "team": "The Sound Machines",
+        "key": "414.l.4650.t.12",
+        "week": 17
+      },
+      {
+        "season": 2021,
+        "team": "We Got Worms",
+        "key": "406.l.14960.t.10",
+        "week": 17
+      },
+      {
+        "season": 2020,
+        "team": "The Daniel Tigers",
+        "key": "399.l.62861.t.5",
+        "week": 16
+      },
+      {
+        "season": 2019,
+        "team": "Leave It Matty",
+        "key": "390.l.41707.t.5",
+        "week": 16
+      },
+      {
+        "season": 2018,
+        "team": "Leave It Matty",
+        "key": "380.l.45399.t.6",
+        "week": 16
+      },
+      {
+        "season": 2017,
+        "team": "Leave It Matty",
+        "key": "371.l.9091.t.4",
+        "week": 16
+      },
+      {
+        "season": 2016,
+        "team": "Leave It Matty",
+        "key": "359.l.4802.t.8",
+        "week": 16
+      },
+      {
+        "season": 2015,
+        "team": "Team Snake Juice",
+        "key": "348.l.2217.t.12",
+        "week": 16
+      },
+      {
+        "season": 2004,
+        "team": "SBU",
+        "key": "101.l.442122.t.10",
+        "week": 17
+      }
+    ],
+    "z": [
+      {
+        "season": 2016,
+        "team": "Desparados",
+        "key": "359.l.4802.t.4",
+        "week": 16
+      },
+      {
+        "season": 2015,
+        "team": "I'veGotPO",
+        "key": "348.l.2217.t.7",
+        "week": 16
+      },
+      {
+        "season": 2014,
+        "team": "Future Kings of Odds",
+        "key": "331.l.9798.t.5",
+        "week": 16
+      },
+      {
+        "season": 2013,
+        "team": "Once & Future Kings",
+        "key": "314.l.8347.t.11",
+        "week": 16
+      },
+      {
+        "season": 2012,
+        "team": "Once & Future Kings",
+        "key": "273.l.60866.t.6",
+        "week": 16
+      },
+      {
+        "season": 2011,
+        "team": "Luck Is Mine",
+        "key": "257.l.44332.t.4",
+        "week": 16
+      },
+      {
+        "season": 2010,
+        "team": "Wizard of Odds",
+        "key": "242.l.71871.t.4",
+        "week": 16
+      },
+      {
+        "season": 2009,
+        "team": "Outlaws",
+        "key": "222.l.47740.t.2",
+        "week": 16
+      },
+      {
+        "season": 2008,
+        "team": "Desperados",
+        "key": "200.l.2315.t.4",
+        "week": 16
+      },
+      {
+        "season": 2007,
+        "team": "Desparados",
+        "key": "176.l.20683.t.4",
+        "week": 16
+      },
+      {
+        "season": 2006,
+        "team": "Desparados",
+        "key": "153.l.358894.t.7",
+        "week": 16
+      },
+      {
+        "season": 2005,
+        "team": "Desperados",
+        "key": "124.l.494589.t.7",
+        "week": 17
+      }
+    ],
+    "ml": [
+      {
+        "season": 2025,
+        "team": "Reginald (vel) Johnson Harvey",
+        "key": "461.l.206734.t.3",
+        "week": 17
+      },
+      {
+        "season": 2024,
+        "team": "I\u2019ll See You Later Walker",
+        "key": "449.l.47540.t.3",
+        "week": 17
+      },
+      {
+        "season": 2023,
+        "team": "I\u2019ll See You Later Walker",
+        "key": "423.l.34101.t.3",
+        "week": 17
+      },
+      {
+        "season": 2022,
+        "team": "Dollar Store Les Snead",
+        "key": "414.l.4650.t.2",
+        "week": 17
+      },
+      {
+        "season": 2021,
+        "team": "Banana Slamma!!",
+        "key": "406.l.14960.t.5",
+        "week": 17
+      },
+      {
+        "season": 2020,
+        "team": "King Henry MFers",
+        "key": "399.l.62861.t.12",
+        "week": 16
+      },
+      {
+        "season": 2019,
+        "team": "Trust the Process",
+        "key": "390.l.41707.t.12",
+        "week": 16
+      },
+      {
+        "season": 2018,
+        "team": "This is fine",
+        "key": "380.l.45399.t.8",
+        "week": 16
+      },
+      {
+        "season": 2017,
+        "team": "Russellhustle&bustle",
+        "key": "371.l.9091.t.5",
+        "week": 16
+      },
+      {
+        "season": 2016,
+        "team": "Russellhustle&bustle",
+        "key": "359.l.4802.t.10",
+        "week": 16
+      },
+      {
+        "season": 2015,
+        "team": "The Non-Factors",
+        "key": "348.l.2217.t.6",
+        "week": 16
+      },
+      {
+        "season": 2014,
+        "team": "The Non-Factors",
+        "key": "331.l.9798.t.6",
+        "week": 16
+      },
+      {
+        "season": 2013,
+        "team": "The Non-Factors",
+        "key": "314.l.8347.t.5",
+        "week": 16
+      },
+      {
+        "season": 2012,
+        "team": "The Non-Factors",
+        "key": "273.l.60866.t.7",
+        "week": 16
+      },
+      {
+        "season": 2011,
+        "team": "MatsuisHouseofPorn",
+        "key": "257.l.44332.t.8",
+        "week": 16
+      },
+      {
+        "season": 2010,
+        "team": "MatsuisHouseofPorn",
+        "key": "242.l.71871.t.2",
+        "week": 16
+      },
+      {
+        "season": 2009,
+        "team": "MatsuisHouseofPorn",
+        "key": "222.l.47740.t.6",
+        "week": 16
+      },
+      {
+        "season": 2008,
+        "team": "La Vida Locas",
+        "key": "200.l.2315.t.10",
+        "week": 16
+      }
+    ],
+    "sterbank": [
+      {
+        "season": 2025,
+        "team": "The Mustard Museum",
+        "key": "461.l.206734.t.9",
+        "week": 17
+      },
+      {
+        "season": 2024,
+        "team": "The Mustard Museum",
+        "key": "449.l.47540.t.9",
+        "week": 17
+      },
+      {
+        "season": 2023,
+        "team": "The Mustard Museum",
+        "key": "423.l.34101.t.9",
+        "week": 17
+      },
+      {
+        "season": 2022,
+        "team": "The Mustard Museum",
+        "key": "414.l.4650.t.9",
+        "week": 17
+      },
+      {
+        "season": 2021,
+        "team": "The Mustard Museum",
+        "key": "406.l.14960.t.11",
+        "week": 17
+      },
+      {
+        "season": 2020,
+        "team": "The Mustard Museum",
+        "key": "399.l.62861.t.7",
+        "week": 16
+      },
+      {
+        "season": 2019,
+        "team": "Slack-Jaw'd Redman",
+        "key": "390.l.41707.t.7",
+        "week": 16
+      },
+      {
+        "season": 2018,
+        "team": "Slack-Jaw'd Redman",
+        "key": "380.l.45399.t.9",
+        "week": 16
+      },
+      {
+        "season": 2017,
+        "team": "Slack-Jaw'd Redman",
+        "key": "371.l.9091.t.6",
+        "week": 16
+      },
+      {
+        "season": 2016,
+        "team": "Slack-Jaw'd Redman",
+        "key": "359.l.4802.t.6",
+        "week": 16
+      },
+      {
+        "season": 2015,
+        "team": "Slack-Jaw'd Redman",
+        "key": "348.l.2217.t.2",
+        "week": 16
+      },
+      {
+        "season": 2014,
+        "team": "Slack-Jaw'd Redman",
+        "key": "331.l.9798.t.8",
+        "week": 16
+      },
+      {
+        "season": 2013,
+        "team": "Slack-Jaw'd Redman",
+        "key": "314.l.8347.t.7",
+        "week": 16
+      },
+      {
+        "season": 2012,
+        "team": "Slack-Jaw'd Redman",
+        "key": "273.l.60866.t.10",
+        "week": 16
+      },
+      {
+        "season": 2011,
+        "team": "Slack-Jaw'd Redman",
+        "key": "257.l.44332.t.12",
+        "week": 16
+      },
+      {
+        "season": 2010,
+        "team": "Slack-Jaw'd Redman",
+        "key": "242.l.71871.t.6",
+        "week": 16
+      },
+      {
+        "season": 2009,
+        "team": "Slack Jaw`d Redman",
+        "key": "222.l.47740.t.7",
+        "week": 16
+      },
+      {
+        "season": 2008,
+        "team": "KoroCompany",
+        "key": "200.l.2315.t.12",
+        "week": 16
+      }
+    ],
+    "kratz": [
+      {
+        "season": 2025,
+        "team": "howthewesTWOn",
+        "key": "461.l.206734.t.5",
+        "week": 17
+      },
+      {
+        "season": 2024,
+        "team": "howthewesTWOn",
+        "key": "449.l.47540.t.5",
+        "week": 17
+      },
+      {
+        "season": 2023,
+        "team": "howthewesTWOn",
+        "key": "423.l.34101.t.5",
+        "week": 17
+      },
+      {
+        "season": 2022,
+        "team": "howthewesTWOn",
+        "key": "414.l.4650.t.4",
+        "week": 17
+      },
+      {
+        "season": 2021,
+        "team": "howthewesTWOn",
+        "key": "406.l.14960.t.4",
+        "week": 17
+      },
+      {
+        "season": 2020,
+        "team": "HowTheWestWon",
+        "key": "399.l.62861.t.3",
+        "week": 16
+      },
+      {
+        "season": 2019,
+        "team": "HowTheWestWon",
+        "key": "390.l.41707.t.4",
+        "week": 16
+      },
+      {
+        "season": 2018,
+        "team": "HowTheWestWillWin",
+        "key": "380.l.45399.t.5",
+        "week": 16
+      },
+      {
+        "season": 2017,
+        "team": "HowTheWestWillWin",
+        "key": "371.l.9091.t.12",
+        "week": 16
+      }
+    ]
+  },
+  "snapshots": [
+    2004,
+    2005,
+    2006,
+    2007,
+    2008,
+    2009,
+    2010,
+    2011,
+    2012,
+    2013,
+    2014,
+    2015,
+    2016,
+    2017,
+    2018,
+    2019,
+    2020,
+    2021,
+    2022,
+    2023,
+    2024,
+    2025
+  ],
+  "streak_leaders": [
+    {
+      "player": "Tom Brady",
+      "owner": "johnny",
+      "start": 2010,
+      "teams": [
+        "The Assbags"
+      ],
+      "end": 2020
+    },
+    {
+      "player": "Andre Johnson",
+      "owner": "vern",
+      "start": 2005,
+      "teams": [
+        "the stunods",
+        "the_isotopes"
+      ],
+      "end": 2014
+    },
+    {
+      "player": "Drew Brees",
+      "owner": "vern",
+      "start": 2006,
+      "teams": [
+        "the_isotopes",
+        "the stunods"
+      ],
+      "end": 2015
+    },
+    {
+      "player": "Calvin Johnson",
+      "owner": "altman",
+      "start": 2008,
+      "teams": [
+        "DickShinersConnivers",
+        "ConnivingCamJammers",
+        "Connive Me Maybe",
+        "Conniving Crentists"
+      ],
+      "end": 2015
+    },
+    {
+      "player": "Marshawn Lynch",
+      "owner": "trendo",
+      "start": 2007,
+      "teams": [
+        "Dr. Dartmaster",
+        "Professor Keystone"
+      ],
+      "end": 2014
+    },
+    {
+      "player": "Aaron Rodgers",
+      "owner": "trendo",
+      "start": 2008,
+      "teams": [
+        "Professor Keystone"
+      ],
+      "end": 2014
+    },
+    {
+      "player": "Antonio Brown",
+      "owner": "winter",
+      "start": 2013,
+      "teams": [
+        "Rancid Douche Cunts",
+        "The RDCs"
+      ],
+      "end": 2019
+    },
+    {
+      "player": "Christian McCaffrey",
+      "owner": "winter",
+      "start": 2019,
+      "teams": [
+        "The RDCs",
+        "Rancid Dead Corpses"
+      ],
+      "end": 2025
+    },
+    {
+      "player": "DeMarco Murray",
+      "owner": "sterbank",
+      "start": 2011,
+      "teams": [
+        "Slack-Jaw'd Redman"
+      ],
+      "end": 2017
+    },
+    {
+      "player": "Peyton Manning",
+      "owner": "ian",
+      "start": 2004,
+      "teams": [
+        "Grunting Grundles",
+        "BonerLoaf Cunt Pasta",
+        "LA BrucesOf Endicott",
+        "BonerLoafCuntPasta"
+      ],
+      "end": 2010
+    }
+  ],
+  "franchise_streak_leaders": {
+    "johnny": [
+      {
+        "player": "Tom Brady",
+        "owner": "johnny",
+        "start": 2010,
+        "teams": [
+          "The Assbags"
+        ],
+        "end": 2020
+      },
+      {
+        "player": "Stefon Diggs",
+        "owner": "johnny",
+        "start": 2020,
+        "teams": [
+          "The Assbags"
+        ],
+        "end": 2025
+      },
+      {
+        "player": "Nick Chubb",
+        "owner": "johnny",
+        "start": 2018,
+        "teams": [
+          "The Assbags"
+        ],
+        "end": 2022
+      },
+      {
+        "player": "T.Y. Hilton",
+        "owner": "johnny",
+        "start": 2015,
+        "teams": [
+          "The Assbags"
+        ],
+        "end": 2019
+      },
+      {
+        "player": "Cole Beasley",
+        "owner": "johnny",
+        "start": 2018,
+        "teams": [
+          "The Assbags"
+        ],
+        "end": 2021
+      },
+      {
+        "player": "Tony Romo",
+        "owner": "johnny",
+        "start": 2006,
+        "teams": [
+          "The Assbags",
+          "Assbags"
+        ],
+        "end": 2009
+      },
+      {
+        "player": "Brian Westbrook",
+        "owner": "johnny",
+        "start": 2007,
+        "teams": [
+          "Assbags",
+          "The Assbags"
+        ],
+        "end": 2009
+      },
+      {
+        "player": "Chris Olave",
+        "owner": "johnny",
+        "start": 2022,
+        "teams": [
+          "The Assbags"
+        ],
+        "end": 2024
+      },
+      {
+        "player": "Lamar Jackson",
+        "owner": "johnny",
+        "start": 2019,
+        "teams": [
+          "The Assbags"
+        ],
+        "end": 2021
+      },
+      {
+        "player": "LeSean McCoy",
+        "owner": "johnny",
+        "start": 2009,
+        "teams": [
+          "The Assbags"
+        ],
+        "end": 2011
+      },
+      {
+        "player": "Melvin Gordon III",
+        "owner": "johnny",
+        "start": 2016,
+        "teams": [
+          "The Assbags"
+        ],
+        "end": 2018
+      },
+      {
+        "player": "Steven Jackson",
+        "owner": "johnny",
+        "start": 2005,
+        "teams": [
+          "The Assbags",
+          "Assbags"
+        ],
+        "end": 2007
+      },
+      {
+        "player": "Steven Jackson",
+        "owner": "johnny",
+        "start": 2012,
+        "teams": [
+          "The Assbags"
+        ],
+        "end": 2014
+      }
+    ],
+    "vern": [
+      {
+        "player": "Andre Johnson",
+        "owner": "vern",
+        "start": 2005,
+        "teams": [
+          "the stunods",
+          "the_isotopes"
+        ],
+        "end": 2014
+      },
+      {
+        "player": "Drew Brees",
+        "owner": "vern",
+        "start": 2006,
+        "teams": [
+          "the_isotopes",
+          "the stunods"
+        ],
+        "end": 2015
+      },
+      {
+        "player": "Derrick Henry",
+        "owner": "vern",
+        "start": 2021,
+        "teams": [
+          "the stunods"
+        ],
+        "end": 2025
+      },
+      {
+        "player": "Mike Wallace",
+        "owner": "vern",
+        "start": 2010,
+        "teams": [
+          "the stunods"
+        ],
+        "end": 2013
+      },
+      {
+        "player": "Shaun Alexander",
+        "owner": "vern",
+        "start": 2004,
+        "teams": [
+          "Los_ticos",
+          "the stunods",
+          "the_isotopes"
+        ],
+        "end": 2007
+      },
+      {
+        "player": "Adrian Peterson",
+        "owner": "vern",
+        "start": 2007,
+        "teams": [
+          "the stunods"
+        ],
+        "end": 2009
+      },
+      {
+        "player": "Amon-Ra St. Brown",
+        "owner": "vern",
+        "start": 2022,
+        "teams": [
+          "the stunods"
+        ],
+        "end": 2024
+      },
+      {
+        "player": "Courtland Sutton",
+        "owner": "vern",
+        "start": 2020,
+        "teams": [
+          "the stunods"
+        ],
+        "end": 2022
+      },
+      {
+        "player": "David Johnson",
+        "owner": "vern",
+        "start": 2015,
+        "teams": [
+          "the stunods"
+        ],
+        "end": 2017
+      },
+      {
+        "player": "George Kittle",
+        "owner": "vern",
+        "start": 2020,
+        "teams": [
+          "the stunods"
+        ],
+        "end": 2022
+      },
+      {
+        "player": "Jakobi Meyers",
+        "owner": "vern",
+        "start": 2022,
+        "teams": [
+          "the stunods"
+        ],
+        "end": 2024
+      },
+      {
+        "player": "Jeff Wilson Jr.",
+        "owner": "vern",
+        "start": 2020,
+        "teams": [
+          "the stunods"
+        ],
+        "end": 2022
+      },
+      {
+        "player": "Kyren Williams",
+        "owner": "vern",
+        "start": 2023,
+        "teams": [
+          "the stunods"
+        ],
+        "end": 2025
+      },
+      {
+        "player": "Marvin Jones Jr.",
+        "owner": "vern",
+        "start": 2016,
+        "teams": [
+          "the stunods"
+        ],
+        "end": 2018
+      },
+      {
+        "player": "Tiki Barber",
+        "owner": "vern",
+        "start": 2004,
+        "teams": [
+          "Los_ticos",
+          "the stunods",
+          "the_isotopes"
+        ],
+        "end": 2006
+      }
+    ],
+    "altman": [
+      {
+        "player": "Calvin Johnson",
+        "owner": "altman",
+        "start": 2008,
+        "teams": [
+          "DickShinersConnivers",
+          "ConnivingCamJammers",
+          "Connive Me Maybe",
+          "Conniving Crentists"
+        ],
+        "end": 2015
+      },
+      {
+        "player": "Odell Beckham Jr.",
+        "owner": "altman",
+        "start": 2014,
+        "teams": [
+          "DickShinersConnivers",
+          "The Connivers",
+          "Khaleesi's Connivers"
+        ],
+        "end": 2019
+      },
+      {
+        "player": "DeAndre Hopkins",
+        "owner": "altman",
+        "start": 2016,
+        "teams": [
+          "The Connivers",
+          "DickShinersConnivers",
+          "Khaleesi's Connivers",
+          "Ten and Under"
+        ],
+        "end": 2020
+      },
+      {
+        "player": "Ja'Marr Chase",
+        "owner": "altman",
+        "start": 2021,
+        "teams": [
+          "The Regressing IdiOTTs.",
+          "2CockConnivers",
+          "Dick$hinersConnivers"
+        ],
+        "end": 2025
+      },
+      {
+        "player": "Ezekiel Elliott",
+        "owner": "altman",
+        "start": 2016,
+        "teams": [
+          "The Connivers",
+          "DickShinersConnivers",
+          "Khaleesi's Connivers"
+        ],
+        "end": 2019
+      },
+      {
+        "player": "Andrew Luck",
+        "owner": "altman",
+        "start": 2013,
+        "teams": [
+          "Conniving Crentists",
+          "DickShinersConnivers"
+        ],
+        "end": 2015
+      },
+      {
+        "player": "Trent Green",
+        "owner": "altman",
+        "start": 2004,
+        "teams": [
+          "The Connivers"
+        ],
+        "end": 2006
+      },
+      {
+        "player": "Willie Parker",
+        "owner": "altman",
+        "start": 2005,
+        "teams": [
+          "The Connivers",
+          "DickShinersConnivers"
+        ],
+        "end": 2007
+      },
+      {
+        "player": "Alfred Morris",
+        "owner": "altman",
+        "start": 2016,
+        "teams": [
+          "The Connivers",
+          "DickShinersConnivers"
+        ],
+        "end": 2017
+      },
+      {
+        "player": "Austin Hooper",
+        "owner": "altman",
+        "start": 2019,
+        "teams": [
+          "Khaleesi's Connivers",
+          "Ten and Under"
+        ],
+        "end": 2020
+      },
+      {
+        "player": "Brandon Jacobs",
+        "owner": "altman",
+        "start": 2010,
+        "teams": [
+          "DickShinersConnivers",
+          "ConnivingCamJammers"
+        ],
+        "end": 2011
+      },
+      {
+        "player": "David Montgomery",
+        "owner": "altman",
+        "start": 2021,
+        "teams": [
+          "The Regressing IdiOTTs.",
+          "2CockConnivers"
+        ],
+        "end": 2022
+      },
+      {
+        "player": "Drake London",
+        "owner": "altman",
+        "start": 2023,
+        "teams": [
+          "Dick$hinersConnivers"
+        ],
+        "end": 2024
+      },
+      {
+        "player": "Greg Jennings",
+        "owner": "altman",
+        "start": 2011,
+        "teams": [
+          "ConnivingCamJammers",
+          "Connive Me Maybe"
+        ],
+        "end": 2012
+      },
+      {
+        "player": "Jamaal Charles",
+        "owner": "altman",
+        "start": 2009,
+        "teams": [
+          "DickShinersConnivers"
+        ],
+        "end": 2010
+      },
+      {
+        "player": "Jamal Lewis",
+        "owner": "altman",
+        "start": 2004,
+        "teams": [
+          "The Connivers"
+        ],
+        "end": 2005
+      },
+      {
+        "player": "James White",
+        "owner": "altman",
+        "start": 2017,
+        "teams": [
+          "DickShinersConnivers"
+        ],
+        "end": 2018
+      },
+      {
+        "player": "Justin Fields",
+        "owner": "altman",
+        "start": 2022,
+        "teams": [
+          "2CockConnivers",
+          "Dick$hinersConnivers"
+        ],
+        "end": 2023
+      },
+      {
+        "player": "Kevin Jones",
+        "owner": "altman",
+        "start": 2004,
+        "teams": [
+          "The Connivers"
+        ],
+        "end": 2005
+      },
+      {
+        "player": "Michael Crabtree",
+        "owner": "altman",
+        "start": 2013,
+        "teams": [
+          "Conniving Crentists",
+          "DickShinersConnivers"
+        ],
+        "end": 2014
+      },
+      {
+        "player": "Phillip Lindsay",
+        "owner": "altman",
+        "start": 2018,
+        "teams": [
+          "DickShinersConnivers",
+          "Khaleesi's Connivers"
+        ],
+        "end": 2019
+      },
+      {
+        "player": "Plaxico Burress",
+        "owner": "altman",
+        "start": 2005,
+        "teams": [
+          "The Connivers"
+        ],
+        "end": 2006
+      },
+      {
+        "player": "Ronnie Brown",
+        "owner": "altman",
+        "start": 2007,
+        "teams": [
+          "DickShinersConnivers"
+        ],
+        "end": 2008
+      },
+      {
+        "player": "Shayne Graham",
+        "owner": "altman",
+        "start": 2004,
+        "teams": [
+          "The Connivers"
+        ],
+        "end": 2005
+      },
+      {
+        "player": "Tee Higgins",
+        "owner": "altman",
+        "start": 2020,
+        "teams": [
+          "Ten and Under",
+          "The Regressing IdiOTTs."
+        ],
+        "end": 2021
+      },
+      {
+        "player": "Tim Rattay",
+        "owner": "altman",
+        "start": 2006,
+        "teams": [
+          "The Connivers",
+          "DickShinersConnivers"
+        ],
+        "end": 2007
+      },
+      {
+        "player": "Trey McBride",
+        "owner": "altman",
+        "start": 2023,
+        "teams": [
+          "Dick$hinersConnivers"
+        ],
+        "end": 2024
+      },
+      {
+        "player": "Zack Moss",
+        "owner": "altman",
+        "start": 2021,
+        "teams": [
+          "The Regressing IdiOTTs.",
+          "2CockConnivers"
+        ],
+        "end": 2022
+      }
+    ],
+    "trendo": [
+      {
+        "player": "Marshawn Lynch",
+        "owner": "trendo",
+        "start": 2007,
+        "teams": [
+          "Dr. Dartmaster",
+          "Professor Keystone"
+        ],
+        "end": 2014
+      },
+      {
+        "player": "Aaron Rodgers",
+        "owner": "trendo",
+        "start": 2008,
+        "teams": [
+          "Professor Keystone"
+        ],
+        "end": 2014
+      },
+      {
+        "player": "Brandon Marshall",
+        "owner": "trendo",
+        "start": 2008,
+        "teams": [
+          "Professor Keystone"
+        ],
+        "end": 2013
+      },
+      {
+        "player": "Antonio Gates",
+        "owner": "trendo",
+        "start": 2004,
+        "teams": [
+          "Drinkin' in the Yard",
+          "The Dartmaster",
+          "Dr. Dartmaster",
+          "Professor Keystone"
+        ],
+        "end": 2008
+      },
+      {
+        "player": "Chad Johnson",
+        "owner": "trendo",
+        "start": 2004,
+        "teams": [
+          "Drinkin' in the Yard",
+          "The Dartmaster"
+        ],
+        "end": 2006
+      },
+      {
+        "player": "Julius Jones",
+        "owner": "trendo",
+        "start": 2004,
+        "teams": [
+          "Drinkin' in the Yard",
+          "The Dartmaster"
+        ],
+        "end": 2006
+      },
+      {
+        "player": "Percy Harvin",
+        "owner": "trendo",
+        "start": 2010,
+        "teams": [
+          "Professor Keystone"
+        ],
+        "end": 2012
+      },
+      {
+        "player": "Willis McGahee",
+        "owner": "trendo",
+        "start": 2006,
+        "teams": [
+          "The Dartmaster",
+          "Dr. Dartmaster",
+          "Professor Keystone"
+        ],
+        "end": 2008
+      },
+      {
+        "player": "Brett Favre",
+        "owner": "trendo",
+        "start": 2004,
+        "teams": [
+          "Drinkin' in the Yard",
+          "The Dartmaster"
+        ],
+        "end": 2005
+      },
+      {
+        "player": "C.J. Spiller",
+        "owner": "trendo",
+        "start": 2010,
+        "teams": [
+          "Professor Keystone"
+        ],
+        "end": 2011
+      },
+      {
+        "player": "Dallas Clark",
+        "owner": "trendo",
+        "start": 2009,
+        "teams": [
+          "Professor Keystone"
+        ],
+        "end": 2010
+      },
+      {
+        "player": "Donte' Stallworth",
+        "owner": "trendo",
+        "start": 2006,
+        "teams": [
+          "The Dartmaster",
+          "Dr. Dartmaster"
+        ],
+        "end": 2007
+      },
+      {
+        "player": "Knowshon Moreno",
+        "owner": "trendo",
+        "start": 2012,
+        "teams": [
+          "Professor Keystone"
+        ],
+        "end": 2013
+      },
+      {
+        "player": "Mason Crosby",
+        "owner": "trendo",
+        "start": 2011,
+        "teams": [
+          "Professor Keystone"
+        ],
+        "end": 2012
+      },
+      {
+        "player": "Montee Ball",
+        "owner": "trendo",
+        "start": 2013,
+        "teams": [
+          "Professor Keystone"
+        ],
+        "end": 2014
+      },
+      {
+        "player": "Pierre Thomas",
+        "owner": "trendo",
+        "start": 2010,
+        "teams": [
+          "Professor Keystone"
+        ],
+        "end": 2011
+      },
+      {
+        "player": "Priest Holmes",
+        "owner": "trendo",
+        "start": 2004,
+        "teams": [
+          "Drinkin' in the Yard",
+          "The Dartmaster"
+        ],
+        "end": 2005
+      },
+      {
+        "player": "Stevie Johnson",
+        "owner": "trendo",
+        "start": 2010,
+        "teams": [
+          "Professor Keystone"
+        ],
+        "end": 2011
+      }
+    ],
+    "winter": [
+      {
+        "player": "Antonio Brown",
+        "owner": "winter",
+        "start": 2013,
+        "teams": [
+          "Rancid Douche Cunts",
+          "The RDCs"
+        ],
+        "end": 2019
+      },
+      {
+        "player": "Christian McCaffrey",
+        "owner": "winter",
+        "start": 2019,
+        "teams": [
+          "The RDCs",
+          "Rancid Dead Corpses"
+        ],
+        "end": 2025
+      },
+      {
+        "player": "Josh Allen",
+        "owner": "winter",
+        "start": 2020,
+        "teams": [
+          "Rancid Dead Corpses",
+          "The RDCs"
+        ],
+        "end": 2025
+      },
+      {
+        "player": "Reggie Wayne",
+        "owner": "winter",
+        "start": 2006,
+        "teams": [
+          "Rancid Douche Cunts"
+        ],
+        "end": 2010
+      },
+      {
+        "player": "LaDainian Tomlinson",
+        "owner": "winter",
+        "start": 2004,
+        "teams": [
+          "Rancid Douche Cunts"
+        ],
+        "end": 2007
+      },
+      {
+        "player": "Le'Veon Bell",
+        "owner": "winter",
+        "start": 2014,
+        "teams": [
+          "Rancid Douche Cunts",
+          "The RDCs"
+        ],
+        "end": 2017
+      },
+      {
+        "player": "Ray Rice",
+        "owner": "winter",
+        "start": 2010,
+        "teams": [
+          "Rancid Douche Cunts"
+        ],
+        "end": 2013
+      },
+      {
+        "player": "Cam Akers",
+        "owner": "winter",
+        "start": 2020,
+        "teams": [
+          "Rancid Dead Corpses",
+          "The RDCs"
+        ],
+        "end": 2022
+      },
+      {
+        "player": "Roy Williams",
+        "owner": "winter",
+        "start": 2005,
+        "teams": [
+          "Rancid Douche Cunts"
+        ],
+        "end": 2007
+      },
+      {
+        "player": "Steven Jackson",
+        "owner": "winter",
+        "start": 2008,
+        "teams": [
+          "Rancid Douche Cunts"
+        ],
+        "end": 2010
+      },
+      {
+        "player": "Tyreek Hill",
+        "owner": "winter",
+        "start": 2022,
+        "teams": [
+          "The RDCs"
+        ],
+        "end": 2024
+      }
+    ],
+    "sterbank": [
+      {
+        "player": "DeMarco Murray",
+        "owner": "sterbank",
+        "start": 2011,
+        "teams": [
+          "Slack-Jaw'd Redman"
+        ],
+        "end": 2017
+      },
+      {
+        "player": "Jimmy Graham",
+        "owner": "sterbank",
+        "start": 2011,
+        "teams": [
+          "Slack-Jaw'd Redman"
+        ],
+        "end": 2016
+      },
+      {
+        "player": "Justin Jefferson",
+        "owner": "sterbank",
+        "start": 2020,
+        "teams": [
+          "The Mustard Museum"
+        ],
+        "end": 2025
+      },
+      {
+        "player": "Patrick Mahomes",
+        "owner": "sterbank",
+        "start": 2018,
+        "teams": [
+          "Slack-Jaw'd Redman",
+          "The Mustard Museum"
+        ],
+        "end": 2023
+      },
+      {
+        "player": "Ryan Mathews",
+        "owner": "sterbank",
+        "start": 2011,
+        "teams": [
+          "Slack-Jaw'd Redman"
+        ],
+        "end": 2016
+      },
+      {
+        "player": "Todd Gurley",
+        "owner": "sterbank",
+        "start": 2015,
+        "teams": [
+          "Slack-Jaw'd Redman"
+        ],
+        "end": 2019
+      },
+      {
+        "player": "Amari Cooper",
+        "owner": "sterbank",
+        "start": 2015,
+        "teams": [
+          "Slack-Jaw'd Redman"
+        ],
+        "end": 2018
+      },
+      {
+        "player": "Jared Cook",
+        "owner": "sterbank",
+        "start": 2018,
+        "teams": [
+          "Slack-Jaw'd Redman",
+          "The Mustard Museum"
+        ],
+        "end": 2021
+      },
+      {
+        "player": "Josh Jacobs",
+        "owner": "sterbank",
+        "start": 2019,
+        "teams": [
+          "Slack-Jaw'd Redman",
+          "The Mustard Museum"
+        ],
+        "end": 2022
+      },
+      {
+        "player": "Larry Fitzgerald",
+        "owner": "sterbank",
+        "start": 2008,
+        "teams": [
+          "KoroCompany",
+          "Slack Jaw`d Redman",
+          "Slack-Jaw'd Redman"
+        ],
+        "end": 2011
+      }
+    ],
+    "ian": [
+      {
+        "player": "Peyton Manning",
+        "owner": "ian",
+        "start": 2004,
+        "teams": [
+          "Grunting Grundles",
+          "BonerLoaf Cunt Pasta",
+          "LA BrucesOf Endicott",
+          "BonerLoafCuntPasta"
+        ],
+        "end": 2010
+      },
+      {
+        "player": "Terrell Owens",
+        "owner": "ian",
+        "start": 2004,
+        "teams": [
+          "Grunting Grundles",
+          "BonerLoaf Cunt Pasta",
+          "LA BrucesOf Endicott",
+          "BonerLoafCuntPasta"
+        ],
+        "end": 2009
+      },
+      {
+        "player": "Austin Ekeler",
+        "owner": "ian",
+        "start": 2019,
+        "teams": [
+          "The Unclean Spleens",
+          "DancinOnTheThielen",
+          "Stone Cold Steve Austin Ekeler",
+          "The Future Kings of Trash"
+        ],
+        "end": 2023
+      },
+      {
+        "player": "Demaryius Thomas",
+        "owner": "ian",
+        "start": 2013,
+        "teams": [
+          "StankinAssButtLords",
+          "ButtLordsOfCamillus"
+        ],
+        "end": 2017
+      },
+      {
+        "player": "Saquon Barkley",
+        "owner": "ian",
+        "start": 2022,
+        "teams": [
+          "The Future Kings of Trash"
+        ],
+        "end": 2025
+      },
+      {
+        "player": "Adam Thielen",
+        "owner": "ian",
+        "start": 2018,
+        "teams": [
+          "TakeMeToTheHospital",
+          "The Unclean Spleens",
+          "DancinOnTheThielen"
+        ],
+        "end": 2020
+      },
+      {
+        "player": "Brandon Jacobs",
+        "owner": "ian",
+        "start": 2007,
+        "teams": [
+          "LA BrucesOf Endicott",
+          "BonerLoafCuntPasta"
+        ],
+        "end": 2009
+      },
+      {
+        "player": "C.J. Anderson",
+        "owner": "ian",
+        "start": 2014,
+        "teams": [
+          "StankinAssButtLords"
+        ],
+        "end": 2016
+      },
+      {
+        "player": "Davante Adams",
+        "owner": "ian",
+        "start": 2022,
+        "teams": [
+          "The Future Kings of Trash"
+        ],
+        "end": 2024
+      },
+      {
+        "player": "Leonard Fournette",
+        "owner": "ian",
+        "start": 2017,
+        "teams": [
+          "ButtLordsOfCamillus",
+          "TakeMeToTheHospital",
+          "The Unclean Spleens"
+        ],
+        "end": 2019
+      },
+      {
+        "player": "Michael Turner",
+        "owner": "ian",
+        "start": 2010,
+        "teams": [
+          "BonerLoafCuntPasta",
+          "StankinAssButtLords"
+        ],
+        "end": 2012
+      },
+      {
+        "player": "Nico Collins",
+        "owner": "ian",
+        "start": 2023,
+        "teams": [
+          "The Future Kings of Trash"
+        ],
+        "end": 2025
+      },
+      {
+        "player": "Stefon Diggs",
+        "owner": "ian",
+        "start": 2017,
+        "teams": [
+          "ButtLordsOfCamillus",
+          "TakeMeToTheHospital",
+          "The Unclean Spleens"
+        ],
+        "end": 2019
+      }
+    ],
+    "ml": [
+      {
+        "player": "A.J. Green",
+        "owner": "ml",
+        "start": 2012,
+        "teams": [
+          "The Non-Factors",
+          "Russellhustle&bustle"
+        ],
+        "end": 2017
+      },
+      {
+        "player": "Philip Rivers",
+        "owner": "ml",
+        "start": 2009,
+        "teams": [
+          "MatsuisHouseofPorn",
+          "The Non-Factors"
+        ],
+        "end": 2012
+      },
+      {
+        "player": "Arian Foster",
+        "owner": "ml",
+        "start": 2012,
+        "teams": [
+          "The Non-Factors"
+        ],
+        "end": 2014
+      },
+      {
+        "player": "Maurice Jones-Drew",
+        "owner": "ml",
+        "start": 2008,
+        "teams": [
+          "La Vida Locas",
+          "MatsuisHouseofPorn"
+        ],
+        "end": 2010
+      },
+      {
+        "player": "Michael Thomas",
+        "owner": "ml",
+        "start": 2018,
+        "teams": [
+          "This is fine",
+          "Trust the Process",
+          "King Henry MFers"
+        ],
+        "end": 2020
+      },
+      {
+        "player": "Mike Williams",
+        "owner": "ml",
+        "start": 2010,
+        "teams": [
+          "MatsuisHouseofPorn",
+          "The Non-Factors"
+        ],
+        "end": 2012
+      },
+      {
+        "player": "Toby Gerhart",
+        "owner": "ml",
+        "start": 2010,
+        "teams": [
+          "MatsuisHouseofPorn",
+          "The Non-Factors"
+        ],
+        "end": 2012
+      },
+      {
+        "player": "A.J. Brown",
+        "owner": "ml",
+        "start": 2022,
+        "teams": [
+          "Dollar Store Les Snead",
+          "I\u2019ll See You Later Walker"
+        ],
+        "end": 2023
+      },
+      {
+        "player": "Aaron Rodgers",
+        "owner": "ml",
+        "start": 2020,
+        "teams": [
+          "King Henry MFers",
+          "Banana Slamma!!"
+        ],
+        "end": 2021
+      },
+      {
+        "player": "Ben Tate",
+        "owner": "ml",
+        "start": 2012,
+        "teams": [
+          "The Non-Factors"
+        ],
+        "end": 2013
+      },
+      {
+        "player": "Caleb Sturgis",
+        "owner": "ml",
+        "start": 2015,
+        "teams": [
+          "The Non-Factors",
+          "Russellhustle&bustle"
+        ],
+        "end": 2016
+      },
+      {
+        "player": "Chris Chambers",
+        "owner": "ml",
+        "start": 2008,
+        "teams": [
+          "La Vida Locas",
+          "MatsuisHouseofPorn"
+        ],
+        "end": 2009
+      },
+      {
+        "player": "Christian McCaffrey",
+        "owner": "ml",
+        "start": 2017,
+        "teams": [
+          "Russellhustle&bustle",
+          "This is fine"
+        ],
+        "end": 2018
+      },
+      {
+        "player": "DK Metcalf",
+        "owner": "ml",
+        "start": 2023,
+        "teams": [
+          "I\u2019ll See You Later Walker"
+        ],
+        "end": 2024
+      },
+      {
+        "player": "Hakeem Nicks",
+        "owner": "ml",
+        "start": 2011,
+        "teams": [
+          "MatsuisHouseofPorn",
+          "The Non-Factors"
+        ],
+        "end": 2012
+      },
+      {
+        "player": "Hollywood Brown",
+        "owner": "ml",
+        "start": 2022,
+        "teams": [
+          "Dollar Store Les Snead",
+          "I\u2019ll See You Later Walker"
+        ],
+        "end": 2023
+      },
+      {
+        "player": "Jake Bates",
+        "owner": "ml",
+        "start": 2024,
+        "teams": [
+          "I\u2019ll See You Later Walker",
+          "Reginald (vel) Johnson Harvey"
+        ],
+        "end": 2025
+      },
+      {
+        "player": "Jeremy Shockey",
+        "owner": "ml",
+        "start": 2008,
+        "teams": [
+          "La Vida Locas",
+          "MatsuisHouseofPorn"
+        ],
+        "end": 2009
+      },
+      {
+        "player": "JuJu Smith-Schuster",
+        "owner": "ml",
+        "start": 2017,
+        "teams": [
+          "Russellhustle&bustle",
+          "This is fine"
+        ],
+        "end": 2018
+      },
+      {
+        "player": "Mario Manningham",
+        "owner": "ml",
+        "start": 2009,
+        "teams": [
+          "MatsuisHouseofPorn"
+        ],
+        "end": 2010
+      },
+      {
+        "player": "Mark Ingram II",
+        "owner": "ml",
+        "start": 2016,
+        "teams": [
+          "Russellhustle&bustle"
+        ],
+        "end": 2017
+      },
+      {
+        "player": "Mike Williams",
+        "owner": "ml",
+        "start": 2021,
+        "teams": [
+          "Banana Slamma!!",
+          "Dollar Store Les Snead"
+        ],
+        "end": 2022
+      },
+      {
+        "player": "Rashee Rice",
+        "owner": "ml",
+        "start": 2024,
+        "teams": [
+          "I\u2019ll See You Later Walker",
+          "Reginald (vel) Johnson Harvey"
+        ],
+        "end": 2025
+      },
+      {
+        "player": "Russell Wilson",
+        "owner": "ml",
+        "start": 2016,
+        "teams": [
+          "Russellhustle&bustle"
+        ],
+        "end": 2017
+      },
+      {
+        "player": "Sidney Rice",
+        "owner": "ml",
+        "start": 2010,
+        "teams": [
+          "MatsuisHouseofPorn"
+        ],
+        "end": 2011
+      },
+      {
+        "player": "Spencer Ware",
+        "owner": "ml",
+        "start": 2015,
+        "teams": [
+          "The Non-Factors",
+          "Russellhustle&bustle"
+        ],
+        "end": 2016
+      },
+      {
+        "player": "Travis Etienne Jr.",
+        "owner": "ml",
+        "start": 2022,
+        "teams": [
+          "Dollar Store Les Snead",
+          "I\u2019ll See You Later Walker"
+        ],
+        "end": 2023
+      }
+    ],
+    "kratz": [
+      {
+        "player": "Aaron Jones Sr.",
+        "owner": "kratz",
+        "start": 2018,
+        "teams": [
+          "HowTheWestWillWin",
+          "HowTheWestWon",
+          "howthewesTWOn"
+        ],
+        "end": 2023
+      },
+      {
+        "player": "Alvin Kamara",
+        "owner": "kratz",
+        "start": 2017,
+        "teams": [
+          "HowTheWestWillWin",
+          "HowTheWestWon",
+          "howthewesTWOn"
+        ],
+        "end": 2021
+      },
+      {
+        "player": "Tyreek Hill",
+        "owner": "kratz",
+        "start": 2017,
+        "teams": [
+          "HowTheWestWillWin",
+          "HowTheWestWon",
+          "howthewesTWOn"
+        ],
+        "end": 2021
+      },
+      {
+        "player": "Cooper Kupp",
+        "owner": "kratz",
+        "start": 2020,
+        "teams": [
+          "HowTheWestWon",
+          "howthewesTWOn"
+        ],
+        "end": 2023
+      },
+      {
+        "player": "Deebo Samuel Sr.",
+        "owner": "kratz",
+        "start": 2021,
+        "teams": [
+          "howthewesTWOn"
+        ],
+        "end": 2024
+      },
+      {
+        "player": "Josh Jacobs",
+        "owner": "kratz",
+        "start": 2023,
+        "teams": [
+          "howthewesTWOn"
+        ],
+        "end": 2025
+      },
+      {
+        "player": "Puka Nacua",
+        "owner": "kratz",
+        "start": 2023,
+        "teams": [
+          "howthewesTWOn"
+        ],
+        "end": 2025
+      },
+      {
+        "player": "Brian Thomas Jr.",
+        "owner": "kratz",
+        "start": 2024,
+        "teams": [
+          "howthewesTWOn"
+        ],
+        "end": 2025
+      },
+      {
+        "player": "Jordan Mason",
+        "owner": "kratz",
+        "start": 2024,
+        "teams": [
+          "howthewesTWOn"
+        ],
+        "end": 2025
+      },
+      {
+        "player": "Josh Gordon",
+        "owner": "kratz",
+        "start": 2017,
+        "teams": [
+          "HowTheWestWillWin"
+        ],
+        "end": 2018
+      },
+      {
+        "player": "Sam Darnold",
+        "owner": "kratz",
+        "start": 2024,
+        "teams": [
+          "howthewesTWOn"
+        ],
+        "end": 2025
+      },
+      {
+        "player": "Tyler Lockett",
+        "owner": "kratz",
+        "start": 2019,
+        "teams": [
+          "HowTheWestWon"
+        ],
+        "end": 2020
+      }
+    ],
+    "matty": [
+      {
+        "player": "Jonathan Taylor",
+        "owner": "matty",
+        "start": 2020,
+        "teams": [
+          "The Daniel Tigers",
+          "We Got Worms",
+          "The Sound Machines",
+          "Food Bag"
+        ],
+        "end": 2025
+      },
+      {
+        "player": "Aaron Rodgers",
+        "owner": "matty",
+        "start": 2015,
+        "teams": [
+          "Team Snake Juice",
+          "Leave It Matty"
+        ],
+        "end": 2019
+      },
+      {
+        "player": "Sterling Shepard",
+        "owner": "matty",
+        "start": 2016,
+        "teams": [
+          "Leave It Matty"
+        ],
+        "end": 2019
+      },
+      {
+        "player": "Terry McLaurin",
+        "owner": "matty",
+        "start": 2019,
+        "teams": [
+          "Leave It Matty",
+          "The Daniel Tigers",
+          "We Got Worms",
+          "The Sound Machines"
+        ],
+        "end": 2022
+      },
+      {
+        "player": "Alshon Jeffery",
+        "owner": "matty",
+        "start": 2015,
+        "teams": [
+          "Team Snake Juice",
+          "Leave It Matty"
+        ],
+        "end": 2017
+      },
+      {
+        "player": "DJ Moore",
+        "owner": "matty",
+        "start": 2019,
+        "teams": [
+          "Leave It Matty",
+          "The Daniel Tigers",
+          "We Got Worms"
+        ],
+        "end": 2021
+      },
+      {
+        "player": "Darnell Mooney",
+        "owner": "matty",
+        "start": 2023,
+        "teams": [
+          "The Sound Machines",
+          "Food Bag"
+        ],
+        "end": 2025
+      },
+      {
+        "player": "Diontae Johnson",
+        "owner": "matty",
+        "start": 2021,
+        "teams": [
+          "We Got Worms",
+          "The Sound Machines"
+        ],
+        "end": 2023
+      },
+      {
+        "player": "James Cook III",
+        "owner": "matty",
+        "start": 2023,
+        "teams": [
+          "The Sound Machines",
+          "Food Bag"
+        ],
+        "end": 2025
+      },
+      {
+        "player": "A.J. Green",
+        "owner": "matty",
+        "start": 2018,
+        "teams": [
+          "Leave It Matty"
+        ],
+        "end": 2019
+      },
+      {
+        "player": "Anquan Boldin",
+        "owner": "matty",
+        "start": 2015,
+        "teams": [
+          "Team Snake Juice",
+          "Leave It Matty"
+        ],
+        "end": 2016
+      },
+      {
+        "player": "Christian Kirk",
+        "owner": "matty",
+        "start": 2022,
+        "teams": [
+          "The Sound Machines"
+        ],
+        "end": 2023
+      },
+      {
+        "player": "Devin Funchess",
+        "owner": "matty",
+        "start": 2017,
+        "teams": [
+          "Leave It Matty"
+        ],
+        "end": 2018
+      },
+      {
+        "player": "Evan Engram",
+        "owner": "matty",
+        "start": 2020,
+        "teams": [
+          "The Daniel Tigers",
+          "We Got Worms"
+        ],
+        "end": 2021
+      },
+      {
+        "player": "Golden Tate",
+        "owner": "matty",
+        "start": 2015,
+        "teams": [
+          "Team Snake Juice",
+          "Leave It Matty"
+        ],
+        "end": 2016
+      },
+      {
+        "player": "Jason Witten",
+        "owner": "matty",
+        "start": 2015,
+        "teams": [
+          "Team Snake Juice",
+          "Leave It Matty"
+        ],
+        "end": 2016
+      },
+      {
+        "player": "Jaxon Smith-Njigba",
+        "owner": "matty",
+        "start": 2024,
+        "teams": [
+          "Food Bag"
+        ],
+        "end": 2025
+      },
+      {
+        "player": "Joe Mixon",
+        "owner": "matty",
+        "start": 2023,
+        "teams": [
+          "The Sound Machines",
+          "Food Bag"
+        ],
+        "end": 2024
+      },
+      {
+        "player": "Jonathan Stewart",
+        "owner": "matty",
+        "start": 2015,
+        "teams": [
+          "Team Snake Juice",
+          "Leave It Matty"
+        ],
+        "end": 2016
+      },
+      {
+        "player": "JuJu Smith-Schuster",
+        "owner": "matty",
+        "start": 2019,
+        "teams": [
+          "Leave It Matty",
+          "The Daniel Tigers"
+        ],
+        "end": 2020
+      },
+      {
+        "player": "Justin Herbert",
+        "owner": "matty",
+        "start": 2024,
+        "teams": [
+          "Food Bag"
+        ],
+        "end": 2025
+      },
+      {
+        "player": "Justin Tucker",
+        "owner": "matty",
+        "start": 2023,
+        "teams": [
+          "The Sound Machines",
+          "Food Bag"
+        ],
+        "end": 2024
+      },
+      {
+        "player": "LeSean McCoy",
+        "owner": "matty",
+        "start": 2016,
+        "teams": [
+          "Leave It Matty"
+        ],
+        "end": 2017
+      },
+      {
+        "player": "Marvin Jones Jr.",
+        "owner": "matty",
+        "start": 2019,
+        "teams": [
+          "Leave It Matty",
+          "The Daniel Tigers"
+        ],
+        "end": 2020
+      },
+      {
+        "player": "Mason Crosby",
+        "owner": "matty",
+        "start": 2015,
+        "teams": [
+          "Team Snake Juice",
+          "Leave It Matty"
+        ],
+        "end": 2016
+      },
+      {
+        "player": "Matt Prater",
+        "owner": "matty",
+        "start": 2017,
+        "teams": [
+          "Leave It Matty"
+        ],
+        "end": 2018
+      },
+      {
+        "player": "Mohamed Sanu",
+        "owner": "matty",
+        "start": 2016,
+        "teams": [
+          "Leave It Matty"
+        ],
+        "end": 2017
+      },
+      {
+        "player": "Russell Wilson",
+        "owner": "matty",
+        "start": 2020,
+        "teams": [
+          "The Daniel Tigers",
+          "We Got Worms"
+        ],
+        "end": 2021
+      },
+      {
+        "player": "Zay Jones",
+        "owner": "matty",
+        "start": 2022,
+        "teams": [
+          "The Sound Machines"
+        ],
+        "end": 2023
+      }
+    ],
+    "ott": [
+      {
+        "player": "Matt Forte",
+        "owner": "ott",
+        "start": 2009,
+        "teams": [
+          "Urban Ottfitters",
+          "Ottoman Empire"
+        ],
+        "end": 2014
+      },
+      {
+        "player": "Rudi Johnson",
+        "owner": "ott",
+        "start": 2004,
+        "teams": [
+          "TKOSpikes",
+          "99 Problems",
+          "#1Stunners",
+          "Yellow Fever"
+        ],
+        "end": 2007
+      },
+      {
+        "player": "Dalvin Cook",
+        "owner": "ott",
+        "start": 2020,
+        "teams": [
+          "Ottoman Empire"
+        ],
+        "end": 2022
+      },
+      {
+        "player": "Jordy Nelson",
+        "owner": "ott",
+        "start": 2015,
+        "teams": [
+          "Ottoman Empire",
+          "Kiss my cock",
+          "Peter Gunz"
+        ],
+        "end": 2017
+      },
+      {
+        "player": "Julian Edelman",
+        "owner": "ott",
+        "start": 2014,
+        "teams": [
+          "Ottoman Empire",
+          "Kiss my cock"
+        ],
+        "end": 2016
+      },
+      {
+        "player": "Reggie Bush",
+        "owner": "ott",
+        "start": 2007,
+        "teams": [
+          "Yellow Fever",
+          "Cunning Stunts",
+          "Urban Ottfitters"
+        ],
+        "end": 2009
+      },
+      {
+        "player": "Travis Kelce",
+        "owner": "ott",
+        "start": 2020,
+        "teams": [
+          "Ottoman Empire"
+        ],
+        "end": 2022
+      },
+      {
+        "player": "Alexander Mattison",
+        "owner": "ott",
+        "start": 2020,
+        "teams": [
+          "Ottoman Empire"
+        ],
+        "end": 2021
+      },
+      {
+        "player": "Allen Lazard",
+        "owner": "ott",
+        "start": 2021,
+        "teams": [
+          "Ottoman Empire"
+        ],
+        "end": 2022
+      },
+      {
+        "player": "Alvin Kamara",
+        "owner": "ott",
+        "start": 2024,
+        "teams": [
+          "Ottoman Empire"
+        ],
+        "end": 2025
+      },
+      {
+        "player": "Amari Cooper",
+        "owner": "ott",
+        "start": 2019,
+        "teams": [
+          "Ottoman Empire"
+        ],
+        "end": 2020
+      },
+      {
+        "player": "Anquan Boldin",
+        "owner": "ott",
+        "start": 2006,
+        "teams": [
+          "#1Stunners",
+          "Yellow Fever"
+        ],
+        "end": 2007
+      },
+      {
+        "player": "Ben Roethlisberger",
+        "owner": "ott",
+        "start": 2014,
+        "teams": [
+          "Ottoman Empire"
+        ],
+        "end": 2015
+      },
+      {
+        "player": "Chris Johnson",
+        "owner": "ott",
+        "start": 2012,
+        "teams": [
+          "Ottoman Empire"
+        ],
+        "end": 2013
+      },
+      {
+        "player": "Chris Thompson",
+        "owner": "ott",
+        "start": 2017,
+        "teams": [
+          "Peter Gunz",
+          "Ottoman Empire"
+        ],
+        "end": 2018
+      },
+      {
+        "player": "Dalton Kincaid",
+        "owner": "ott",
+        "start": 2023,
+        "teams": [
+          "Ottoman Empire"
+        ],
+        "end": 2024
+      },
+      {
+        "player": "Dan Bailey",
+        "owner": "ott",
+        "start": 2013,
+        "teams": [
+          "Ottoman Empire"
+        ],
+        "end": 2014
+      },
+      {
+        "player": "DeAndre Hopkins",
+        "owner": "ott",
+        "start": 2021,
+        "teams": [
+          "Ottoman Empire"
+        ],
+        "end": 2022
+      },
+      {
+        "player": "Deuce McAllister",
+        "owner": "ott",
+        "start": 2004,
+        "teams": [
+          "TKOSpikes",
+          "99 Problems"
+        ],
+        "end": 2005
+      },
+      {
+        "player": "Dez Bryant",
+        "owner": "ott",
+        "start": 2010,
+        "teams": [
+          "Ottoman Empire"
+        ],
+        "end": 2011
+      },
+      {
+        "player": "Doug Baldwin",
+        "owner": "ott",
+        "start": 2015,
+        "teams": [
+          "Ottoman Empire",
+          "Kiss my cock"
+        ],
+        "end": 2016
+      },
+      {
+        "player": "Golden Tate",
+        "owner": "ott",
+        "start": 2012,
+        "teams": [
+          "Ottoman Empire"
+        ],
+        "end": 2013
+      },
+      {
+        "player": "Greg Jennings",
+        "owner": "ott",
+        "start": 2008,
+        "teams": [
+          "Cunning Stunts",
+          "Urban Ottfitters"
+        ],
+        "end": 2009
+      },
+      {
+        "player": "Jake Delhomme",
+        "owner": "ott",
+        "start": 2005,
+        "teams": [
+          "99 Problems",
+          "#1Stunners"
+        ],
+        "end": 2006
+      },
+      {
+        "player": "Jake Elliott",
+        "owner": "ott",
+        "start": 2017,
+        "teams": [
+          "Peter Gunz",
+          "Ottoman Empire"
+        ],
+        "end": 2018
+      },
+      {
+        "player": "Jamaal Charles",
+        "owner": "ott",
+        "start": 2013,
+        "teams": [
+          "Ottoman Empire"
+        ],
+        "end": 2014
+      },
+      {
+        "player": "James Jones",
+        "owner": "ott",
+        "start": 2010,
+        "teams": [
+          "Ottoman Empire"
+        ],
+        "end": 2011
+      },
+      {
+        "player": "James White",
+        "owner": "ott",
+        "start": 2015,
+        "teams": [
+          "Ottoman Empire",
+          "Kiss my cock"
+        ],
+        "end": 2016
+      },
+      {
+        "player": "Jason Witten",
+        "owner": "ott",
+        "start": 2005,
+        "teams": [
+          "99 Problems",
+          "#1Stunners"
+        ],
+        "end": 2006
+      },
+      {
+        "player": "Jaylen Waddle",
+        "owner": "ott",
+        "start": 2022,
+        "teams": [
+          "Ottoman Empire"
+        ],
+        "end": 2023
+      },
+      {
+        "player": "Julio Jones",
+        "owner": "ott",
+        "start": 2011,
+        "teams": [
+          "Ottoman Empire"
+        ],
+        "end": 2012
+      },
+      {
+        "player": "Kareem Hunt",
+        "owner": "ott",
+        "start": 2024,
+        "teams": [
+          "Ottoman Empire"
+        ],
+        "end": 2025
+      },
+      {
+        "player": "Keyshawn Johnson",
+        "owner": "ott",
+        "start": 2005,
+        "teams": [
+          "99 Problems",
+          "#1Stunners"
+        ],
+        "end": 2006
+      },
+      {
+        "player": "Marvin Harrison Jr.",
+        "owner": "ott",
+        "start": 2024,
+        "teams": [
+          "Ottoman Empire"
+        ],
+        "end": 2025
+      },
+      {
+        "player": "Matt Ryan",
+        "owner": "ott",
+        "start": 2016,
+        "teams": [
+          "Kiss my cock",
+          "Peter Gunz"
+        ],
+        "end": 2017
+      },
+      {
+        "player": "Michael Vick",
+        "owner": "ott",
+        "start": 2010,
+        "teams": [
+          "Ottoman Empire"
+        ],
+        "end": 2011
+      },
+      {
+        "player": "Mike Sims-Walker",
+        "owner": "ott",
+        "start": 2009,
+        "teams": [
+          "Urban Ottfitters",
+          "Ottoman Empire"
+        ],
+        "end": 2010
+      },
+      {
+        "player": "Peyton Manning",
+        "owner": "ott",
+        "start": 2013,
+        "teams": [
+          "Ottoman Empire"
+        ],
+        "end": 2014
+      },
+      {
+        "player": "Rob Bironas",
+        "owner": "ott",
+        "start": 2009,
+        "teams": [
+          "Urban Ottfitters",
+          "Ottoman Empire"
+        ],
+        "end": 2010
+      },
+      {
+        "player": "Rob Gronkowski",
+        "owner": "ott",
+        "start": 2011,
+        "teams": [
+          "Ottoman Empire"
+        ],
+        "end": 2012
+      },
+      {
+        "player": "Tony Pollard",
+        "owner": "ott",
+        "start": 2022,
+        "teams": [
+          "Ottoman Empire"
+        ],
+        "end": 2023
+      }
+    ],
+    "slater": [
+      {
+        "player": "Julio Jones",
+        "owner": "slater",
+        "start": 2013,
+        "teams": [
+          "Goat"
+        ],
+        "end": 2017
+      },
+      {
+        "player": "Chris Johnson",
+        "owner": "slater",
+        "start": 2008,
+        "teams": [
+          "Goat"
+        ],
+        "end": 2011
+      },
+      {
+        "player": "Eddie Lacy",
+        "owner": "slater",
+        "start": 2013,
+        "teams": [
+          "Goat"
+        ],
+        "end": 2016
+      },
+      {
+        "player": "Frank Gore",
+        "owner": "slater",
+        "start": 2007,
+        "teams": [
+          "Goat"
+        ],
+        "end": 2010
+      },
+      {
+        "player": "Antonio Gibson",
+        "owner": "slater",
+        "start": 2020,
+        "teams": [
+          "Don\u2019t Rock The Goat"
+        ],
+        "end": 2022
+      },
+      {
+        "player": "Bijan Robinson",
+        "owner": "slater",
+        "start": 2023,
+        "teams": [
+          "Don\u2019t Rock The Goat"
+        ],
+        "end": 2025
+      },
+      {
+        "player": "Cam Newton",
+        "owner": "slater",
+        "start": 2012,
+        "teams": [
+          "Goat"
+        ],
+        "end": 2014
+      },
+      {
+        "player": "Davante Adams",
+        "owner": "slater",
+        "start": 2017,
+        "teams": [
+          "Goat",
+          "Don\u2019t Rock The Goat"
+        ],
+        "end": 2019
+      },
+      {
+        "player": "Isiah Pacheco",
+        "owner": "slater",
+        "start": 2022,
+        "teams": [
+          "Don\u2019t Rock The Goat"
+        ],
+        "end": 2024
+      },
+      {
+        "player": "Jordan Howard",
+        "owner": "slater",
+        "start": 2016,
+        "teams": [
+          "Goat"
+        ],
+        "end": 2018
+      },
+      {
+        "player": "Josh Scobee",
+        "owner": "slater",
+        "start": 2006,
+        "teams": [
+          "Goat"
+        ],
+        "end": 2008
+      }
+    ],
+    "haigney": [
+      {
+        "player": "Rob Gronkowski",
+        "owner": "haigney",
+        "start": 2013,
+        "teams": [
+          "The Horsemasters"
+        ],
+        "end": 2017
+      },
+      {
+        "player": "LeSean McCoy",
+        "owner": "haigney",
+        "start": 2012,
+        "teams": [
+          "The Glue Factory",
+          "The Horsemasters"
+        ],
+        "end": 2015
+      },
+      {
+        "player": "CeeDee Lamb",
+        "owner": "haigney",
+        "start": 2023,
+        "teams": [
+          "The Horsemasters"
+        ],
+        "end": 2025
+      },
+      {
+        "player": "D'Andre Swift",
+        "owner": "haigney",
+        "start": 2021,
+        "teams": [
+          "The Horsemasters"
+        ],
+        "end": 2023
+      },
+      {
+        "player": "Dalvin Cook",
+        "owner": "haigney",
+        "start": 2017,
+        "teams": [
+          "The Horsemasters"
+        ],
+        "end": 2019
+      },
+      {
+        "player": "DeSean Jackson",
+        "owner": "haigney",
+        "start": 2012,
+        "teams": [
+          "The Glue Factory",
+          "The Horsemasters"
+        ],
+        "end": 2014
+      },
+      {
+        "player": "Edgerrin James",
+        "owner": "haigney",
+        "start": 2004,
+        "teams": [
+          "Hags of Hagglestick",
+          "Hags House of Whores"
+        ],
+        "end": 2006
+      },
+      {
+        "player": "Kellen Winslow",
+        "owner": "haigney",
+        "start": 2006,
+        "teams": [
+          "Hags House of Whores"
+        ],
+        "end": 2008
+      },
+      {
+        "player": "Kyle Pitts Sr.",
+        "owner": "haigney",
+        "start": 2021,
+        "teams": [
+          "The Horsemasters"
+        ],
+        "end": 2023
+      },
+      {
+        "player": "Mike Evans",
+        "owner": "haigney",
+        "start": 2017,
+        "teams": [
+          "The Horsemasters"
+        ],
+        "end": 2019
+      },
+      {
+        "player": "Roddy White",
+        "owner": "haigney",
+        "start": 2007,
+        "teams": [
+          "Hags House of Whores"
+        ],
+        "end": 2009
+      },
+      {
+        "player": "Sam LaPorta",
+        "owner": "haigney",
+        "start": 2023,
+        "teams": [
+          "The Horsemasters"
+        ],
+        "end": 2025
+      }
+    ],
+    "z": [
+      {
+        "player": "Antonio Gates",
+        "owner": "z",
+        "start": 2010,
+        "teams": [
+          "Wizard of Odds",
+          "Luck Is Mine",
+          "Once & Future Kings"
+        ],
+        "end": 2012
+      },
+      {
+        "player": "Carlos Hyde",
+        "owner": "z",
+        "start": 2014,
+        "teams": [
+          "Future Kings of Odds",
+          "I'veGotPO",
+          "Desparados"
+        ],
+        "end": 2016
+      },
+      {
+        "player": "Carson Palmer",
+        "owner": "z",
+        "start": 2005,
+        "teams": [
+          "Desperados",
+          "Desparados"
+        ],
+        "end": 2007
+      },
+      {
+        "player": "Doug Martin",
+        "owner": "z",
+        "start": 2012,
+        "teams": [
+          "Once & Future Kings",
+          "Future Kings of Odds"
+        ],
+        "end": 2014
+      },
+      {
+        "player": "Alfred Morris",
+        "owner": "z",
+        "start": 2012,
+        "teams": [
+          "Once & Future Kings"
+        ],
+        "end": 2013
+      },
+      {
+        "player": "Beanie Wells",
+        "owner": "z",
+        "start": 2009,
+        "teams": [
+          "Outlaws",
+          "Wizard of Odds"
+        ],
+        "end": 2010
+      },
+      {
+        "player": "Jarvis Landry",
+        "owner": "z",
+        "start": 2015,
+        "teams": [
+          "I'veGotPO",
+          "Desparados"
+        ],
+        "end": 2016
+      },
+      {
+        "player": "Joe Flacco",
+        "owner": "z",
+        "start": 2008,
+        "teams": [
+          "Desperados",
+          "Outlaws"
+        ],
+        "end": 2009
+      },
+      {
+        "player": "Jordan Cameron",
+        "owner": "z",
+        "start": 2013,
+        "teams": [
+          "Once & Future Kings",
+          "Future Kings of Odds"
+        ],
+        "end": 2014
+      },
+      {
+        "player": "Knowshon Moreno",
+        "owner": "z",
+        "start": 2009,
+        "teams": [
+          "Outlaws",
+          "Wizard of Odds"
+        ],
+        "end": 2010
+      },
+      {
+        "player": "Marcus Mariota",
+        "owner": "z",
+        "start": 2015,
+        "teams": [
+          "I'veGotPO",
+          "Desparados"
+        ],
+        "end": 2016
+      },
+      {
+        "player": "Matt Forte",
+        "owner": "z",
+        "start": 2015,
+        "teams": [
+          "I'veGotPO",
+          "Desparados"
+        ],
+        "end": 2016
+      },
+      {
+        "player": "Matt Ryan",
+        "owner": "z",
+        "start": 2011,
+        "teams": [
+          "Luck Is Mine",
+          "Once & Future Kings"
+        ],
+        "end": 2012
+      },
+      {
+        "player": "Trent Richardson",
+        "owner": "z",
+        "start": 2012,
+        "teams": [
+          "Once & Future Kings"
+        ],
+        "end": 2013
+      },
+      {
+        "player": "Vernon Davis",
+        "owner": "z",
+        "start": 2006,
+        "teams": [
+          "Desparados"
+        ],
+        "end": 2007
+      }
+    ]
+  }
+}

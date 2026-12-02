@@ -17,144 +17,34 @@
     <meta name="twitter:card" content="summary_large_image" />
     <meta name="twitter:image" content="https://seasonendingroster.com/images/og-image.png" />
 
-    <link rel="stylesheet" href="../assets/styles.css" />
-    <style>
-        .season-wrap {
-            max-width: var(--max-width);
-            margin: 0 auto;
-            padding: 24px 20px;
-        }
-        .season-header {
-            text-align: center;
-            margin-bottom: 32px;
-        }
-        .season-header h1 {
-            font-size: 2.5rem;
-            margin-bottom: 8px;
-        }
-        .champion-banner {
-            background: linear-gradient(135deg, #1a3a6e 0%, #2a5298 100%);
-            color: #ffffff;
-            padding: 20px 24px;
-            border-radius: 8px;
-            margin-bottom: 24px;
-            text-align: center;
-            box-shadow: 0 4px 12px rgba(26, 58, 110, 0.15);
-        }
-        .champion-banner h2 {
-            margin: 0 0 8px;
-            font-size: 1.5rem;
-            color: #fbbf24;
-        }
-        .champion-banner .team-name {
-            font-style: italic;
-            opacity: 0.85;
-        }
-        .section {
-            background: var(--card);
-            border-radius: 8px;
-            padding: 20px 24px;
-            margin-bottom: 24px;
-        }
-        .section h3 {
-            margin: 0 0 16px;
-            padding-bottom: 8px;
-            border-bottom: 1px solid var(--line);
-        }
-        .season-nav {
-            display: flex;
-            justify-content: space-between;
-            gap: 12px;
-            margin-bottom: 24px;
-        }
-        .standings-table {
-            width: 100%;
-            font-size: 0.9rem;
-        }
-        .standings-table th {
-            position: static;
-            background: var(--card);
-        }
-        .playoff-bracket h4 {
-            margin: 16px 0 12px;
-            color: var(--text-secondary);
-        }
-        .bracket-games {
-            display: flex;
-            flex-wrap: wrap;
-            gap: 16px;
-        }
-        .bracket-game {
-            background: var(--bg);
-            border: 1px solid var(--line);
-            border-radius: 6px;
-            padding: 12px 16px;
-            min-width: 280px;
-        }
-        .bracket-game .team {
-            display: flex;
-            justify-content: space-between;
-            padding: 4px 0;
-        }
-        .bracket-game .team.winner {
-            font-weight: 600;
-            color: var(--accent);
-        }
-        .bracket-game .score {
-            font-family: monospace;
-        }
-        .season-narrative ul {
-            padding-left: 20px;
-            line-height: 1.8;
-        }
-        .season-narrative li {
-            margin-bottom: 8px;
-        }
-        .awards-section h4 {
-            margin: 20px 0 12px;
-            color: var(--text-secondary);
-        }
-        .awards-section h4:first-child {
-            margin-top: 0;
-        }
-        .awards-list, .records-list {
-            padding-left: 20px;
-            line-height: 1.8;
-        }
-        .awards-list li, .records-list li {
-            margin-bottom: 6px;
-        }
-        .awards-list em, .records-list em {
-            color: var(--text-secondary);
-        }
-    </style>
+    <link rel="stylesheet" href="../assets/styles.css?v=annual-2" />
 </head>
 <body>
     <div class="sitebar">
         <div class="bar-inner">
-            <div class="brand">Season Ending Roster</div>
+            <a class="brand" href="../index.html">Season Ending Roster</a>
             <nav class="tabs" aria-label="Primary">
                 <a href="../index.html">Home</a>
+                <a href="../rosters.html">Rosters</a>
                 <a href="../franchises.html">Franchises</a>
                 <a href="../playoffs.html">Playoffs</a>
-                <a href="index.html">Seasons</a>
-                <a href="../h2h.html">H2H</a>
+                <a href="index.html" aria-current="page">Seasons</a>
+                <a href="../h2h.html">Rivalries</a>
                 <a href="../history.html">History</a>
             </nav>
         </div>
     </div>
 
     <div class="season-wrap">
-        <div class="season-nav"><a href="2014.html" class="btn">&larr; 2014</a><a href="../history.html" class="btn">All Seasons</a><a href="2016.html" class="btn">2016 &rarr;</a></div>
-
         <div class="season-header">
-            <h1>2015 Season</h1>
-            <p class="hint">Complete results and standings</p>
+            <p class="mast-kicker"><a href="index.html">Season archive</a> &nbsp;/&nbsp; 2015</p>
+            <h1>Season 2015</h1>
         </div>
 
         <div class="champion-banner">
-            <h2>&#x1F451; Champion: Chris Haigney</h2>
-            <div class="team-name">"The Horsemasters"</div>
+            <p class="mast-kicker">League champion</p>
+            <h2>Chris Haigney</h2>
+            <div class="team-name">The Horsemasters</div>
         </div>
 
         <div class="section">
@@ -163,45 +53,59 @@
         </div>
 
         <div class="section">
-            <h3>Playoff Bracket</h3>
-            <div class="playoff-bracket"><h4>Quarterfinals (Week 14)</h4><div class="bracket-games">
-            <div class="bracket-game">
-                <div class="team winner">[3] Matt Altman <span class="score">120.5</span></div>
-                <div class="team">[6] Matt Verone <span class="score">105.2</span></div>
-            </div>
-            <div class="bracket-game">
-                <div class="team winner">[5] John Condon <span class="score">117.8</span></div>
-                <div class="team">[4] Matt Verone <span class="score">96.1</span></div>
-            </div></div><h4>Semifinals (Week 15)</h4><div class="bracket-games">
-            <div class="bracket-game">
-                <div class="team winner">[2] Matt Winter <span class="score">174.7</span></div>
-                <div class="team">[3] Matt Altman <span class="score">112.2</span></div>
-            </div>
-            <div class="bracket-game">
-                <div class="team winner">[4] Matt Verone <span class="score">143.3</span></div>
-                <div class="team">[6] Matt Verone <span class="score">58.1</span></div>
-            </div>
-            <div class="bracket-game">
-                <div class="team winner">[1] Chris Haigney <span class="score">114.7</span></div>
-                <div class="team">[5] John Condon <span class="score">102.8</span></div>
-            </div></div><h4>Championship (Week 16)</h4><div class="bracket-games">
-            <div class="bracket-game">
-                <div class="team winner">[5] John Condon <span class="score">104.7</span></div>
-                <div class="team">[3] Matt Altman <span class="score">104.3</span></div>
-            </div>
-            <div class="bracket-game">
-                <div class="team winner">[1] Chris Haigney <span class="score">113.7</span></div>
-                <div class="team">[2] Matt Winter <span class="score">112.0</span></div>
-            </div></div></div>
+            <h3 id="playoff-bracket">Playoff bracket</h3>
+            <div class="tourney"><section class="tourney-round"><h4><small>Week 14</small>Quarterfinals</h4><div class="match-card"><div class="bracket-side is-winner">
+                    <span class="seed" aria-label="Seed 3">3</span>
+                    <div><b>DickShinersConnivers</b><small>Matt Altman</small></div>
+                    <strong class="score">120.5</strong></div><div class="bracket-side">
+                    <span class="seed" aria-label="Seed 6">6</span>
+                    <div><b>Team Snake Juice</b><small>Matt Condon</small></div>
+                    <strong class="score">105.22</strong></div></div><div class="match-card"><div class="bracket-side">
+                    <span class="seed" aria-label="Seed 4">4</span>
+                    <div><b>the stunods</b><small>Matt Verone</small></div>
+                    <strong class="score">96.08</strong></div><div class="bracket-side is-winner">
+                    <span class="seed" aria-label="Seed 5">5</span>
+                    <div><b>The Assbags</b><small>John Condon</small></div>
+                    <strong class="score">117.84</strong></div></div></section><section class="tourney-round"><h4><small>Week 15</small>Semifinals</h4><div class="match-card"><div class="bracket-side is-winner">
+                    <span class="seed" aria-label="Seed 1">1</span>
+                    <div><b>The Horsemasters</b><small>Chris Haigney</small></div>
+                    <strong class="score">114.7</strong></div><div class="bracket-side">
+                    <span class="seed" aria-label="Seed 5">5</span>
+                    <div><b>The Assbags</b><small>John Condon</small></div>
+                    <strong class="score">102.78</strong></div></div><div class="match-card"><div class="bracket-side is-winner">
+                    <span class="seed" aria-label="Seed 2">2</span>
+                    <div><b>The RDCs</b><small>Matt Winter</small></div>
+                    <strong class="score">174.66</strong></div><div class="bracket-side">
+                    <span class="seed" aria-label="Seed 3">3</span>
+                    <div><b>DickShinersConnivers</b><small>Matt Altman</small></div>
+                    <strong class="score">112.16</strong></div></div></section><section class="tourney-round"><h4><small>Week 16</small>Championship</h4><div class="match-card"><div class="bracket-side is-winner">
+                    <span class="seed" aria-label="Seed 1">1</span>
+                    <div><b>The Horsemasters</b><small>Chris Haigney</small></div>
+                    <strong class="score">113.68</strong></div><div class="bracket-side">
+                    <span class="seed" aria-label="Seed 2">2</span>
+                    <div><b>The RDCs</b><small>Matt Winter</small></div>
+                    <strong class="score">111.96</strong></div></div></section></div><details class="placement"><summary>Placement games</summary><div><div><h4>Fifth place · Week 15</h4><div class="match-card"><div class="bracket-side is-winner">
+                    <span class="seed" aria-label="Seed 4">4</span>
+                    <div><b>the stunods</b><small>Matt Verone</small></div>
+                    <strong class="score">143.34</strong></div><div class="bracket-side">
+                    <span class="seed" aria-label="Seed 6">6</span>
+                    <div><b>Team Snake Juice</b><small>Matt Condon</small></div>
+                    <strong class="score">58.06</strong></div></div></div><div><h4>Third place · Week 16</h4><div class="match-card"><div class="bracket-side">
+                    <span class="seed" aria-label="Seed 3">3</span>
+                    <div><b>DickShinersConnivers</b><small>Matt Altman</small></div>
+                    <strong class="score">104.3</strong></div><div class="bracket-side is-winner">
+                    <span class="seed" aria-label="Seed 5">5</span>
+                    <div><b>The Assbags</b><small>John Condon</small></div>
+                    <strong class="score">104.74</strong></div></div></div></div></details>
         </div>
 
         <div class="section">
             <h3>Regular Season Standings</h3>
-            
+            <div class="table-scroll">
     <table class="standings-table">
         <thead>
             <tr>
-                <th>Final Standing</th>
+                <th>Playoff seed</th>
                 <th>Team</th>
                 <th>Manager</th>
                 <th>W</th>
@@ -209,14 +113,13 @@
                 <th>T</th>
                 <th>PF</th>
                 <th>PA</th>
-                <th>Playoff Rank</th>
+                <th>Final finish</th>
             </tr>
         </thead>
         <tbody>
-    
             <tr>
                 <td>1</td>
-                <td>The Horsemasters</td>
+                <td><a href="../rosters.html?owner=haigney&amp;season=2015">The Horsemasters</a></td>
                 <td>Chris Haigney</td>
                 <td>11</td>
                 <td>2</td>
@@ -225,10 +128,9 @@
                 <td>1240.4</td>
                 <td>1</td>
             </tr>
-        
             <tr>
                 <td>2</td>
-                <td>The RDCs</td>
+                <td><a href="../rosters.html?owner=winter&amp;season=2015">The RDCs</a></td>
                 <td>Matt Winter</td>
                 <td>10</td>
                 <td>3</td>
@@ -237,10 +139,9 @@
                 <td>1248.9</td>
                 <td>2</td>
             </tr>
-        
             <tr>
                 <td>3</td>
-                <td>DickShinersConnivers</td>
+                <td><a href="../rosters.html?owner=altman&amp;season=2015">DickShinersConnivers</a></td>
                 <td>Matt Altman</td>
                 <td>9</td>
                 <td>4</td>
@@ -249,10 +150,9 @@
                 <td>1298.8</td>
                 <td>4</td>
             </tr>
-        
             <tr>
                 <td>4</td>
-                <td>the stunods</td>
+                <td><a href="../rosters.html?owner=vern&amp;season=2015">the stunods</a></td>
                 <td>Matt Verone</td>
                 <td>8</td>
                 <td>5</td>
@@ -261,10 +161,9 @@
                 <td>1235.2</td>
                 <td>5</td>
             </tr>
-        
             <tr>
                 <td>5</td>
-                <td>The Assbags</td>
+                <td><a href="../rosters.html?owner=johnny&amp;season=2015">The Assbags</a></td>
                 <td>John Condon</td>
                 <td>8</td>
                 <td>5</td>
@@ -273,11 +172,10 @@
                 <td>1298.5</td>
                 <td>3</td>
             </tr>
-        
             <tr>
                 <td>6</td>
-                <td>Team Snake Juice</td>
-                <td>Matt Verone</td>
+                <td><a href="../rosters.html?owner=matty&amp;season=2015">Team Snake Juice</a></td>
+                <td>Matt Condon</td>
                 <td>8</td>
                 <td>5</td>
                 <td>0</td>
@@ -285,10 +183,9 @@
                 <td>1363.4</td>
                 <td>6</td>
             </tr>
-        
             <tr>
                 <td>7</td>
-                <td>Goat</td>
+                <td><a href="../rosters.html?owner=slater&amp;season=2015">Goat</a></td>
                 <td>Dave Slater</td>
                 <td>5</td>
                 <td>8</td>
@@ -297,10 +194,9 @@
                 <td>1450.6</td>
                 <td>7</td>
             </tr>
-        
             <tr>
                 <td>8</td>
-                <td>Ottoman Empire</td>
+                <td><a href="../rosters.html?owner=ott&amp;season=2015">Ottoman Empire</a></td>
                 <td>Peter Ott</td>
                 <td>5</td>
                 <td>8</td>
@@ -309,10 +205,9 @@
                 <td>1262.9</td>
                 <td>8</td>
             </tr>
-        
             <tr>
                 <td>9</td>
-                <td>Slack-Jaw'd Redman</td>
+                <td><a href="../rosters.html?owner=sterbank&amp;season=2015">Slack-Jaw&#x27;d Redman</a></td>
                 <td>Mike Sterbank</td>
                 <td>4</td>
                 <td>9</td>
@@ -321,10 +216,9 @@
                 <td>1444.5</td>
                 <td>9</td>
             </tr>
-        
             <tr>
                 <td>10</td>
-                <td>The Non-Factors</td>
+                <td><a href="../rosters.html?owner=ml&amp;season=2015">The Non-Factors</a></td>
                 <td>Mike Lane</td>
                 <td>4</td>
                 <td>9</td>
@@ -333,10 +227,9 @@
                 <td>1318.2</td>
                 <td>12</td>
             </tr>
-        
             <tr>
                 <td>11</td>
-                <td>StankinAssButtLords</td>
+                <td><a href="../rosters.html?owner=ian&amp;season=2015">StankinAssButtLords</a></td>
                 <td>Ian Lane</td>
                 <td>4</td>
                 <td>9</td>
@@ -345,10 +238,9 @@
                 <td>1317.5</td>
                 <td>10</td>
             </tr>
-        
             <tr>
                 <td>12</td>
-                <td>I'veGotPO</td>
+                <td><a href="../rosters.html?owner=z&amp;season=2015">I&#x27;veGotPO</a></td>
                 <td>Greg Cupelo</td>
                 <td>2</td>
                 <td>11</td>
@@ -357,17 +249,18 @@
                 <td>1419.9</td>
                 <td>11</td>
             </tr>
-        </tbody></table>
+        </tbody></table></div>
         </div>
 
         <div class="section"><h3>Awards & Records</h3><div class="awards-section"><h4>Season Awards</h4><ul class="awards-list"><li><em>Rookie of the Year:</em> Todd Gurley (Haigney)</li><li><em>Steal of the Draft:</em> Devonta Freeman (Haigney, FA)</li><li><em>Bust of the Draft:</em> Jeremy Hill (Verone, 2.05)</li><li><em>Fantasy MVP:</em> Cam Newton (Haigney)</li></ul><h4>Season Records</h4><ul class="records-list"><li><em>Highest Points:</em> Haigney, Wk 14, 186</li><li><em>Lowest Points:</em> Sterbank, Wk 7, 44</li><li><em>Longest Win Streak:</em> Haigney, 9 (Wks 7-15)</li><li><em>Longest Loss Streak:</em> M. Condon, 6 (Wks 3-8)</li><li><em>Biggest Win:</em> Haigney 186-59 over Winter (Wk 14)</li></ul></div></div>
 
-        <div class="season-nav"><a href="2014.html" class="btn">&larr; 2014</a><a href="../history.html" class="btn">All Seasons</a><a href="2016.html" class="btn">2016 &rarr;</a></div>
+        <div class="season-nav"><a href="2014.html" class="btn">&larr; 2014</a><a href="index.html" class="btn">All Seasons</a><a href="2016.html" class="btn">2016 &rarr;</a></div>
     </div>
 
     <footer class="site-footer">
         <div>&copy; 2004&ndash;<span id="year"></span> Season Ending Roster</div>
         <div class="foot-meta">Season 2015</div>
+        <a href="../reports/index.html">League reports &nearr;</a>
     </footer>
 
     <script>

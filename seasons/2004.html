@@ -17,144 +17,34 @@
     <meta name="twitter:card" content="summary_large_image" />
     <meta name="twitter:image" content="https://seasonendingroster.com/images/og-image.png" />
 
-    <link rel="stylesheet" href="../assets/styles.css" />
-    <style>
-        .season-wrap {
-            max-width: var(--max-width);
-            margin: 0 auto;
-            padding: 24px 20px;
-        }
-        .season-header {
-            text-align: center;
-            margin-bottom: 32px;
-        }
-        .season-header h1 {
-            font-size: 2.5rem;
-            margin-bottom: 8px;
-        }
-        .champion-banner {
-            background: linear-gradient(135deg, #1a3a6e 0%, #2a5298 100%);
-            color: #ffffff;
-            padding: 20px 24px;
-            border-radius: 8px;
-            margin-bottom: 24px;
-            text-align: center;
-            box-shadow: 0 4px 12px rgba(26, 58, 110, 0.15);
-        }
-        .champion-banner h2 {
-            margin: 0 0 8px;
-            font-size: 1.5rem;
-            color: #fbbf24;
-        }
-        .champion-banner .team-name {
-            font-style: italic;
-            opacity: 0.85;
-        }
-        .section {
-            background: var(--card);
-            border-radius: 8px;
-            padding: 20px 24px;
-            margin-bottom: 24px;
-        }
-        .section h3 {
-            margin: 0 0 16px;
-            padding-bottom: 8px;
-            border-bottom: 1px solid var(--line);
-        }
-        .season-nav {
-            display: flex;
-            justify-content: space-between;
-            gap: 12px;
-            margin-bottom: 24px;
-        }
-        .standings-table {
-            width: 100%;
-            font-size: 0.9rem;
-        }
-        .standings-table th {
-            position: static;
-            background: var(--card);
-        }
-        .playoff-bracket h4 {
-            margin: 16px 0 12px;
-            color: var(--text-secondary);
-        }
-        .bracket-games {
-            display: flex;
-            flex-wrap: wrap;
-            gap: 16px;
-        }
-        .bracket-game {
-            background: var(--bg);
-            border: 1px solid var(--line);
-            border-radius: 6px;
-            padding: 12px 16px;
-            min-width: 280px;
-        }
-        .bracket-game .team {
-            display: flex;
-            justify-content: space-between;
-            padding: 4px 0;
-        }
-        .bracket-game .team.winner {
-            font-weight: 600;
-            color: var(--accent);
-        }
-        .bracket-game .score {
-            font-family: monospace;
-        }
-        .season-narrative ul {
-            padding-left: 20px;
-            line-height: 1.8;
-        }
-        .season-narrative li {
-            margin-bottom: 8px;
-        }
-        .awards-section h4 {
-            margin: 20px 0 12px;
-            color: var(--text-secondary);
-        }
-        .awards-section h4:first-child {
-            margin-top: 0;
-        }
-        .awards-list, .records-list {
-            padding-left: 20px;
-            line-height: 1.8;
-        }
-        .awards-list li, .records-list li {
-            margin-bottom: 6px;
-        }
-        .awards-list em, .records-list em {
-            color: var(--text-secondary);
-        }
-    </style>
+    <link rel="stylesheet" href="../assets/styles.css?v=annual-2" />
 </head>
 <body>
     <div class="sitebar">
         <div class="bar-inner">
-            <div class="brand">Season Ending Roster</div>
+            <a class="brand" href="../index.html">Season Ending Roster</a>
             <nav class="tabs" aria-label="Primary">
                 <a href="../index.html">Home</a>
+                <a href="../rosters.html">Rosters</a>
                 <a href="../franchises.html">Franchises</a>
                 <a href="../playoffs.html">Playoffs</a>
-                <a href="index.html">Seasons</a>
-                <a href="../h2h.html">H2H</a>
+                <a href="index.html" aria-current="page">Seasons</a>
+                <a href="../h2h.html">Rivalries</a>
                 <a href="../history.html">History</a>
             </nav>
         </div>
     </div>
 
     <div class="season-wrap">
-        <div class="season-nav"><span></span><a href="../history.html" class="btn">All Seasons</a><a href="2005.html" class="btn">2005 &rarr;</a></div>
-
         <div class="season-header">
-            <h1>2004 Season</h1>
-            <p class="hint">Complete results and standings</p>
+            <p class="mast-kicker"><a href="index.html">Season archive</a> &nbsp;/&nbsp; 2004</p>
+            <h1>Season 2004</h1>
         </div>
 
         <div class="champion-banner">
-            <h2>&#x1F451; Champion: Ian Lane</h2>
-            <div class="team-name">"Grunting Grundles"</div>
+            <p class="mast-kicker">League champion</p>
+            <h2>Ian Lane</h2>
+            <div class="team-name">Grunting Grundles</div>
         </div>
 
         <div class="section">
@@ -163,17 +53,41 @@
         </div>
 
         <div class="section">
-            <h3>Playoff Bracket</h3>
-            <p>No playoff data available for this season.</p>
+            <h3 id="playoff-bracket">Playoff bracket</h3>
+            <div class="tourney"><section class="tourney-round"><h4><small>Week 16</small>Semifinals</h4><div class="match-card"><div class="bracket-side">
+                    <span class="seed" aria-label="Seed 2">2</span>
+                    <div><b>TKOSpikes</b><small>Peter Ott</small></div>
+                    <strong class="score">67</strong></div><div class="bracket-side is-winner">
+                    <span class="seed" aria-label="Seed 3">3</span>
+                    <div><b>Grunting Grundles</b><small>Ian Lane</small></div>
+                    <strong class="score">81</strong></div></div><div class="match-card"><div class="bracket-side is-winner">
+                    <span class="seed" aria-label="Seed 1">1</span>
+                    <div><b>The Connivers</b><small>Matt Altman</small></div>
+                    <strong class="score">92</strong></div><div class="bracket-side">
+                    <span class="seed" aria-label="Seed 4">4</span>
+                    <div><b>Goat</b><small>Dave Slater</small></div>
+                    <strong class="score">86</strong></div></div></section><section class="tourney-round"><h4><small>Week 17</small>Championship</h4><div class="match-card"><div class="bracket-side">
+                    <span class="seed" aria-label="Seed 1">1</span>
+                    <div><b>The Connivers</b><small>Matt Altman</small></div>
+                    <strong class="score">68</strong></div><div class="bracket-side is-winner">
+                    <span class="seed" aria-label="Seed 3">3</span>
+                    <div><b>Grunting Grundles</b><small>Ian Lane</small></div>
+                    <strong class="score">110</strong></div></div></section></div><details class="placement"><summary>Placement games</summary><div><div><h4>Third place · Week 17</h4><div class="match-card"><div class="bracket-side">
+                    <span class="seed" aria-label="Seed 2">2</span>
+                    <div><b>TKOSpikes</b><small>Peter Ott</small></div>
+                    <strong class="score">84</strong></div><div class="bracket-side">
+                    <span class="seed" aria-label="Seed 4">4</span>
+                    <div><b>Goat</b><small>Dave Slater</small></div>
+                    <strong class="score">84</strong></div><small class="tie-note">Tied score</small></div></div></div></details>
         </div>
 
         <div class="section">
             <h3>Regular Season Standings</h3>
-            
+            <div class="table-scroll">
     <table class="standings-table">
         <thead>
             <tr>
-                <th>Final Standing</th>
+                <th>Playoff seed</th>
                 <th>Team</th>
                 <th>Manager</th>
                 <th>W</th>
@@ -181,21 +95,132 @@
                 <th>T</th>
                 <th>PF</th>
                 <th>PA</th>
-                <th>Playoff Rank</th>
+                <th>Final finish</th>
             </tr>
         </thead>
         <tbody>
-    </tbody></table>
+            <tr>
+                <td>1</td>
+                <td><a href="../rosters.html?owner=altman&amp;season=2004">The Connivers</a></td>
+                <td>Matt Altman</td>
+                <td>12</td>
+                <td>3</td>
+                <td>0</td>
+                <td>1330.0</td>
+                <td>1091.0</td>
+                <td>2</td>
+            </tr>
+            <tr>
+                <td>2</td>
+                <td><a href="../rosters.html?owner=ott&amp;season=2004">TKOSpikes</a></td>
+                <td>Peter Ott</td>
+                <td>12</td>
+                <td>3</td>
+                <td>0</td>
+                <td>1286.0</td>
+                <td>1049.0</td>
+                <td>3</td>
+            </tr>
+            <tr>
+                <td>3</td>
+                <td><a href="../rosters.html?owner=ian&amp;season=2004">Grunting Grundles</a></td>
+                <td>Ian Lane</td>
+                <td>11</td>
+                <td>4</td>
+                <td>0</td>
+                <td>1429.0</td>
+                <td>1226.0</td>
+                <td>1</td>
+            </tr>
+            <tr>
+                <td>4</td>
+                <td><a href="../rosters.html?owner=slater&amp;season=2004">Goat</a></td>
+                <td>Dave Slater</td>
+                <td>10</td>
+                <td>5</td>
+                <td>0</td>
+                <td>1286.0</td>
+                <td>1127.0</td>
+                <td>4</td>
+            </tr>
+            <tr>
+                <td>5</td>
+                <td><a href="../rosters.html?owner=trendo&amp;season=2004">Drinkin&#x27; in the Yard</a></td>
+                <td>Joe Trendowski</td>
+                <td>9</td>
+                <td>5</td>
+                <td>1</td>
+                <td>1335.0</td>
+                <td>1164.0</td>
+                <td>6</td>
+            </tr>
+            <tr>
+                <td>6</td>
+                <td><a href="../rosters.html?owner=vern&amp;season=2004">Los_ticos</a></td>
+                <td>Matt Verone</td>
+                <td>8</td>
+                <td>6</td>
+                <td>1</td>
+                <td>1327.0</td>
+                <td>1089.0</td>
+                <td>5</td>
+            </tr>
+            <tr>
+                <td>7</td>
+                <td><a href="../rosters.html?owner=johnny&amp;season=2004">Btch McFcky Pants</a></td>
+                <td>John Condon</td>
+                <td>4</td>
+                <td>10</td>
+                <td>1</td>
+                <td>1081.0</td>
+                <td>1230.0</td>
+                <td>7</td>
+            </tr>
+            <tr>
+                <td>8</td>
+                <td><a href="../rosters.html?owner=haigney&amp;season=2004">Hags of Hagglestick</a></td>
+                <td>Chris Haigney</td>
+                <td>4</td>
+                <td>11</td>
+                <td>0</td>
+                <td>1063.0</td>
+                <td>1344.0</td>
+                <td>8</td>
+            </tr>
+            <tr>
+                <td>-</td>
+                <td><a href="../rosters.html?owner=winter&amp;season=2004">Rancid Douche Cunts</a></td>
+                <td>Matt Winter</td>
+                <td>2</td>
+                <td>13</td>
+                <td>0</td>
+                <td>965.0</td>
+                <td>1299.0</td>
+                <td>9</td>
+            </tr>
+            <tr>
+                <td>-</td>
+                <td><a href="../rosters.html?owner=matty&amp;season=2004">SBU</a></td>
+                <td>Matt Condon</td>
+                <td>1</td>
+                <td>13</td>
+                <td>1</td>
+                <td>858.0</td>
+                <td>1341.0</td>
+                <td>10</td>
+            </tr>
+        </tbody></table></div>
         </div>
 
         <div class="section"><h3>Awards & Records</h3><div class="awards-section"><h4>Season Awards</h4><ul class="awards-list"><li><em>Rookie of the Year:</em> Willis McGahee (Trendowski)</li><li><em>Steal of the Draft:</em> Curtis Martin (Lane, 5.05)</li><li><em>Bust of the Draft:</em> Steve McNair (Winter, 2.06)</li><li><em>Fantasy MVP:</em> Daunte Culpepper (Slater)</li></ul><h4>Season Records</h4><ul class="records-list"><li><em>Highest Points:</em> Verone, Wk 8, 154</li><li><em>Lowest Points:</em> Winter, Wk 11, 28</li><li><em>Longest Win Streak:</em> Altman, 6 (Wks 8-13)</li><li><em>Longest Loss Streak:</em> Winter, 11 (Wks 1-11)</li><li><em>Biggest Win:</em> Verone 154-61 over Haigney (Wk 8)</li></ul></div></div>
 
-        <div class="season-nav"><span></span><a href="../history.html" class="btn">All Seasons</a><a href="2005.html" class="btn">2005 &rarr;</a></div>
+        <div class="season-nav"><span></span><a href="index.html" class="btn">All Seasons</a><a href="2005.html" class="btn">2005 &rarr;</a></div>
     </div>
 
     <footer class="site-footer">
         <div>&copy; 2004&ndash;<span id="year"></span> Season Ending Roster</div>
         <div class="foot-meta">Season 2004</div>
+        <a href="../reports/index.html">League reports &nearr;</a>
     </footer>
 
     <script>

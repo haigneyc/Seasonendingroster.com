@@ -1,0 +1,47 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Weekly High Scores · Season Ending Roster</title>
+  <link rel="stylesheet" href="assets/styles.css?v=annual-2">
+  <style>
+    .score-columns { display: grid; grid-template-columns: 1fr 1fr; gap: 32px; }
+    .score-columns table td:last-child { text-align: right; font-variant-numeric: tabular-nums; }
+    .score-columns th:last-child { text-align: right; }
+    @media (max-width: 760px) { .score-columns { grid-template-columns: 1fr; gap: 0; } }
+  </style>
+  <script defer src="assets/weekly-high-scores.js"></script>
+</head>
+<body>
+  <div class="sitebar"><div class="bar-inner">
+    <a class="brand" href="index.html">Season Ending Roster</a>
+    <nav class="tabs" aria-label="Primary">
+      <a href="index.html">Home</a><a href="rosters.html">Rosters</a>
+      <a href="franchises.html">Franchises</a><a href="playoffs.html">Playoffs</a>
+      <a href="seasons/index.html">Seasons</a><a href="h2h.html">Rivalries</a><a href="history.html">History</a>
+    </nav>
+  </div></div>
+  <main class="wrap">
+    <header class="page-header">
+      <p class="mast-kicker" id="coverage" role="status">Loading standings…</p>
+      <h1>Weekly high scores</h1>
+      <p class="lead">The league’s highest-scoring team each regular-season week earns the $20 weekly prize.</p>
+    </header>
+    <div class="score-columns" id="results" hidden>
+      <section><h2 class="section-heading" id="standings">Season standings</h2>
+        <div class="table-scroll"><table aria-labelledby="standings">
+          <thead><tr><th>Rank</th><th>Team</th><th>Weekly wins</th></tr></thead>
+          <tbody id="ranks"></tbody>
+        </table></div>
+      </section>
+      <section><h2 class="section-heading" id="winners">Weekly winners</h2>
+        <div class="table-scroll"><table aria-labelledby="winners">
+          <thead><tr><th>Yahoo scoreboard</th><th>Team</th><th>Points</th></tr></thead>
+          <tbody id="weeks"></tbody>
+        </table></div>
+      </section>
+    </div>
+  </main>
+</body>
+</html>

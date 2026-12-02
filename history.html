@@ -17,84 +17,38 @@
   <meta name="twitter:card" content="summary_large_image" />
   <meta name="twitter:image" content="https://seasonendingroster.com/images/og-image.png" />
 
-  <link rel="stylesheet" href="assets/styles.css" />
-  <style>
-    /* History page specific layout */
-    .history-wrap {
-      max-width: var(--max-width);
-      margin: 0 auto;
-      padding: 24px 20px;
-      display: grid;
-      grid-template-columns: 1fr 280px;
-      gap: 24px;
-    }
-    @media (max-width: 1000px) {
-      .history-wrap { grid-template-columns: 1fr; }
-      .aside { display: none; }
-    }
-    .content { min-width: 0; }
-    .aside {
-      position: sticky;
-      top: calc(var(--sticky-top) + 12px);
-      height: fit-content;
-    }
-    .section {
-      padding: 20px 24px;
-      margin-bottom: 16px;
-    }
-    .section h2 {
-      margin: 0 0 16px;
-      padding-bottom: 8px;
-      border-bottom: 1px solid var(--line);
-    }
-    .section h3 {
-      margin: 20px 0 10px;
-      color: var(--text-secondary);
-    }
-    .section p {
-      line-height: 1.7;
-    }
-    .section ul {
-      padding-left: 20px;
-      line-height: 1.8;
-    }
-    .section table th {
-      position: static;
-      box-shadow: none;
-    }
-  </style>
+  <link rel="stylesheet" href="assets/styles.css?v=annual-2" />
 </head>
 <body>
   <div class="sitebar">
     <div class="bar-inner">
-      <div class="brand">Season Ending Roster</div>
+      <a class="brand" href="index.html">Season Ending Roster</a>
       <nav class="tabs" aria-label="Primary">
         <a href="index.html">Home</a>
+        <a href="rosters.html">Rosters</a>
         <a href="franchises.html">Franchises</a>
         <a href="playoffs.html">Playoffs</a>
         <a href="seasons/index.html">Seasons</a>
-        <a href="h2h.html">H2H</a>
+        <a href="h2h.html">Rivalries</a>
         <a href="history.html" aria-current="page">History</a>
       </nav>
     </div>
   </div>
 
+  <header class="wrap"><div class="page-header feature-grid">
+    <div><p class="mast-kicker">From the archives &nbsp;/&nbsp; 2017 edition</p>
+      <h1>League history</h1>
+      <p class="lead">The charter, draft traditions, and rules behind Season Ending Roster.</p>
+      <a class="btn" href="#transcript">Read the original transcript &darr;</a></div>
+    <img class="feature-photo" src="assets/league-cover.webp" alt="A hand holding a custom Madden NFL 20 cover featuring league members">
+  </div></header>
   <div class="history-wrap">
     <main class="content">
-      <div class="section card">
-        <h1>League History <span class="badge">2017 Edition</span></h1>
-        <p class="muted">A living web version of the original "League History" book. We've preserved the original 2017 text below and are progressively formatting each section for the site.</p>
-        <div style="display:flex;gap:8px;flex-wrap:wrap;margin-top:16px">
-          <a class="btn" href="seasons/index.html">Browse All Seasons (2004-2025)</a>
-          <a class="btn" href="#transcript">Jump to Full 2017 Transcript</a>
-        </div>
-      </div>
-
       <!-- Charter -->
       <section id="charter" class="section card">
         <h2>League Charter</h2>
         <p>This league was formed out of 25% friendship, 1% love of football, and 75% pure idiocy. It is a keeper league, and forever shall remain a keeper league. The league was formed by Commissioner Chris Haigney and consisted of nine founding members: Matt Altman, Matt Winter, Ian Lane, John Condon, Matt Condon, Dave Slater, Joe Trendowski, Peter Ott, and Matt Verone.</p>
-        <p>Notable changes over time include: Greg Cupelo replacing Matt Condon (2005), expansion to 12 teams adding Mike Lane and Mike Sterbank (2008), Joe Trendowski's franchise moving to Matt Condon (2015), and in 2017 Kratz &amp; Corey replacing Greg Cupelo.</p>
+        <p>Notable changes over time include: Greg Cupelo replacing Matt Condon (2005), expansion to 12 teams adding Mike Lane and Mike Sterbank (2008), Joe Trendowski's franchise moving to Matt Condon (2015), and in 2017 Kratz &amp; Corey replacing Greg Cupelo. In <a href="seasons/2025.html">2025</a>, Kratz left Corey at the altar.</p>
         <p class="muted">"This Charter is worth its weight in Guinness."</p>
       </section>
 
@@ -142,7 +96,7 @@
           <li><strong>Veto Power:</strong> Commissioner vetoes only for egregious cases or collusion.</li>
           <li><strong>Off-season:</strong> Keepers only; must be 1-for-1, 2-for-2, etc. Uneven deals process after draft starts. Players traded in the off-season <em>must</em> be kept.</li>
           <li><strong>Draft Picks:</strong> Equal number of picks each way; future picks allowed. If unspecified, the returned pick is the manager's last remaining pick.</li>
-          <li><strong>Waiting Period:</strong> In-season trades: 24h (12h if Thursday players involved). Off-season: immediate.</li>
+          <li>There is <strong>no waiting period</strong> for in-season or off-season trades.</li>
           <li><strong>Deadline:</strong> Whiskey Wednesday (Wednesday before Thanksgiving).</li>
         </ul>
       </section>
@@ -153,10 +107,12 @@
         <table>
           <thead><tr><th>Slot</th><th>Count</th></tr></thead>
           <tbody>
-            <tr><td>QB, RB, WR, TE</td><td>1 each</td></tr>
-            <tr><td>RB/WR, R/W/T</td><td>1 each</td></tr>
-            <tr><td>K, D/ST</td><td>1 each</td></tr>
+            <tr><td>QB, RB, TE, K</td><td>1 each</td></tr>
+            <tr><td>WR</td><td>2</td></tr>
+            <tr><td>W/R</td><td>1</td></tr>
+            <tr><td>W/R/T</td><td>2</td></tr>
             <tr><td>Bench</td><td>7</td></tr>
+            <tr><td>IR</td><td>1</td></tr>
           </tbody>
         </table>
         <ul>
@@ -172,8 +128,8 @@
         <h2>Waivers</h2>
         <ul>
           <li>All non-rostered players enter waivers at kickoff until Tuesday; bye players enter Monday 8:30 PM ET.</li>
-          <li><strong>FAAB:</strong> $100 budget. Ties resolve by waiver priority; successful claim moves you to the end.</li>
-          <li>Dropped players sit for 2 days before they can be claimed.</li>
+          <li>Each team has a $100 free agent budget (FAB). The highest bid wins. If bids tie, the team lower in the standings wins the claim.</li>
+          <li>Dropped players spend one day on waivers.</li>
         </ul>
       </section>
 
@@ -188,8 +144,8 @@
             <tr><td>Pass Yards</td><td>.04 / yd</td><td>Rushing TD</td><td>6</td></tr>
             <tr><td>Rush Yards</td><td>.1 / yd</td><td>Receiving TD</td><td>6</td></tr>
             <tr><td>Reception</td><td>.5</td><td>Rec Yards</td><td>.1 / yd</td></tr>
-            <tr><td>Return TD</td><td>6</td><td>2-Point Conversion</td><td>2</td></tr>
-            <tr><td>Fumble (off.)</td><td>-2</td><td>Offensive Fumble TD</td><td>6</td></tr>
+            <tr><td>Individual Return TD</td><td>6</td><td>2-Point Conversion</td><td>2</td></tr>
+            <tr><td>Fumble Lost</td><td>-2</td><td>Offensive Fumble TD</td><td>6</td></tr>
           </tbody>
         </table>
         <h3>Kicker</h3>
@@ -197,26 +153,10 @@
           <thead><tr><th>Event</th><th>Pts</th><th>Event</th><th>Pts</th></tr></thead>
           <tbody>
             <tr><td>FG 0-39</td><td>3</td><td>FG 40-49</td><td>4</td></tr>
-            <tr><td>FG 50+</td><td>5</td><td>PAT Made</td><td>1</td></tr>
-            <tr><td>PAT Miss</td><td>-1</td><td></td><td></td></tr>
+            <tr><td>FG 50-59</td><td>5</td><td>FG 60+</td><td>6</td></tr>
+            <tr><td>PAT Made</td><td>1</td><td>PAT Miss</td><td>-1</td></tr>
           </tbody>
         </table>
-        <h3>Defense / Special Teams</h3>
-        <table>
-          <thead><tr><th>Category</th><th>Pts</th><th>Category</th><th>Pts</th></tr></thead>
-          <tbody>
-            <tr><td>Points Allowed 0</td><td>13</td><td>1&ndash;6</td><td>10</td></tr>
-            <tr><td>7&ndash;13</td><td>6</td><td>14&ndash;20</td><td>2.5</td></tr>
-            <tr><td>21&ndash;27</td><td>0</td><td>28&ndash;34</td><td>-1</td></tr>
-            <tr><td>35+</td><td>-2</td><td>INT</td><td>1.8</td></tr>
-            <tr><td>Sack</td><td>1</td><td>Fum. Recovery</td><td>2</td></tr>
-            <tr><td>TD</td><td>4</td><td>Safety</td><td>2</td></tr>
-            <tr><td>Blocked Kick</td><td>2</td><td>PAT Returned</td><td>2</td></tr>
-            <tr><td>DYA 100&ndash;199</td><td>9</td><td>DYA 200&ndash;299</td><td>3</td></tr>
-            <tr><td>DYA 400&ndash;499</td><td>-0.5</td><td>DYA 500&ndash;599</td><td>-1</td></tr>
-          </tbody>
-        </table>
-        <p class="muted">Punt returns count for the player (not the DEF). Kickoff returns for TD count for the defense; kick returns allowed for TD count against the defense.</p>
       </section>
 
       <!-- Divisions / Playoffs / Fees -->
@@ -231,8 +171,9 @@
       <section id="playoffs" class="section card">
         <h2>Playoffs</h2>
         <ul>
-          <li>Top <strong>6</strong> qualify; top <strong>2</strong> get a bye.</li>
-          <li>Runs Week 14 → Week 16.</li>
+          <li>The top six teams in the overall standings qualify. The top two seeds receive first-round byes.</li>
+          <li>Playoffs run from Week 15 through the Week 17 championship. Teams keep their original seeds throughout the playoffs.</li>
+          <li>If a playoff matchup ends in a tie, the team with the better regular-season record against its opponent advances.</li>
           <li>Non-playoff teams may still make roster moves.</li>
         </ul>
       </section>
@@ -252,7 +193,7 @@
             <tr><td>4th</td><td>$150</td></tr>
             <tr><td>5th</td><td>Whiskey Trophy</td></tr>
             <tr><td>6th</td><td>&mdash;</td></tr>
-            <tr><td>Weekly High Score</td><td>$20/week</td></tr>
+            <tr><td><a href="weekly-high-scores.html">Weekly High Score</a></td><td>$20/week</td></tr>
             <tr><td>Most Points (Regular Season)</td><td>$170</td></tr>
           </tbody>
         </table>
@@ -320,7 +261,6 @@ Draft Lottery: The remaining picks will be chosen at random via a draft lottery.
             </pre>
           </div>
         </details>
-        <p class="muted mt-1">We'll keep formatting the remaining years (2005&ndash;2016) into the pretty layout above.</p>
       </section>
     </main>
 
@@ -329,15 +269,13 @@ Draft Lottery: The remaining picks will be chosen at random via a draft lottery.
       <div class="card toc" id="toc">
         <h3>On this page</h3>
       </div>
-      <div class="card mt-2" style="padding:12px 16px">
-        <p class="muted small mb-0">Tip: Click a heading to get a deep link you can share.</p>
-      </div>
     </aside>
   </div>
 
   <footer class="site-footer">
     <div>&copy; 2004&ndash;<span id="year"></span> Season Ending Roster</div>
     <div class="foot-meta">History v1 &bull; Source: 2017 book (web edition)</div>
+  <a href="reports/index.html">League reports &nearr;</a>
   </footer>
 
   <script>
@@ -358,9 +296,9 @@ Draft Lottery: The remaining picks will be chosen at random via a draft lottery.
       const heads = [...document.querySelectorAll('main h2')];
       const mkId = s => s.toLowerCase().replace(/[^a-z0-9]+/g, '-').replace(/(^-|-$)/g, '');
       heads.forEach(h => {
-        if (!h.id) { h.id = mkId(h.textContent); }
+        const sectionId = h.closest('section')?.id || mkId(h.textContent);
         const a = document.createElement('a');
-        a.href = '#' + h.id;
+        a.href = '#' + sectionId;
         a.textContent = h.textContent;
         root.appendChild(a);
       });

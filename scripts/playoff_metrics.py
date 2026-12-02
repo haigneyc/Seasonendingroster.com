@@ -102,7 +102,7 @@ TEAM_OWNER_MAP = {
     "Slack Jaw`d Redman": "sterbank",
     "Slack-Jaw'd Redman": "sterbank",
     "Slack-Jaw\u2019d Redman": "sterbank",
-    "This is fine": "sterbank",
+    "This is fine": "ml",  # 2018 Yahoo manager michael; Koroco managed Slack-Jaw'd Redman.
     # kratz
     "howthewesTWOn": "kratz",
     "HowTheWestWillWin": "kratz",
@@ -154,38 +154,16 @@ def normalize_owner(manager: str, team_name: str = None) -> str:
     return manager.lower() if manager else "unknown"
 
 
-def get_championship_bracket_max_seed(num_teams: int) -> int:
-    """Return max seed for championship bracket based on league size.
-
-    - 10-team leagues (2004-2007): 4-team championship bracket (seeds 1-4)
-    - 12-team leagues (2008+): 6-team championship bracket (seeds 1-6)
-    """
-    return 4 if num_teams <= 10 else 6
+def get_championship_bracket_max_seed(num_teams: int, season: int) -> int:
+    """The 2008 expansion kept the four-team championship bracket."""
+    return 4 if num_teams <= 10 or season == 2008 else 6
 
 
 def get_playoff_weeks(season: int, num_teams: int) -> tuple:
-    """Return (playoff_start_week, playoff_end_week) for a season.
-
-    The NFL final week is excluded from fantasy playoffs:
-    - Pre-2021: NFL week 17 is excluded, playoffs end week 16
-    - 2021+: NFL week 18 is excluded, playoffs end week 17
-
-    Playoff duration:
-    - 4-team brackets (≤10 teams): 2 weeks
-    - 6-team brackets (>10 teams): 3 weeks (except 2008 which used 2 weeks)
-    """
-    # Championship week (last week before NFL final week)
-    playoff_end = 17 if season >= 2021 else 16
-
-    # Number of playoff weeks
-    if num_teams <= 10:
-        num_playoff_weeks = 2  # 4-team bracket
-    elif season == 2008:
-        num_playoff_weeks = 2  # 2008 used 2-week playoffs despite 12 teams
-    else:
-        num_playoff_weeks = 3  # 6-team bracket
-
-    playoff_start = playoff_end - num_playoff_weeks + 1
+    """Return the inclusive championship bracket weeks for this season."""
+    playoff_end = 17 if season in (2004, 2005) or season >= 2021 else 16
+    rounds = 2 if get_championship_bracket_max_seed(num_teams, season) == 4 else 3
+    playoff_start = playoff_end - rounds + 1
     return playoff_start, playoff_end
 
 
@@ -226,7 +204,7 @@ def main():
     for season in matchups["season"].unique():
         season_matchups = matchups[matchups["season"] == season]
         num_teams = len(standings[standings["season"] == season])
-        max_champ_seed = get_championship_bracket_max_seed(num_teams)
+        max_champ_seed = get_championship_bracket_max_seed(num_teams, season)
 
         # Determine playoff weeks based on season and league size
         playoff_start, playoff_end = get_playoff_weeks(int(season), num_teams)
@@ -305,7 +283,7 @@ def main():
             if pd.notna(row["playoff_seed"]):
                 season = row["season"]
                 num_teams = len(standings[standings["season"] == season])
-                max_champ_seed = get_championship_bracket_max_seed(num_teams)
+                max_champ_seed = get_championship_bracket_max_seed(num_teams, season)
                 if row["playoff_seed"] <= max_champ_seed:
                     appearances += 1
                     champ_bracket_seeds.append(row["playoff_seed"])
@@ -336,8 +314,8 @@ def main():
 
     result = {
         "source": {
-            "standings": str(OUT_DIR / "standings_by_season.csv"),
-            "matchups": str(OUT_DIR / "matchups.csv")
+            "standings": "data/processed/standings_by_season.csv",
+            "matchups": "data/processed/matchups.csv"
         },
         "counts": {
             "finishes_rows": len(standings),

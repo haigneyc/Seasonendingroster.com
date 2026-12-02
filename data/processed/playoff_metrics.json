@@ -1,13 +1,13 @@
 {
   "source": {
-    "standings": "/home/chris/projects/Seasonendingroster.com/data/processed/standings_by_season.csv",
-    "matchups": "/home/chris/projects/Seasonendingroster.com/data/processed/matchups.csv"
+    "standings": "data/processed/standings_by_season.csv",
+    "matchups": "data/processed/matchups.csv"
   },
   "counts": {
     "finishes_rows": 256,
     "franchises": 14,
     "seasons": 22,
-    "playoff_games": 135,
+    "playoff_games": 139,
     "note": "All playoff stats are CHAMPIONSHIP BRACKET ONLY (excludes consolation bracket)"
   },
   "champions_by_season": {
@@ -154,17 +154,17 @@
         "2010",
         "2011"
       ],
-      "playoff_appearances": 12,
+      "playoff_appearances": 11,
       "wins": 13,
       "losses": 9,
-      "ties": 0,
-      "points_for": 2347.1,
-      "points_against": 2129.54,
+      "ties": 1,
+      "points_for": 2431.1,
+      "points_against": 2213.54,
       "best_seed": 1,
-      "worst_seed": 5,
-      "win_pct": 0.591,
-      "avg_points_for_per_playoff_game": 106.69,
-      "avg_points_against_per_playoff_game": 96.8
+      "worst_seed": 4,
+      "win_pct": 0.565,
+      "avg_points_for_per_playoff_game": 105.7,
+      "avg_points_against_per_playoff_game": 96.24
     },
     {
       "franchise_owner": "vern",
@@ -176,15 +176,15 @@
       ],
       "playoff_appearances": 9,
       "wins": 12,
-      "losses": 6,
+      "losses": 7,
       "ties": 0,
-      "points_for": 1985.03,
-      "points_against": 1670.64,
+      "points_for": 2043.03,
+      "points_against": 1760.64,
       "best_seed": 1,
       "worst_seed": 5,
-      "win_pct": 0.667,
-      "avg_points_for_per_playoff_game": 110.28,
-      "avg_points_against_per_playoff_game": 92.81
+      "win_pct": 0.632,
+      "avg_points_for_per_playoff_game": 107.53,
+      "avg_points_against_per_playoff_game": 92.67
     },
     {
       "franchise_owner": "winter",
@@ -195,16 +195,16 @@
         "2025"
       ],
       "playoff_appearances": 13,
-      "wins": 15,
+      "wins": 16,
       "losses": 12,
       "ties": 1,
-      "points_for": 3058.28,
-      "points_against": 2936.75,
+      "points_for": 3148.28,
+      "points_against": 2994.75,
       "best_seed": 1,
       "worst_seed": 5,
-      "win_pct": 0.536,
-      "avg_points_for_per_playoff_game": 109.22,
-      "avg_points_against_per_playoff_game": 104.88
+      "win_pct": 0.552,
+      "avg_points_for_per_playoff_game": 108.56,
+      "avg_points_against_per_playoff_game": 103.27
     },
     {
       "franchise_owner": "haigney",
@@ -253,16 +253,16 @@
         "2020"
       ],
       "playoff_appearances": 10,
-      "wins": 11,
+      "wins": 12,
       "losses": 9,
-      "ties": 0,
-      "points_for": 2038.48,
-      "points_against": 2085.21,
+      "ties": 1,
+      "points_for": 2183.48,
+      "points_against": 2197.21,
       "best_seed": 1,
       "worst_seed": 6,
-      "win_pct": 0.55,
-      "avg_points_for_per_playoff_game": 101.92,
-      "avg_points_against_per_playoff_game": 104.26
+      "win_pct": 0.545,
+      "avg_points_for_per_playoff_game": 99.25,
+      "avg_points_against_per_playoff_game": 99.87
     },
     {
       "franchise_owner": "altman",
@@ -273,15 +273,15 @@
       ],
       "playoff_appearances": 11,
       "wins": 12,
-      "losses": 12,
+      "losses": 13,
       "ties": 1,
-      "points_for": 2498.08,
-      "points_against": 2563.03,
+      "points_for": 2566.08,
+      "points_against": 2673.03,
       "best_seed": 1,
       "worst_seed": 6,
-      "win_pct": 0.48,
-      "avg_points_for_per_playoff_game": 99.92,
-      "avg_points_against_per_playoff_game": 102.52
+      "win_pct": 0.462,
+      "avg_points_for_per_playoff_game": 98.7,
+      "avg_points_against_per_playoff_game": 102.81
     },
     {
       "franchise_owner": "ml",
@@ -289,7 +289,7 @@
       "titles_by_year": [
         "2014"
       ],
-      "playoff_appearances": 11,
+      "playoff_appearances": 10,
       "wins": 11,
       "losses": 13,
       "ties": 0,
@@ -300,6 +300,24 @@
       "win_pct": 0.458,
       "avg_points_for_per_playoff_game": 105.44,
       "avg_points_against_per_playoff_game": 104.0
+    },
+    {
+      "franchise_owner": "ian",
+      "titles": 1,
+      "titles_by_year": [
+        "2004"
+      ],
+      "playoff_appearances": 9,
+      "wins": 8,
+      "losses": 12,
+      "ties": 0,
+      "points_for": 1982.22,
+      "points_against": 2173.36,
+      "best_seed": 1,
+      "worst_seed": 6,
+      "win_pct": 0.4,
+      "avg_points_for_per_playoff_game": 99.11,
+      "avg_points_against_per_playoff_game": 108.67
     },
     {
       "franchise_owner": "trendo",
@@ -320,38 +338,20 @@
       "avg_points_against_per_playoff_game": 96.95
     },
     {
-      "franchise_owner": "ian",
-      "titles": 1,
-      "titles_by_year": [
-        "2004"
-      ],
-      "playoff_appearances": 9,
-      "wins": 7,
-      "losses": 12,
-      "ties": 0,
-      "points_for": 1872.22,
-      "points_against": 2105.36,
-      "best_seed": 1,
-      "worst_seed": 6,
-      "win_pct": 0.368,
-      "avg_points_for_per_playoff_game": 98.54,
-      "avg_points_against_per_playoff_game": 110.81
-    },
-    {
       "franchise_owner": "johnny",
       "titles": 0,
       "titles_by_year": [],
       "playoff_appearances": 7,
       "wins": 10,
-      "losses": 8,
+      "losses": 9,
       "ties": 0,
-      "points_for": 1804.9,
-      "points_against": 1824.3,
+      "points_for": 1832.9,
+      "points_against": 1885.3,
       "best_seed": 3,
       "worst_seed": 5,
-      "win_pct": 0.556,
-      "avg_points_for_per_playoff_game": 100.27,
-      "avg_points_against_per_playoff_game": 101.35
+      "win_pct": 0.526,
+      "avg_points_for_per_playoff_game": 96.47,
+      "avg_points_against_per_playoff_game": 99.23
     },
     {
       "franchise_owner": "z",

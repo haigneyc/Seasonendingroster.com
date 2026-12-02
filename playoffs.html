@@ -17,25 +17,20 @@
   <meta name="twitter:card" content="summary_large_image" />
   <meta name="twitter:image" content="https://seasonendingroster.com/images/og-image.png" />
 
-  <link rel="stylesheet" href="assets/styles.css" />
-  <style>
-    /* Champions table doesn't need sticky header */
-    #tblChamps thead th {
-      position: static;
-      box-shadow: none;
-    }
-  </style>
+  <link rel="stylesheet" href="assets/styles.css?v=annual-2" />
+  <script src="assets/franchise-names.js"></script>
 </head>
 <body>
   <div class="sitebar">
     <div class="bar-inner">
-      <div class="brand">Season Ending Roster</div>
+      <a class="brand" href="index.html">Season Ending Roster</a>
       <nav class="tabs" aria-label="Primary">
         <a href="index.html">Home</a>
+        <a href="rosters.html">Rosters</a>
         <a href="franchises.html">Franchises</a>
         <a href="playoffs.html" aria-current="page">Playoffs</a>
         <a href="seasons/index.html">Seasons</a>
-        <a href="h2h.html">H2H</a>
+        <a href="h2h.html">Rivalries</a>
         <a href="history.html">History</a>
       </nav>
     </div>
@@ -43,69 +38,74 @@
 
   <div class="wrap">
     <div class="page-header">
-      <h1>Playoff Metrics</h1>
+      <p class="mast-kicker">Postseason records</p>
+      <h1>The title race</h1>
+      <p class="lead">Champions, title counts, and every franchise’s postseason record.</p>
     </div>
+
+    <section id="titlesPanel" hidden>
+      <h2 class="section-title">Championships by franchise</h2>
+      <dl class="card title-chart" id="titleChart"></dl>
+    </section>
 
     <h2 class="section-title">Champions by Year</h2>
     <div class="controls">
-      <a class="btn" id="dlChamps" href="data/processed/playoff_champions.csv" download>Download Champions CSV</a>
-      <a class="btn" id="dlFinishes" href="data/processed/playoff_finishes_by_season.csv" download>Download Finishes CSV</a>
+      <a class="btn" id="dlChamps" href="reports/csv/champions.csv" download>Download Champions CSV</a>
+      <a class="btn" id="dlFinishes" href="data/processed/standings_by_season.csv" download>Download Season Standings CSV</a>
       <span class="muted small" id="sourceNote"></span>
     </div>
 
     <div class="card">
-      <table id="tblChamps">
+      <div class="table-scroll"><table id="tblChamps">
         <thead>
           <tr>
-            <th data-k="season">Season</th>
-            <th data-k="franchise_owner">Franchise</th>
-            <th data-k="team_name">Team</th>
-            <th class="right" data-k="seed">Seed</th>
-            <th class="right" data-k="rank">Reg. Rank</th>
+            <th>Season</th>
+            <th>Franchise</th>
+            <th>Team</th>
+            <th class="right">Seed</th>
+            <th class="right">Final finish</th>
           </tr>
         </thead>
         <tbody></tbody>
-      </table>
+      </table></div>
     </div>
 
     <h2 class="section-title mt-3">Franchise Playoff Summary</h2>
     <div class="controls">
-      <input id="q" type="search" placeholder="Filter by franchise..." />
+      <input aria-label="Filter playoff franchises" id="q" type="search" placeholder="Filter by franchise..." />
       <span class="count" id="counts"></span>
     </div>
     <div class="card">
-      <table id="tblOwners">
+      <div class="table-scroll"><table id="tblOwners">
         <thead>
           <tr>
-            <th data-k="franchise_owner">Franchise</th>
-            <th class="right" data-k="titles">Titles</th>
-            <th data-k="titles_by_year">Title Years</th>
-            <th class="right" data-k="playoff_appearances">Apps</th>
-            <th class="right" data-k="wins">W</th>
-            <th class="right" data-k="losses">L</th>
-            <th class="right" data-k="ties">T</th>
-            <th class="right" data-k="win_pct">Win %</th>
-            <th class="right" data-k="points_for">PF</th>
-            <th class="right" data-k="points_against">PA</th>
-            <th class="right small" data-k="avg_points_for_per_playoff_game">Avg PF/G</th>
-            <th class="right small" data-k="best_seed">Best</th>
-            <th class="right small" data-k="worst_seed">Worst</th>
+            <th data-k="franchise_owner"><button type="button" class="sort-control">Franchise</button></th>
+            <th class="right" data-k="titles"><button type="button" class="sort-control">Titles</button></th>
+            <th data-k="titles_by_year"><button type="button" class="sort-control">Title Years</button></th>
+            <th class="right" data-k="playoff_appearances"><button type="button" class="sort-control">Apps</button></th>
+            <th class="right" data-k="wins"><button type="button" class="sort-control">W</button></th>
+            <th class="right" data-k="losses"><button type="button" class="sort-control">L</button></th>
+            <th class="right" data-k="ties"><button type="button" class="sort-control">T</button></th>
+            <th class="right" data-k="win_pct"><button type="button" class="sort-control">Win %</button></th>
+            <th class="right" data-k="points_for"><button type="button" class="sort-control">PF</button></th>
+            <th class="right" data-k="points_against"><button type="button" class="sort-control">PA</button></th>
+            <th class="right small" data-k="avg_points_for_per_playoff_game"><button type="button" class="sort-control">Avg PF/G</button></th>
+            <th class="right small" data-k="best_seed"><button type="button" class="sort-control">Best</button></th>
+            <th class="right small" data-k="worst_seed"><button type="button" class="sort-control">Worst</button></th>
           </tr>
         </thead>
         <tbody></tbody>
-      </table>
+      </table></div>
     </div>
 
-    <p class="muted small mt-2">
-      Primary source: <code>data/processed/playoff_metrics.json</code>
-    </p>
-  </div>
+</div>
 
   <footer class="site-footer" id="siteFoot">
     <div>&copy; 2004&ndash;<span id="footYear"></span> Season Ending Roster</div>
     <div class="foot-meta">
       Data <span class="v">v&mdash;</span> &bull; Updated <span class="u">&mdash;</span>
     </div>
+  <a href="reports/index.html">League reports &nearr;</a>
   </footer>
 
   <script>
@@ -172,9 +172,6 @@
           worst_seed: r.worst_seed == null ? null : +r.worst_seed,
         }));
 
-        const base = pr.path.replace(/playoff_metrics\.json$/, "");
-        dlChamps.href = base + "playoff_champions.csv";
-        dlFinishes.href = base + "playoff_finishes_by_season.csv";
       }
 
       // Fallback: metrics.json
@@ -198,14 +195,26 @@
         }
       }
 
-      if (sourceNote && usedSource) sourceNote.textContent = "Loaded from: " + usedSource;
+      if (sourceNote && !usedSource) sourceNote.textContent = "Playoff data unavailable.";
+
+      const titleCounts = new Map();
+      for (const {franchise_owner} of champs) {
+        if (franchise_owner) titleCounts.set(franchise_owner, (titleCounts.get(franchise_owner) || 0) + 1);
+      }
+      const leaders = [...titleCounts].sort(([a, x], [b, y]) => y - x || a.localeCompare(b));
+      if (leaders.length) {
+        document.getElementById("titleChart").innerHTML = leaders.map(([owner, titles]) =>
+          `<div><dt>${esc(franchiseName(owner))}</dt><dd>${titles}</dd><meter aria-hidden="true" min="0" max="${leaders[0][1]}" value="${titles}"></meter></div>`
+        ).join("");
+        document.getElementById("titlesPanel").hidden = false;
+      }
 
       // Champions table
       const champsBody = document.querySelector("#tblChamps tbody");
       champsBody.innerHTML = champs.map(r => `
         <tr>
           <td><a href="seasons/${esc(r.season)}.html" style="color:var(--accent);font-weight:600">${esc(r.season)}</a></td>
-          <td>${esc(r.franchise_owner)}</td>
+          <td>${esc(franchiseName(r.franchise_owner))}</td>
           <td>${esc(r.team_name || "")}</td>
           <td class="right">${fmt(r.seed)}</td>
           <td class="right">${fmt(r.rank)}</td>
@@ -221,8 +230,11 @@
       let filter = "";
 
       function renderOwners() {
-        const filtered = owners.filter(r => (r.franchise_owner || "").toLowerCase().includes(filter.toLowerCase()));
+        const filtered = owners.filter(r => (`${franchiseName(r.franchise_owner)} ${r.franchise_owner}`).toLowerCase().includes(filter.toLowerCase()));
         filtered.sort((a, b) => {
+          if (sortKey === 'franchise_owner') {
+            return franchiseName(a.franchise_owner).localeCompare(franchiseName(b.franchise_owner)) * sortDir;
+          }
           const av = a[sortKey], bv = b[sortKey];
           if (av == null && bv == null) return 0;
           if (av == null) return 1;
@@ -232,7 +244,7 @@
         });
         tbody.innerHTML = filtered.map(r => `
           <tr>
-            <td>${esc(r.franchise_owner)}</td>
+            <td>${esc(franchiseName(r.franchise_owner))}</td>
             <td class="right">${fmt(r.titles)}</td>
             <td>${esc(r.titles_by_year || "")}</td>
             <td class="right">${fmt(r.playoff_appearances)}</td>
@@ -247,6 +259,10 @@
             <td class="right small">${fmt(r.worst_seed)}</td>
           </tr>
         `).join("");
+        document.querySelectorAll('#tblOwners thead th[data-k]').forEach(th => {
+          if (th.dataset.k === sortKey) th.setAttribute('aria-sort', sortDir === 1 ? 'ascending' : 'descending');
+          else th.removeAttribute('aria-sort');
+        });
         counts.textContent = `${filtered.length} franchises`;
       }
 
@@ -279,12 +295,13 @@
       }
       const res = await firstOk(tryFiles);
       const vEl = document.querySelector('#siteFoot .v'), uEl = document.querySelector('#siteFoot .u');
-      if (!res) { vEl.textContent = 'v&ndash;'; uEl.textContent = 'no data'; return; }
+      if (!res) { vEl.textContent = 'v—'; uEl.textContent = 'no data'; return; }
+      uEl.textContent = res.lm ? new Date(res.lm).toLocaleString() : 'unavailable';
+      if (!globalThis.crypto?.subtle) return;
       const enc = new TextEncoder().encode(res.text);
       const buf = await crypto.subtle.digest('SHA-256', enc);
       const ver = Array.from(new Uint8Array(buf)).map(b => b.toString(16).padStart(2, '0')).join('').slice(0, 8);
       vEl.textContent = 'v' + ver;
-      uEl.textContent = res.lm ? new Date(res.lm).toLocaleString() : new Date().toLocaleString();
     })();
   </script>
 </body>

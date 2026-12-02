@@ -20,70 +20,43 @@ SITE_DATA = ROOT / "site_data"
 REPORTS = ROOT / "reports"
 REPORTS.mkdir(parents=True, exist_ok=True)
 
-STYLE = """
-<style>
-  :root { --bg:#0f0f10; --card:#1b1b1d; --muted:#a0a0a0; --text:#fff; --line:#2a2a2e; }
-  * { box-sizing: border-box; }
-  body { margin: 0; font-family: -apple-system,BlinkMacSystemFont,Segoe UI,Roboto,Helvetica,Arial,sans-serif;
-         background: var(--bg); color: var(--text); padding: 24px; }
-  a { color: #9ecbff; text-decoration: none; }
-  header { max-width: 1000px; margin: 0 auto 12px; }
-  main { max-width: 1000px; margin: 0 auto; }
-  h1 { margin: 0 0 12px; font-size: 28px; }
-  .muted { color: var(--muted); }
-  .card { background: var(--card); border: 1px solid var(--line); border-radius: 12px; padding: 16px; margin: 16px 0; }
-  table { width: 100%; border-collapse: collapse; }
-  th, td { padding: 10px; border-bottom: 1px solid var(--line); text-align: left; }
-  th { position: sticky; top: 0; background: var(--card); }
-  .num { text-align: right; }
-  nav a { margin-right: 12px; }
-  .chip { display:inline-block; padding:4px 8px; border-radius:999px; background:#222; border:1px solid var(--line); }
-  footer { margin: 40px auto; max-width: 1000px; color: var(--muted); font-size: 13px; }
-</style>
-"""
-
 def wrap_page(title: str, body_html: str) -> str:
     now = datetime.utcnow().strftime("%Y-%m-%d %H:%M UTC")
     return f"""<!doctype html>
 <html lang="en"><head>
   <meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
   <title>{title}</title>
-  {STYLE}
+  <link rel="stylesheet" href="../assets/styles.css?v=annual-2">
 </head>
-<body>
-<header>
-  <h1>{title}</h1>
-  <nav>
-    <a href="/reports/index.html">Reports Home</a>
-    <a href="/reports/champions.html">Champions</a>
-    <a href="/reports/all_time.html">All-time</a>
-    <a href="/reports/records.html">Records</a>
-  </nav>
-</header>
-<main>
+<body class="reports-page">
+<div class="sitebar"><div class="bar-inner">
+  <a class="brand" href="../index.html">Season Ending Roster</a>
+  <nav class="tabs" aria-label="Primary"><a href="../index.html">Home</a><a href="../rosters.html">Rosters</a><a href="../franchises.html">Franchises</a><a href="../playoffs.html">Playoffs</a><a href="../seasons/index.html">Seasons</a><a href="../h2h.html">Rivalries</a><a href="../history.html">History</a></nav>
+</div></div>
+<main class="wrap report-wrap">
+<header class="page-header"><p class="mast-kicker">Statistical archive</p><h1>{title}</h1></header>
+<nav class="report-nav" aria-label="League reports">
+  <a href="index.html">Reports</a><a href="champions.html">Champions</a><a href="all_time.html">All-time standings</a><a href="records.html">Records</a>
+</nav>
 {body_html}
 </main>
-<footer>Generated {now}</footer>
+<footer class="site-footer"><span>Season Ending Roster</span><span>Report generated {now}</span></footer>
 </body>
 </html>"""
 
 def load_json(name: str):
     p = SITE_DATA / name
-    return json.loads(p.read_text()) if p.exists() else None
+    return json.loads(p.read_text(encoding="utf-8")) if p.exists() else None
 
 def build_index():
     body = """
-<div class="card">
-  <p>Welcome! Explore long-term league stats:</p>
-  <ul>
-    <li><a href="/reports/champions.html">Champions by season</a></li>
-    <li><a href="/reports/all_time.html">All-time standings (aggregated)</a></li>
-    <li><a href="/reports/records.html">Fun records (high week, biggest blowout, streaks)</a></li>
-  </ul>
-  <p class="muted">Tip: add other pages as you build more metrics.</p>
+<div class="report-list">
+  <a class="season-tile" href="champions.html"><strong>Champions</strong><span>Winners and runners-up by season</span></a>
+  <a class="season-tile" href="all_time.html"><strong>Standings</strong><span>Career results by team name</span></a>
+  <a class="season-tile" href="records.html"><strong>Records</strong><span>High scores, margins and streaks</span></a>
 </div>
 """
-    (REPORTS / "index.html").write_text(wrap_page("League Reports", body))
+    (REPORTS / "index.html").write_text(wrap_page("League Reports", body), encoding="utf-8")
 
 def build_champions():
     champs = load_json("champions.json") or []
@@ -115,7 +88,7 @@ def build_champions():
   </table>
 </div>
 """
-    (REPORTS / "champions.html").write_text(wrap_page("Champions & Runner-ups", body))
+    (REPORTS / "champions.html").write_text(wrap_page("Champions & Runner-ups", body), encoding="utf-8")
 
 def build_all_time():
     data = load_json("all_time.json") or []
@@ -135,7 +108,7 @@ def build_all_time():
     )
     body = f"""
 <div class="card">
-  <h2>All-time standings</h2>
+  <h2>Team standings</h2>
   <p class="muted">Sorted by titles, then win%, then points for.</p>
   <table>
     <thead>
@@ -153,7 +126,7 @@ def build_all_time():
   </table>
 </div>
 """
-    (REPORTS / "all_time.html").write_text(wrap_page("All-time Standings", body))
+    (REPORTS / "all_time.html").write_text(wrap_page("All-time Standings", body), encoding="utf-8")
 
 def build_records():
     rec = load_json("records.json") or {}
@@ -183,11 +156,11 @@ def build_records():
 
     body = f"""
 <div class="card">
-  <h2>Records</h2>
+  <h2>League records</h2>
   {"".join(parts) if parts else "<p class='muted'>No matchup data available.</p>"}
 </div>
 """
-    (REPORTS / "records.html").write_text(wrap_page("Fun Records", body))
+    (REPORTS / "records.html").write_text(wrap_page("Record book", body), encoding="utf-8")
 
 def main():
     build_index()

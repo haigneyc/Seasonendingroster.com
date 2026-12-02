@@ -17,29 +17,20 @@
   <meta name="twitter:card" content="summary_large_image" />
   <meta name="twitter:image" content="https://seasonendingroster.com/images/og-image.png" />
 
-  <link rel="stylesheet" href="assets/styles.css" />
-  <style>
-    /* Tables inside card-body don't need sticky headers or corner radius */
-    .card-body table thead th {
-      position: static;
-      box-shadow: none;
-      border-radius: 0;
-    }
-    .card-body table tbody tr:last-child td {
-      border-radius: 0;
-    }
-  </style>
+  <link rel="stylesheet" href="assets/styles.css?v=annual-2" />
+  <script src="assets/franchise-names.js"></script>
 </head>
 <body>
   <div class="sitebar">
     <div class="bar-inner">
-      <div class="brand">Season Ending Roster</div>
+      <a class="brand" href="index.html">Season Ending Roster</a>
       <nav class="tabs" aria-label="Primary">
         <a href="index.html">Home</a>
+        <a href="rosters.html">Rosters</a>
         <a href="franchises.html">Franchises</a>
         <a href="playoffs.html">Playoffs</a>
         <a href="seasons/index.html">Seasons</a>
-        <a href="h2h.html" aria-current="page">H2H</a>
+        <a href="h2h.html" aria-current="page">Rivalries</a>
         <a href="history.html">History</a>
       </nav>
     </div>
@@ -47,28 +38,30 @@
 
   <div class="wrap">
     <div class="page-header">
-      <h1>Head-to-Head</h1>
+      <p class="mast-kicker">Matchup archive</p>
+      <h1>Rivalries</h1>
+      <p class="lead" id="coverage"></p>
     </div>
 
     <div class="controls">
       <label>Owner A <select id="ownerA"></select></label>
       <label>Owner B <select id="ownerB"></select></label>
-      <label><input type="checkbox" id="playoffsOnly" /> Playoffs only</label>
+      <label><input type="checkbox" id="playoffsOnly" /> Championship bracket only</label>
       <span class="count" id="note"></span>
     </div>
 
     <div class="grid grid-2 mb-2">
       <div class="card">
         <div class="card-body">
-          <h2 class="mb-1">Summary</h2>
+          <h2 class="mb-1">Series record</h2>
           <div id="summary" class="muted">Pick two franchises to see the record.</div>
         </div>
       </div>
 
       <div class="card">
         <div class="card-body">
-          <h2 class="mb-1">Top Rivalries</h2>
-          <table id="tblTop">
+          <h2 class="mb-1">Most played</h2>
+          <div class="table-scroll"><table id="tblTop">
             <thead>
               <tr>
                 <th>Owners</th>
@@ -79,15 +72,15 @@
               </tr>
             </thead>
             <tbody></tbody>
-          </table>
+          </table></div>
         </div>
       </div>
     </div>
 
     <div class="card">
       <div class="card-body">
-        <h2 class="mb-1">Game Log</h2>
-        <table id="tblLog">
+        <h2 class="mb-1">Game log</h2>
+        <div class="table-scroll"><table id="tblLog">
           <thead>
             <tr>
               <th>Season</th>
@@ -100,7 +93,7 @@
             </tr>
           </thead>
           <tbody></tbody>
-        </table>
+        </table></div>
       </div>
     </div>
   </div>
@@ -110,6 +103,7 @@
     <div class="foot-meta">
       Data <span class="v">v&mdash;</span> &bull; Updated <span class="u">&mdash;</span>
     </div>
+  <a href="reports/index.html">League reports &nearr;</a>
   </footer>
 
   <script>
@@ -153,23 +147,53 @@
       const esc = s => String(s).replace(/[&<>"']/g, m => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#039;' }[m]));
 
       // Load matchups and standings
-      const [mres, sres] = await Promise.all([
+      const [mres, sres, careers] = await Promise.all([
         fetchText(CAND("matchups.csv")),
-        fetchText(CAND("standings_by_season.csv"))
+        fetchText(CAND("standings_by_season.csv")),
+        fetchText(CAND("franchise_career_stats.csv"))
       ]);
 
       if (!mres.text) { document.getElementById("summary").textContent = "matchups.csv not found."; return; }
 
-      // Build team_key -> manager mapping from standings
-      const managerMap = {};
-      if (sres.text) {
-        parseCSV(sres.text).forEach(r => {
-          if (r.team_key && r.manager) managerMap[r.team_key] = r.manager;
-        });
+      // Historical alias in playoff_metrics.py missing from the career CSV.
+      const ownerByName = new Map([["Reginald (vel) Johnson Harvey", "ml"]]);
+      for (const row of parseCSV(careers.text || "")) {
+        for (const name of row.team_names_seen.split("; ")) {
+          ownerByName.set(name, row.franchise_owner);
+        }
+      }
+      ownerByName.set("This is fine", "ml"); // 2018 Yahoo manager michael
+      const standings = parseCSV(sres.text || "");
+      const teamByKey = new Map(standings.map(row => [row.team_key, row]));
+      const teamCounts = new Map();
+      const managerOwners = new Map();
+      for (const row of standings) {
+        teamCounts.set(row.season, (teamCounts.get(row.season) || 0) + 1);
+        const owner = ownerByName.get(row.team_name);
+        if (owner && row.manager) {
+          if (!managerOwners.has(row.manager)) managerOwners.set(row.manager, new Set());
+          managerOwners.get(row.manager).add(owner);
+        }
       }
 
-      // Parse matchups - each row is one team's perspective of a game
-      // We deduplicate by taking only the "home" side (where team_key < opp_key)
+      function franchise(key, name) {
+        const manager = teamByKey.get(key)?.manager;
+        const known = managerOwners.get(manager);
+        return ownerByName.get(name) || (known?.size === 1 && [...known][0]) || name || key;
+      }
+
+      // Match the seed and week rules used by the season brackets.
+      function inPlayoffs(season, week, team, opponent) {
+        const fourTeamBracket = teamCounts.get(season) <= 10 || season === "2008";
+        const lastWeek = ["2004", "2005"].includes(season) || Number(season) >= 2021 ? 17 : 16;
+        const firstWeek = lastWeek - (fourTeamBracket ? 1 : 2);
+        const qualified = key => {
+          const seed = Number(teamByKey.get(key)?.playoff_seed);
+          return seed > 0 && seed <= (fourTeamBracket ? 4 : 6);
+        };
+        return week >= firstWeek && week <= lastWeek && qualified(team) && qualified(opponent);
+      }
+
       const rawRows = parseCSV(mres.text);
       const games = [];
       const seen = new Set();
@@ -182,14 +206,16 @@
         const ptsFor = num(r.pts_for);
         const ptsAgainst = num(r.pts_against);
 
+        if (!Number.isFinite(ptsFor) || !Number.isFinite(ptsAgainst)) continue;
+
         // Create unique game key (sorted to dedupe)
         const gameKey = `${season}-${week}-${[teamKey, oppKey].sort().join('-')}`;
         if (seen.has(gameKey)) continue;
         seen.add(gameKey);
 
         // Get manager names, fallback to team_name
-        const ownerA = managerMap[teamKey] || r.team_name || teamKey;
-        const ownerB = managerMap[oppKey] || r.opp_name || oppKey;
+        const ownerA = franchise(teamKey, r.team_name);
+        const ownerB = franchise(oppKey, r.opp_name);
 
         // Determine winner
         let winner = null;
@@ -201,7 +227,7 @@
         }
 
         games.push({
-          season, week,
+          season, week, playoff: inPlayoffs(season, week, teamKey, oppKey),
           A: ownerA, B: ownerB,
           ptsA: ptsFor, ptsB: ptsAgainst,
           winner, tie
@@ -212,15 +238,24 @@
       const owners = [...new Set(games.flatMap(g => [g.A, g.B]))].filter(Boolean).sort((a, b) => a.localeCompare(b));
 
       const ownerA = document.getElementById("ownerA"), ownerB = document.getElementById("ownerB"), playoffsOnly = document.getElementById("playoffsOnly");
-      ownerA.innerHTML = owners.map(o => `<option value="${esc(o)}">${esc(o)}</option>`).join("");
-      ownerB.innerHTML = owners.map(o => `<option value="${esc(o)}">${esc(o)}</option>`).join("");
+      ownerA.innerHTML = owners.map(o => `<option value="${esc(o)}">${esc(franchiseName(o))}</option>`).join("");
+      ownerB.innerHTML = owners.map(o => `<option value="${esc(o)}">${esc(franchiseName(o))}</option>`).join("");
       ownerA.value = owners[0] || ""; ownerB.value = owners[1] || owners[0] || "";
 
       // Deep links
       const q = new URLSearchParams(location.search);
       const qa = q.get('a'), qb = q.get('b');
-      if (qa && owners.includes(qa)) ownerA.value = qa;
-      if (qb && owners.includes(qb)) ownerB.value = qb;
+      function resolveOwner(value) {
+        if (owners.includes(value)) return value;
+        const aliases = managerOwners.get(value);
+        return aliases?.size === 1 ? [...aliases][0] : null;
+      }
+      ownerA.value = resolveOwner(qa) || ownerA.value;
+      ownerB.value = resolveOwner(qb) || ownerB.value;
+      const seasons = [...new Set(games.map(g => g.season))].sort();
+      document.getElementById("coverage").textContent = seasons.length
+        ? `Recorded matchups from ${seasons[0]} through ${seasons.at(-1)}.`
+        : "No scored matchups available.";
       playoffsOnly.checked = q.get('playoffs') === '1';
 
       function syncURL() {
@@ -238,36 +273,38 @@
       playoffsOnly.addEventListener('change', () => { syncURL(); render(); });
       syncURL();
 
-      // Top Rivalries (note: playoffs filter not applied to top rivalries)
-      const pairKey = (x, y) => [x, y].sort().join(" vs ");
-      const agg = {};
-      for (const g of games) {
-        const k = pairKey(g.A, g.B);
-        if (!agg[k]) agg[k] = { A: g.A, B: g.B, games: 0, wA: 0, lA: 0, t: 0, pfA: 0, paA: 0 };
-        const rec = agg[k];
-        rec.games++;
-        // Normalize points from A's perspective in the pair
-        const isAFirst = g.A === rec.A;
-        rec.pfA += (isAFirst ? g.ptsA : g.ptsB) || 0;
-        rec.paA += (isAFirst ? g.ptsB : g.ptsA) || 0;
-        if (g.tie) rec.t++;
-        else if (g.winner === rec.A) rec.wA++;
-        else if (g.winner === rec.B) rec.lA++;
+      function renderRivalries(scopedGames) {
+        const pairKey = (x, y) => [x, y].sort().join(" vs ");
+        const agg = {};
+        for (const g of scopedGames) {
+          const k = pairKey(g.A, g.B);
+          if (!agg[k]) agg[k] = { A: [g.A, g.B].sort()[0], games: 0, wA: 0, lA: 0, t: 0, pfA: 0, paA: 0 };
+          const rec = agg[k];
+          rec.games++;
+          // Normalize points from A's perspective in the pair
+          const isAFirst = g.A === rec.A;
+          rec.pfA += (isAFirst ? g.ptsA : g.ptsB) || 0;
+          rec.paA += (isAFirst ? g.ptsB : g.ptsA) || 0;
+          if (g.tie) rec.t++;
+          else if (g.winner === rec.A) rec.wA++;
+          else if (g.winner === rec.B) rec.lA++;
+        }
+        const top = Object.entries(agg).map(([k, v]) => ({ owners: k.split(" vs ").map(franchiseName).join(" vs "), ...v })).sort((a, b) => b.games - a.games).slice(0, 10);
+        document.querySelector("#tblTop tbody").innerHTML = top.map(r => `
+          <tr>
+            <td>${esc(r.owners)}</td>
+            <td class="right">${r.games}</td>
+            <td class="right">${r.wA}-${r.lA}-${r.t}</td>
+            <td class="right">${(r.pfA).toFixed(1)}</td>
+            <td class="right">${(r.paA).toFixed(1)}</td>
+          </tr>`).join("");
       }
-      const top = Object.entries(agg).map(([k, v]) => ({ owners: k, ...v })).sort((a, b) => b.games - a.games).slice(0, 10);
-      document.querySelector("#tblTop tbody").innerHTML = top.map(r => `
-        <tr>
-          <td>${esc(r.owners)}</td>
-          <td class="right">${r.games}</td>
-          <td class="right">${r.wA}-${r.lA}-${r.t}</td>
-          <td class="right">${(r.pfA).toFixed(1)}</td>
-          <td class="right">${(r.paA).toFixed(1)}</td>
-        </tr>`).join("");
 
       function render() {
         const A = ownerA.value, B = ownerB.value;
-        // Note: playoffs filter disabled since we don't have playoff flag in CSV yet
-        const filt = games.filter(g => (g.A === A && g.B === B) || (g.A === B && g.B === A))
+        const scopedGames = playoffsOnly.checked ? games.filter(g => g.playoff) : games;
+        renderRivalries(scopedGames);
+        const filt = scopedGames.filter(g => (g.A === A && g.B === B) || (g.A === B && g.B === A))
           .sort((x, y) => (Number(x.season) - Number(y.season)) || ((x.week || 0) - (y.week || 0)));
 
         let wins = 0, losses = 0, ties = 0, pf = 0, pa = 0;
@@ -287,8 +324,8 @@
           return `<tr>
             <td>${esc(g.season)}</td>
             <td>${g.week == null ? '&mdash;' : g.week}</td>
-            <td>${esc(A)}</td><td class="right">${myPts == null ? '&mdash;' : myPts.toFixed(1)}</td>
-            <td>${esc(opp)}</td><td class="right">${oppPts == null ? '&mdash;' : oppPts.toFixed(1)}</td>
+            <td>${esc(franchiseName(A))}</td><td class="right">${myPts == null ? '&mdash;' : myPts.toFixed(1)}</td>
+            <td>${esc(franchiseName(opp))}</td><td class="right">${oppPts == null ? '&mdash;' : oppPts.toFixed(1)}</td>
             <td class="${res === 'W' ? 'win' : res === 'L' ? 'loss' : 'tie'}">${res}</td>
           </tr>`;
         }).join("");
@@ -296,13 +333,16 @@
         const gms = wins + losses + ties;
         const pct = gms ? ((wins + 0.5 * ties) / gms) : null;
         document.getElementById("summary").innerHTML =
-          gms ? `<strong>${esc(A)}</strong> vs <strong>${esc(B)}</strong> &mdash; <span class="badge">${wins}-${losses}-${ties}</span>
-                 &bull; Win% ${pct === null ? '&mdash;' : (pct * 100).toFixed(1)}%
-                 &bull; PF ${pf.toFixed(1)} / PA ${pa.toFixed(1)}`
-              : `No games between ${esc(A)} and ${esc(B)}.`;
+          gms ? `<div class="match-scoreboard">
+            <div class="match-side"><small>${esc(franchiseName(A))}</small><strong>${wins}</strong></div>
+            <span aria-hidden="true">&ndash;</span>
+            <div class="match-side"><small>${esc(franchiseName(B))}</small><strong>${losses}</strong></div>
+          </div><p class="series-line">Series wins &middot; ${ties} ${ties === 1 ? 'tie' : 'ties'}</p>
+          <p class="series-line">${esc(franchiseName(A))} &middot; ${(pct * 100).toFixed(1)}% wins &middot; ${pf.toFixed(1)} PF / ${pa.toFixed(1)} PA</p>`
+          : A === B ? 'Choose two different franchises.' : `No games between ${esc(franchiseName(A))} and ${esc(franchiseName(B))}.`;
 
         document.querySelector("#tblLog tbody").innerHTML = rows || `<tr><td class="muted" colspan="7">No games.</td></tr>`;
-        document.getElementById("note").textContent = `${gms} games`;
+        document.getElementById("note").textContent = `${gms} ${gms === 1 ? "game" : "games"}`;
       }
 
       render();
@@ -314,7 +354,7 @@
     document.getElementById('footYear').textContent = new Date().getFullYear();
     (async function () {
       const CAND = p => [`data/processed/${p}`, `/data/processed/${p}`];
-      const tryFiles = [...CAND('playoff_metrics.json'), ...CAND('metrics.json')];
+      const tryFiles = CAND('matchups.csv');
       async function firstOk(paths) {
         for (const url of paths) {
           try { const r = await fetch(url, { cache: 'no-store' }); if (r.ok) return { url, text: await r.text(), lm: r.headers.get('last-modified') }; } catch {}
@@ -323,12 +363,13 @@
       }
       const res = await firstOk(tryFiles);
       const vEl = document.querySelector('#siteFoot .v'), uEl = document.querySelector('#siteFoot .u');
-      if (!res) { vEl.textContent = 'v&ndash;'; uEl.textContent = 'no data'; return; }
+      if (!res) { vEl.textContent = 'v—'; uEl.textContent = 'no data'; return; }
+      uEl.textContent = res.lm ? new Date(res.lm).toLocaleString() : 'unavailable';
+      if (!globalThis.crypto?.subtle) return;
       const enc = new TextEncoder().encode(res.text);
       const buf = await crypto.subtle.digest('SHA-256', enc);
       const ver = Array.from(new Uint8Array(buf)).map(b => b.toString(16).padStart(2, '0')).join('').slice(0, 8);
       vEl.textContent = 'v' + ver;
-      uEl.textContent = res.lm ? new Date(res.lm).toLocaleString() : new Date().toLocaleString();
     })();
   </script>
 </body>
